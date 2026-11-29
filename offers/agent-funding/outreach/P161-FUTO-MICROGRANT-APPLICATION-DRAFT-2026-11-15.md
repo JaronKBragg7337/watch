@@ -1,6 +1,6 @@
 # P161 — FUTO Microgrant — email application
 
-Prepared 2026-11-15 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: READY TO SUBMIT; not sent.** The connected Gmail send tool rejected attempts on Nov 15, 17, 22, 26, 27, and 28 with "MCP tool call requires approval, but approval policy is never." The Nov 28 attempt followed Jaron's standing instruction to submit without an approval queue. No email was sent.
+Prepared 2026-11-15 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: READY TO SUBMIT; not sent.** The connected Gmail send tool rejected attempts on Nov 15, 17, 22, 26, 27, 28, and 29 with "MCP tool call requires approval, but approval policy is never." The Nov 28 and Nov 29 attempts followed Jaron's standing instruction to submit without an approval queue. Both were rejected. No email was sent.
 
 Recipient: grantapps@futo.org  
 Subject: FUTO microgrant application — Zeus AI Workbench (Jaron K. Bragg)

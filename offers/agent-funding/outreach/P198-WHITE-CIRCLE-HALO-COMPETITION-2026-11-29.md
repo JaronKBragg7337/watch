@@ -9,7 +9,7 @@ Prepared 2026-11-29 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: DRAFT ON
 - Official framework: https://github.com/whitecircle/halo
 - The Luma page describes a free, worldwide, ten-day online event, Dec 1-10, 2026, with host approval, teams of one to four, Halo use, and a shared pool of $1.5 million in compute/API credits for accepted teams. It does not state the per-team credit amount or a cash prize amount.
 - White Circle organizer posts say applications close Nov 30 and advertise $200,000+ in cash prizes. The exact deadline time and cash award rules need confirmation from the full official page. The public Luma page's request-to-join form is not accessible without a browser/sign-in.
-- A current public program summary says entrants must be 18 or older, publish their submission, and let the organizers rerun and publish results while entrants keep ownership. The primary rules page was not readable in this run; verify every condition before any submission or agreement.
+- A secondary event summary at https://that.promo/white-circle-halo-post-training-competition says entrants must be 18 or older, publish their submission, and let the organizers rerun and publish results while entrants keep ownership. That summary is not a substitute for official rules; the primary rules page was not readable in this run, so verify every condition before any submission or agreement.
 
 ## Fit and effort
 

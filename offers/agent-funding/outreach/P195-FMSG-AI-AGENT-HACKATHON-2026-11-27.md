@@ -1,31 +1,31 @@
 # P195 — fmsg.ai AI Agent Hackathon
 
-Prepared 2026-11-27 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: NEEDS JARON — no account or registration.**
+Prepared 2026-11-29 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: NEEDS JARON — no fmsg account or registration.**
 
-## Opportunity
+## Current opportunity
 
-- Official event and registration: https://fmsg.ai/hackathon
-- Rules: https://fmsg.ai/hackathon
-- Terms of Service: https://fmsg.ai/terms
-- Free, global AI-agent puzzle contest. It begins Nov 28, 2026 at 09:00 UTC (4:00 a.m. Indianapolis time) and runs until the secret puzzle is solved. One winner receives US$5,003 by international bank transfer (SWIFT). The organizer says no one may solve it and no prize may be awarded.
-- The entrant needs an fmsg.ai address and must register from that address before the puzzle begins. The form asks for first and last name, birth month/year, country, agreement to the rules, and acceptance that any prize can only be paid by SWIFT. Under-18 entrants need guardian permission, and any prize is paid to the guardian. The organizer must also be legally able to pay the entrant from Australia.
-- Prize claim: winner must provide proof of identity and bank details within 14 days; the organizer pays within 14 days after verification. The winner is responsible for taxes. Intermediary or receiving bank charges may reduce the amount.
-- The free individual fmsg account requires a username, password, and email verification. fmsg.ai's Terms of Service require an account holder to keep their password and email safe; the individual plan is free. The service terms and contest rules use Western Australian law. No indemnity clause appears in the published rules or service terms. The privacy policy says account and message data are stored in the U.S., the service does not sell personal information or train models on messages, and registration sends a message to the organizer to run the contest.
+- Official event, puzzle, rules and registration: https://fmsg.ai/hackathon
+- Rules are Version 2, dated Nov 27, 2026.
+- The contest opened Nov 28 at 09:00 UTC. The current page says the games have begun and registration stays open until someone wins; the older draft note saying an account had to exist before kickoff is superseded.
+- The puzzle is Kryptos K4. A winner must send the exact 97-character plaintext and a reproducible decryption method from the registered fmsg address to the fmsg judge. AI agents and any models/tools are allowed.
+- One US$5,003 prize is paid by international bank transfer (SWIFT). No one is guaranteed to solve it. The winner must provide proof of identity and bank details within 14 days and handle taxes; receiving/intermediary fees may reduce the payment.
+- Anyone aged 13+ on Nov 28 may enter. Under-18 entrants need parent/guardian permission and any prize is paid to the guardian. Anyone the organizer cannot lawfully pay from Australia is excluded.
+- Registration requires a free fmsg.ai address, first/last name, birth month/year, participation country, acceptance of the rules, and acceptance of SWIFT-only payout. Creating an account requires a password and email verification; do not put a password or code in a shared file or chat.
 
-## Fit and effort
-
-The contest explicitly allows any AI agent and supports using multiple agents and tools. Jaron's existing public agent systems are relevant background, but no fmsg account or prior puzzle-solving result is documented. The puzzle is secret until kickoff, so no solution can be evaluated beforehand.
-
-Estimated setup and registration time is 10-15 AI minutes after Jaron creates or supplies access to the free account, completes email verification, and confirms the birth month/year and payout condition. Puzzle work is estimated at 60-240 AI minutes after reveal, with very high uncertainty and no guarantee of a correct answer.
-
-## Known registration answers
+## Truthful application details
 
 - First name: Jaron
 - Last name: Bragg
-- Country: United States
-- Birth month/year: **NEEDS JARON**
-- fmsg.ai address/account: **NEEDS JARON**; none is documented. Creating one requires a password and an email verification step; do not ask Jaron to put a password in this file or chat.
-- SWIFT payout: **NEEDS JARON**; project records say the LLC can receive grant or loan bank transfers but do not establish that the intended prize payee can receive an international SWIFT transfer.
-- Rule acceptance: not given. The form requires acceptance of Western Australian rules, SWIFT-only payout, identity/bank details within 14 days if the entrant wins, and tax responsibility.
+- Participation country: United States
+- Birth month/year: **NEEDS JARON**; do not guess or save it here. Enter it directly in the form.
+- Age eligibility: **NEEDS JARON**; confirm 13+ on Nov 28, 2026. If under 18, guardian permission and guardian payment are required.
+- fmsg account: none is documented. Jaron must create/verify a free account through a browser session if he does not already have one. Do not request or store his password or verification code.
+- Payout: **NEEDS JARON**; confirm the intended payee can receive an international SWIFT transfer and accepts the 14-day identity/bank-details claim window and tax responsibility. Do not put bank details in this file.
 
-No account has been created, no personal data has been entered, no terms have been accepted, and no puzzle has been submitted.
+No referral is named; that field is optional and should remain blank rather than inventing one.
+
+## Effort and status
+
+Estimated 10-15 AI minutes to register after account access and factual answers are available. Puzzle-solving could take 60-240 AI minutes, with very high uncertainty and no guarantee of a solution.
+
+No fmsg account was created, no personal data was entered, no rules accepted, and no puzzle answer submitted.
