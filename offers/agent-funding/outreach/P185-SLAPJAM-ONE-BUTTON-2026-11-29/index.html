@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#07101e">
+  <meta name="description" content="Hold to climb. Let go to fall. Carry one last signal through the dark.">
+  <title>Lightline: One Last Signal</title>
+  <style>
+    :root { color-scheme: dark; font-family: ui-rounded, "Avenir Next", Avenir, system-ui, sans-serif; background: #07101e; }
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; background: #07101e; }
+    body { display: grid; place-items: center; touch-action: none; user-select: none; -webkit-user-select: none; }
+    #frame { position: relative; width: min(100vw, calc(100svh * 0.5625)); height: min(100svh, calc(100vw / 0.5625)); aspect-ratio: 9 / 16; overflow: hidden; background: #07101e; }
+    canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+    #sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <main id="frame" aria-label="Lightline one-button game">
+    <canvas id="game" width="720" height="1280" aria-label="Hold anywhere to climb, release to fall, and pass through the light gates."></canvas>
+    <p id="sr">One-button game. Hold the screen or Space to climb. Release to fall. Tap after a crash to try again.</p>
+  </main>
+  <script>
+    (() => {
+      'use strict';
+      const canvas = document.getElementById('game');
+      const ctx = canvas.getContext('2d');
+      const W = canvas.width, H = canvas.height;
+      const playerX = 164, radius = 23, gateW = 62;
+      const stars = Array.from({ length: 92 }, (_, i) => ({
+        x: (i * 197 + 39) % W,
+        y: (i * 359 + 71) % H,
+        r: 1 + ((i * 13) % 3) * 0.55,
+        phase: (i * 0.71) % 6.28
+      }));
+      let state = 'title', held = false, gates = [], particles = [];
+      let player = { y: H * 0.5, vy: 0 };
+      let score = 0, best = 0, speed = 285, lastTime = 0, elapsed = 0, shake = 0;
+      try { best = Number(localStorage.getItem('lightline-best') || 0); } catch (_) {}
+
+      function reset() {
+        state = 'play'; held = true; score = 0; speed = 285; elapsed = 0; shake = 0;
+        player = { y: H * 0.5, vy: 0 };
+        gates = [makeGate(565, H * 0.5), makeGate(1090, H * 0.5 + 135)];
+        particles = [];
+      }
+
+      function makeGate(x, center) {
+        return { x, center, passed: false, pulse: Math.random() * 6.28 };
+      }
+
+      function addGate() {
+        const last = gates[gates.length - 1];
+        const jump = (Math.random() - 0.5) * 410;
+        const center = Math.max(300, Math.min(H - 300, last.center + jump));
+        gates.push(makeGate(last.x + 525 + Math.random() * 95, center));
+      }
+
+      function burst(x, y, color, count = 16) {
+        for (let i = 0; i < count; i++) {
+          const a = Math.random() * Math.PI * 2, s = 60 + Math.random() * 310;
+          particles.push({ x, y, vx: Math.cos(a) * s, vy: Math.sin(a) * s, life: 0.45 + Math.random() * 0.55, color, r: 2 + Math.random() * 4 });
+        }
+      }
+
+      function inputDown(e) {
+        if (e) e.preventDefault();
+        if (state === 'title' || state === 'over') reset();
+        else held = true;
+        try { if (e && e.pointerId != null) canvas.setPointerCapture(e.pointerId); } catch (_) {}
+      }
+      function inputUp(e) { if (e) e.preventDefault(); held = false; }
+      canvas.addEventListener('pointerdown', inputDown, { passive: false });
+      window.addEventListener('pointerup', inputUp, { passive: false });
+      window.addEventListener('pointercancel', inputUp, { passive: false });
+      window.addEventListener('keydown', e => { if (e.code === 'Space' || e.code === 'ArrowUp') { e.preventDefault(); if (!e.repeat) inputDown(); } });
+      window.addEventListener('keyup', e => { if (e.code === 'Space' || e.code === 'ArrowUp') inputUp(); });
+      window.addEventListener('blur', () => { held = false; });
+      document.addEventListener('visibilitychange', () => { if (document.hidden) held = false; });
+
+      function roundedRect(x, y, w, h, r) {
+        ctx.beginPath(); ctx.roundRect(x, y, w, h, r); ctx.fill();
+      }
+
+      function text(str, x, y, size, color, weight = 700, align = 'center', spacing = 0) {
+        ctx.save(); ctx.textAlign = align; ctx.textBaseline = 'middle'; ctx.fillStyle = color;
+        ctx.font = `${weight} ${size}px ui-rounded, "Avenir Next", Avenir, system-ui, sans-serif`;
+        if (spacing) {
+          const chars = [...str], total = chars.reduce((n, c) => n + ctx.measureText(c).width, 0) + spacing * (chars.length - 1);
+          let x0 = x - total / 2;
+          for (const c of chars) { ctx.fillText(c, x0, y); x0 += ctx.measureText(c).width + spacing; }
+        } else ctx.fillText(str, x, y);
+        ctx.restore();
+      }
+
+      function background(t) {
+        const sky = ctx.createLinearGradient(0, 0, 0, H);
+        sky.addColorStop(0, '#0b1730'); sky.addColorStop(0.48, '#101c35'); sky.addColorStop(1, '#07101e');
+        ctx.fillStyle = sky; ctx.fillRect(0, 0, W, H);
+        const glow = ctx.createRadialGradient(W * 0.68, H * 0.48, 20, W * 0.68, H * 0.48, 680);
+        glow.addColorStop(0, 'rgba(72,123,199,0.18)'); glow.addColorStop(1, 'rgba(16,28,53,0)');
+        ctx.fillStyle = glow; ctx.fillRect(0, 0, W, H);
+        for (const s of stars) {
+          const a = 0.25 + (Math.sin(t * 1.4 + s.phase) + 1) * 0.22;
+          ctx.globalAlpha = a; ctx.fillStyle = '#d5e6ff';
+          ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2); ctx.fill();
+        }
+        ctx.globalAlpha = 1;
+        // Faraway signal towers give the route a quiet sense of scale.
+        for (let i = 0; i < 8; i++) {
+          const x = i * 118 - ((t * 13) % 118);
+          const h = 160 + ((i * 91) % 280);
+          ctx.fillStyle = 'rgba(19,39,67,0.62)';
+          ctx.fillRect(x, H - h, 3, h);
+          ctx.fillStyle = `rgba(87,179,221,${0.16 + 0.1 * Math.sin(t + i)})`;
+          ctx.beginPath(); ctx.arc(x + 1.5, H - h, 4, 0, Math.PI * 2); ctx.fill();
+        }
+        ctx.fillStyle = 'rgba(88,163,196,0.035)';
+        for (let y = 0; y < H; y += 10) ctx.fillRect(0, y, W, 1);
+      }
+
+      function drawGate(g, t) {
+        const gap = Math.max(318, 386 - score * 2.2);
+        const top = g.center - gap * 0.5, bottom = g.center + gap * 0.5;
+        const pulse = 0.5 + 0.5 * Math.sin(t * 3 + g.pulse);
+        const wall = ctx.createLinearGradient(g.x, 0, g.x + gateW, 0);
+        wall.addColorStop(0, '#192b49'); wall.addColorStop(0.5, '#243e60'); wall.addColorStop(1, '#13233d');
+        ctx.fillStyle = wall;
+        roundedRect(g.x, -24, gateW, Math.max(0, top + 24), 12);
+        roundedRect(g.x, bottom, gateW, H - bottom + 24, 12);
+        ctx.fillStyle = `rgba(95,215,236,${0.24 + pulse * 0.25})`;
+        roundedRect(g.x - 5, top - 10, gateW + 10, 9, 5);
+        roundedRect(g.x - 5, bottom + 1, gateW + 10, 9, 5);
+        ctx.fillStyle = 'rgba(222,252,255,0.18)';
+        for (let y = 26; y < top - 28; y += 42) ctx.fillRect(g.x + 14, y, gateW - 28, 2);
+        for (let y = bottom + 34; y < H; y += 42) ctx.fillRect(g.x + 14, y, gateW - 28, 2);
+        // A floating signal spark makes each opening a little more inviting.
+        const sx = g.x + gateW / 2, sy = g.center + Math.sin(t * 2 + g.pulse) * 22;
+        ctx.save(); ctx.shadowBlur = 24; ctx.shadowColor = '#ffd978';
+        ctx.fillStyle = '#ffe6a0'; ctx.beginPath(); ctx.arc(sx, sy, 8 + pulse * 2, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+        return { top, bottom, sx, sy };
+      }
+
+      function drawPlayer(t) {
+        const trail = ctx.createLinearGradient(playerX - 130, player.y, playerX + 4, player.y);
+        trail.addColorStop(0, 'rgba(255,183,92,0)'); trail.addColorStop(1, 'rgba(255,198,105,0.68)');
+        ctx.strokeStyle = trail; ctx.lineWidth = 13; ctx.lineCap = 'round';
+        ctx.beginPath(); ctx.moveTo(playerX - 116, player.y + Math.sin(t * 8) * 5); ctx.lineTo(playerX - 10, player.y); ctx.stroke();
+        ctx.save(); ctx.shadowBlur = 34; ctx.shadowColor = '#ffd078';
+        const orb = ctx.createRadialGradient(playerX - 8, player.y - 9, 2, playerX, player.y, radius * 1.35);
+        orb.addColorStop(0, '#fff8d9'); orb.addColorStop(0.35, '#ffe098'); orb.addColorStop(1, '#ff9e5e');
+        ctx.fillStyle = orb; ctx.beginPath(); ctx.arc(playerX, player.y, radius, 0, Math.PI * 2); ctx.fill();
+        ctx.restore();
+        ctx.strokeStyle = 'rgba(255,248,219,0.7)'; ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.arc(playerX, player.y, radius + 8 + Math.sin(t * 6) * 2, 0, Math.PI * 2); ctx.stroke();
+      }
+
+      function drawHud() {
+        ctx.fillStyle = 'rgba(5,12,24,0.5)'; roundedRect(28, 34, W - 56, 92, 28);
+        text('GATES', 72, 67, 17, '#9cb2ce', 700, 'left', 2);
+        text(String(score).padStart(2, '0'), 72, 101, 32, '#f4f7ff', 800, 'left');
+        text(`BEST ${String(best).padStart(2, '0')}`, W - 68, 83, 19, '#c6d3e6', 700, 'right', 1);
+      }
+
+      function overlay() {
+        ctx.fillStyle = 'rgba(4,10,20,0.62)'; ctx.fillRect(0, 0, W, H);
+        if (state === 'title') {
+          ctx.save(); ctx.shadowBlur = 42; ctx.shadowColor = 'rgba(255,196,111,0.5)';
+          text('LIGHTLINE', W / 2, 422, 74, '#fff3cd', 900, 'center', 8); ctx.restore();
+          text('ONE LAST SIGNAL', W / 2, 491, 20, '#9edcf0', 800, 'center', 5);
+          ctx.fillStyle = 'rgba(255,255,255,0.07)'; roundedRect(74, 594, W - 148, 188, 30);
+          text('HOLD TO CLIMB', W / 2, 648, 26, '#fff0c5', 800, 'center', 3);
+          text('RELEASE TO FALL', W / 2, 700, 26, '#a8dced', 800, 'center', 3);
+          text('Thread the light gates. Carry the signal.', W / 2, 748, 17, '#c3cfe0', 500);
+          text('TAP AND HOLD TO BEGIN', W / 2, 1023, 19, '#ffe09a', 800, 'center', 3);
+          text('ONE INPUT. ONE LAST LIGHT.', W / 2, 1174, 13, '#7188a6', 700, 'center', 3);
+        } else {
+          text('SIGNAL LOST', W / 2, 485, 48, '#fff2d2', 900, 'center', 5);
+          text(`You passed ${score} ${score === 1 ? 'gate' : 'gates'}.`, W / 2, 558, 22, '#bed0e4', 600);
+          text(`PERSONAL BEST  ${String(best).padStart(2, '0')}`, W / 2, 630, 17, '#92dbeb', 800, 'center', 2);
+          ctx.strokeStyle = 'rgba(255,224,154,0.5)'; ctx.lineWidth = 2;
+          ctx.beginPath(); ctx.arc(W / 2, 836, 43, 0, Math.PI * 2); ctx.stroke();
+          text('↻', W / 2, 835, 47, '#ffe09a', 500);
+          text('TAP ANYWHERE TO TRY AGAIN', W / 2, 927, 18, '#fff0c5', 800, 'center', 2);
+        }
+      }
+
+      function update(dt) {
+        elapsed += dt;
+        if (state === 'play') {
+          speed = Math.min(460, 285 + score * 5);
+          player.vy += (held ? -1320 : 940) * dt;
+          player.vy = Math.max(-500, Math.min(600, player.vy));
+          player.y += player.vy * dt;
+          for (const g of gates) g.x -= speed * dt;
+          if (gates.length && gates[gates.length - 1].x < W + 10) addGate();
+          for (const g of gates) {
+            const gap = Math.max(318, 386 - score * 2.2);
+            const top = g.center - gap * 0.5, bottom = g.center + gap * 0.5;
+            if (playerX + radius > g.x && playerX - radius < g.x + gateW && (player.y - radius < top || player.y + radius > bottom)) {
+              state = 'over'; held = false; shake = 16; burst(playerX, player.y, '#ffac79', 28); break;
+            }
+            if (!g.passed && g.x + gateW < playerX - radius) {
+              g.passed = true; score++;
+              burst(playerX + 35, player.y, '#ffe59e', 10);
+              if (score > best) { best = score; try { localStorage.setItem('lightline-best', String(best)); } catch (_) {} }
+            }
+          }
+          if (player.y - radius < 0 || player.y + radius > H) {
+            state = 'over'; held = false; shake = 16; burst(playerX, player.y, '#ffac79', 28);
+          }
+          gates = gates.filter(g => g.x + gateW > -30);
+        }
+        for (const p of particles) { p.x += p.vx * dt; p.y += p.vy * dt; p.vy += 240 * dt; p.life -= dt; }
+        particles = particles.filter(p => p.life > 0);
+        shake = Math.max(0, shake - dt * 34);
+      }
+
+      function draw(t) {
+        ctx.save();
+        if (shake > 0) ctx.translate((Math.random() - 0.5) * shake, (Math.random() - 0.5) * shake);
+        background(t);
+        if (state === 'play' || state === 'over') {
+          for (const g of gates) drawGate(g, t);
+          for (const p of particles) {
+            ctx.globalAlpha = Math.max(0, p.life); ctx.fillStyle = p.color;
+            ctx.beginPath(); ctx.arc(p.x, p.y, p.r * Math.max(0.25, p.life), 0, Math.PI * 2); ctx.fill();
+          }
+          ctx.globalAlpha = 1; drawPlayer(t); drawHud();
+        } else {
+          const demo = { y: H * 0.53, vy: 0 }; player = demo;
+          drawGate({ x: 490 + Math.sin(t * 0.35) * 16, center: H * 0.52, pulse: 0.6 }, t);
+          drawPlayer(t); player = { y: H * 0.5, vy: 0 };
+        }
+        if (state === 'title' || state === 'over') overlay();
+        if (state === 'play') {
+          ctx.globalAlpha = held ? 0.86 : 0.48;
+          text(held ? 'CLIMB' : 'FALL', W / 2, H - 58, 13, held ? '#ffe09a' : '#9cb2ce', 800, 'center', 4);
+          ctx.globalAlpha = 1;
+        }
+        ctx.restore();
+      }
+
+      function frame(now) {
+        const dt = lastTime ? Math.min(0.032, (now - lastTime) / 1000) : 0;
+        lastTime = now;
+        update(dt); draw(now / 1000);
+        requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+    })();
+  </script>
+</body>
+</html>
