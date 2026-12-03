@@ -693,7 +693,7 @@ def main():
     tok_in, tok_out = st["tokens_in"], st["tokens_out"]
 
     # 5. assemble the desk
-    d2 = (d0 - timedelta(days=2)).isoformat()
+    d2, dn = (d0 - timedelta(days=2)).isoformat(), (d0 + timedelta(days=1)).isoformat()
     by_region = ", ".join(f"{v['name']} {v['kept']}" for v in per_region.values())
     reasons = ", ".join(f"{n} {k}" for k, n in drop.items() if n)
     check = (f"Link check (script, not the model): DeepSeek gave {given} items; {len(kept)} kept, each from its own search "
@@ -704,7 +704,7 @@ def main():
     lines = [f"# kimi capture — {day}", STANDIN, check,
              f"Writer: kimi | Model: DeepSeek {MODEL} via the DeepSeek API, own web search (stand-in for Kimi) | Time: {now} local "
              f"(America/Indiana/Indianapolis)",
-             f"Window: news dated {d2} to {day}, dates checked by the script | Sources: web via DeepSeek's own search engine, "
+             f"Window: news dated {d2} to {day} ({dn} also counts where Asia is already there), dates checked by the script | Sources: web via DeepSeek's own search engine, "
              f"local-language and English; every link opened by the script",
              f"Status: {'substantive' if verdict == 'ok' else 'thin'}", ""]
     for n, title in HEADINGS.items():
