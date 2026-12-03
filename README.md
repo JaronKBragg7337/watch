@@ -20,6 +20,7 @@ from what the system earns. Not this AI here and that AI there. `PLAIN.txt` is t
 | `deepseek/` | Windows task "Watch DeepSeek Reader", daily 03:40, runs `collectors/deepseek_read.py` (API credits, no subscription) | commits + pushes | **no** — reads the day's captures | Eastern reader |
 | `qwen/` | local Ollama on the MSI | commits | no | reader / summariser |
 | `kimi/` | **First Light** - Kimi Code CLI from the MSI (collectors/run_kimi.ps1), live since 2026-10-10 | 03:00 | yes | Eastern Hemisphere desk: 21 domains re-scoped + 22 calendars (kimi/DESK-PLAN.md, kimi/TASK.txt) |
+| `wire/` | **Rolling wire** - `collectors/run_wire.py`, no AI: free RSS/Atom feeds every hour + one Perplexity question every 3 h (Windows task "Watch Rolling Wire", :28) | commits + pushes hourly | feeds only | `wire/D.md` + `.jsonl` (new stories only, first-seen time), `wire/D-top.md` must-cover list. Since 2026-12-02 also an **East set**: 68 free Eastern Hemisphere feeds (China, Japan, Koreas, Taiwan, Southeast and South Asia, Middle East, Russia and Central Asia, Africa, Oceania) in their own languages, under `## East - <region>`, each line tagged place + language, state media labelled. It keeps running whether or not First Light writes. Test without touching anything: `run_wire.py --dry-run --out=<folder>` |
 | `brief/` | the organizer (a Grok bot) | reads every folder for the day, writes one brief | — | organizer |
 | `market-feed/` | the organizer | short packets for the trading bots (`YYYY-MM-DD.jsonl`, spec in FORMAT.md) | — | organizer |
 

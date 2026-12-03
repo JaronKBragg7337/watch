@@ -12,12 +12,22 @@ Registered as Windows task "Watch Rolling Wire": hourly at :28 (3:28 lands just 
     Indiana-Midwest evacuation or shelter -> one mailbox note per item to satya-twin and claude. Satya decides the level;
     this script never touches the safety signal and never drops a threat item.
   - commits only wire/ and pushes, at most once an hour.
+  - 12/2: EAST SET (FEEDS_EAST). Kimi's plan lapsed and First Light (the Eastern Hemisphere desk) can go dark, so the wire
+    also reads free feeds from Asia, the Middle East, Russia and Central Asia, Africa and Oceania, in their own languages
+    (state media kept and labelled). East items are tagged set/region/place/lang in the .jsonl and grouped under
+    "## East - <region>" in the .md. East has its own fair share per run (EAST_PER_FEED_CAP, EAST_RUN_CAP, round-robin
+    across feeds) so it neither crowds out nor is crowded out by the rest. Feeds are fetched in parallel; Google News one
+    at a time with a gap, old set first, East's Google News feeds taking turns (every 2-3 hours, all of them at 3:28),
+    and the rest of Google News skipped for the run after a second 429. Dedupe, labels and alerts are the same for East.
 
-Usage: run_wire.py [--no-push] [--no-perplexity] [--force-perplexity] [--no-alerts]
+Usage: run_wire.py [--no-push] [--no-perplexity] [--force-perplexity] [--no-alerts] [--dry-run [--out=DIR]]
+  --dry-run: fetch and dedupe for real, but write ONLY to DIR (default %TEMP%\\wire-dry-run): never wire/, never
+  wire_state.json, no mailbox notes, no Perplexity, no build_top, no git, no wire_runs.log line. Prints what East added.
 Key: PERPLEXITY_API_KEY in ~/.secrets/keys.env (never printed).
 """
-import hashlib, html, json, os, re, subprocess, sys, urllib.request
+import copy, hashlib, html, json, os, re, subprocess, sys, tempfile, time, urllib.request
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
@@ -38,6 +48,14 @@ ALERT_MAX_INDIVIDUAL = 8   # per run; anything beyond goes in ONE rollup note (n
 ALERT_WINDOW_H = 8         # only alert on items published in the last 8 hours (first run must not replay old news)
 FOLLOWUP_H = 6             # 11/17: same story (same safety words + 2 shared content words) alerted in the last 6 h = a follow-up,
                            # batched into ONE follow-up note per 3 h instead of a new alert per outlet (the DC dirty-bomb story came 8x)
+EAST_PER_FEED_CAP = 4      # 12/2: newest N per East feed per run (Xinhua, Yonhap, TASS, CLS, Al-Ahram each run 100+ a day)
+EAST_RUN_CAP = 25          # 12/2: new East items per run (~600 a day at most; the old set adds ~35 a run). Picked round-robin
+                           # across East feeds from where the last run stopped; the rest wait for the next run. Measured 12/2
+                           # 20:03: ~78 fresh East items an hour, from 48 of the 68 feeds, so an uncapped East set would add
+                           # ~1,800 lines a day and more than double the file the 3:45 writer reads.
+GN_GAP_S = 1.5             # 12/2: pause between Google News calls (a burst of ~150 got a 429 on 12/2); all of them run in one line
+GN_TIMEOUT = 15            # seconds per Google News call (direct feeds keep 20); they run one at a time, so this bounds the line
+GN_LINE_BUDGET_S = 240     # the Google News line stops after 4 minutes; the rest of it waits for the next run
 
 # (name, url, class). AP, Reuters and ISW direct feeds were dead/403 on 2026-11-05; they come via Google News (11/6).
 FEEDS = [
@@ -71,6 +89,97 @@ FEEDS = [
     ("WHO news", "https://www.who.int/rss-feeds/news-english.xml", "official"),
     ("NWS extreme alerts", "https://api.weather.gov/alerts/active.atom?status=actual&severity=Extreme", "official"),
 ]
+
+# ---- East set (12/2) -------------------------------------------------------------------------------------------
+# (name, url, class, "Region / Place", language, flags). Every feed was fetched live 12/3 ~00:45 UTC through read_feed():
+# 200 + real XML, 5+ items, newest under 48 h. Guides: kimi/DESK-PLAN.md and the domains in collectors/first_light_adds.log.
+# Flags: state = state-run outlet, labelled [state media] (official for what its government says about itself, a claim on
+# anything else; labelled, never dropped). slow = low-volume official source via Google News, checked every 3 hours
+# (00, 03 ... 21); East's other Google News feeds go every 2 hours (feed_jobs), to go easy on Google News.
+# tz=+HH:MM = the feed's dates carry no zone and are really this one (RBI writes IST).
+# East items must carry a date: an undated item would come back as "new" every two days once dedupe forgets it.
+# Left out on purpose: ForexFactory calendar (not a news feed, future-dated events, 429 after ~5 fetches), HKMA (dates are
+# midnight-only, so items look 8-24 h old and fall outside the window), Bank of Korea via Google News (the bank's own
+# English feed below is used), Korea Herald and Inquirer (wrong time zones), plus the finders' bench lists (backups).
+FEEDS_EAST = [
+    # East Asia
+    ("Xinhua English (via Google News)", "https://news.google.com/rss/search?q=site:english.news.cn+when:1d&hl=en-US&gl=US&ceid=US:en", "official", "East Asia / China", "en", "state"),
+    ("Xinhua Chinese (via Google News)", "https://news.google.com/rss/search?q=site:news.cn+when:1d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", "official", "East Asia / China", "zh", "state"),
+    ("China News Service", "https://www.chinanews.com.cn/rss/scroll-news.xml", "press", "East Asia / China", "zh", "state"),
+    ("Caixin Global (via Google News)", "https://news.google.com/rss/search?q=site:caixinglobal.com+when:2d&hl=en-US&gl=US&ceid=US:en", "press", "East Asia / China", "en", ""),
+    ("Cailian Press CLS (via Google News)", "https://news.google.com/rss/search?q=site:cls.cn+when:1d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", "press", "East Asia / China", "zh", ""),
+    ("China Foreign Ministry (via Google News)", "https://news.google.com/rss/search?q=site:mfa.gov.cn+when:7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", "official", "East Asia / China", "zh", "slow"),
+    ("China Commerce Ministry MOFCOM (via Google News)", "https://news.google.com/rss/search?q=site:www.mofcom.gov.cn+when:7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", "official", "East Asia / China", "zh", "slow"),
+    ("China NBS statistics (via Google News)", "https://news.google.com/rss/search?q=site:stats.gov.cn+when:7d&hl=en-US&gl=US&ceid=US:en", "official", "East Asia / China", "en", "slow"),
+    ("SCMP China", "https://www.scmp.com/rss/4/feed", "press", "East Asia / Hong Kong", "en", ""),
+    ("Focus Taiwan (CNA English)", "https://feeds.feedburner.com/rsscna/engnews", "press", "East Asia / Taiwan", "en", ""),
+    ("CNA Taiwan cross-strait", "https://feeds.feedburner.com/rsscna/mainland", "press", "East Asia / Taiwan", "zh-Hant", ""),
+    ("NHK News top stories", "https://news.web.nhk/n-data/conf/na/rss/cat0.xml", "press", "East Asia / Japan", "ja", ""),
+    ("Kyodo News English (via Google News)", "https://news.google.com/rss/search?q=site:english.kyodonews.net+when:1d&hl=en-US&gl=US&ceid=US:en", "press", "East Asia / Japan", "en", ""),
+    ("Bank of Japan", "https://www.boj.or.jp/en/rss/whatsnew.xml", "official", "East Asia / Japan", "en", ""),
+    ("Yonhap English", "https://en.yna.co.kr/RSS/news.xml", "press", "East Asia / South Korea", "en", ""),
+    ("Bank of Korea", "https://www.bok.or.kr/eng/bbs/E0000634/news.rss?menuNo=400069", "official", "East Asia / South Korea", "en", ""),
+    ("NK News", "https://www.nknews.org/feed/", "press", "East Asia / North Korea", "en", ""),
+    # Southeast Asia
+    ("CNA Asia", "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6511", "press", "Southeast Asia / Singapore", "en", "state"),
+    ("Lianhe Zaobao (via Google News)", "https://news.google.com/rss/search?q=site:zaobao.com.sg+when:1d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans", "press", "Southeast Asia / Singapore", "zh", ""),
+    ("Monetary Authority of Singapore (via Google News)", "https://news.google.com/rss/search?q=site:mas.gov.sg+when:7d&hl=en-US&gl=US&ceid=US:en", "official", "Southeast Asia / Singapore", "en", "slow"),
+    ("Bangkok Post", "https://www.bangkokpost.com/rss/data/most-recent.xml", "press", "Southeast Asia / Thailand", "en", ""),
+    ("Rappler", "https://www.rappler.com/feed/", "press", "Southeast Asia / Philippines", "en", ""),
+    ("VnExpress International", "https://e.vnexpress.net/rss/news.rss", "press", "Southeast Asia / Vietnam", "en", ""),
+    ("Antara English", "https://en.antaranews.com/rss/news.xml", "official", "Southeast Asia / Indonesia", "en", "state"),
+    ("ASEAN Secretariat", "https://asean.org/feed/", "official", "Southeast Asia / ASEAN", "en", ""),
+    # South Asia
+    ("The Hindu National", "https://www.thehindu.com/news/national/feeder/default.rss", "press", "South Asia / India", "en", ""),
+    ("RBI press releases", "https://www.rbi.org.in/pressreleases_rss.xml", "official", "South Asia / India", "en", "tz=+05:30"),
+    ("PIB India (via Google News)", "https://news.google.com/rss/search?q=site:pib.gov.in+when:1d&hl=en-IN&gl=IN&ceid=IN:en", "official", "South Asia / India", "en", ""),
+    ("Dainik Bhaskar", "https://www.bhaskar.com/rss-feed/1061/", "press", "South Asia / India", "hi", ""),
+    ("Dawn", "https://www.dawn.com/feeds/latest-news", "press", "South Asia / Pakistan", "en", ""),
+    ("Daily Jang", "https://jang.com.pk/rss/1/1", "press", "South Asia / Pakistan", "ur", ""),
+    ("The Daily Star Bangladesh (via Google News)", "https://news.google.com/rss/search?q=site:thedailystar.net+when:1d&hl=en-US&gl=US&ceid=US:en", "press", "South Asia / Bangladesh", "en", ""),
+    ("EconomyNext", "https://economynext.com/feed/", "press", "South Asia / Sri Lanka", "en", ""),
+    # Oceania
+    ("ABC Australia Just In", "https://www.abc.net.au/news/feed/51120/rss.xml", "press", "Oceania / Australia", "en", ""),
+    ("Reserve Bank of Australia (via Google News)", "https://news.google.com/rss/search?q=site:rba.gov.au+when:7d&hl=en-US&gl=US&ceid=US:en", "official", "Oceania / Australia", "en", "slow"),
+    # Middle East
+    ("The National (UAE)", "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml", "press", "Middle East / UAE", "en", ""),
+    ("Arab News (via Google News)", "https://news.google.com/rss/search?q=site:arabnews.com+when:1d&hl=en-US&gl=US&ceid=US:en", "press", "Middle East / Saudi Arabia", "en", ""),
+    ("Saudi Press Agency (via Google News)", "https://news.google.com/rss/search?q=site:spa.gov.sa+when:1d&hl=en-US&gl=US&ceid=US:en", "official", "Middle East / Saudi Arabia", "en", "state"),
+    ("Al Jazeera Arabic", "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9", "press", "Middle East / Qatar", "ar", ""),
+    ("Haaretz English", "https://www.haaretz.com/srv/haaretz-latest-headlines", "press", "Middle East / Israel", "en", ""),
+    ("Anadolu Agency", "https://www.aa.com.tr/en/rss/default?cat=guncel", "official", "Middle East / Turkey", "en", "state"),
+    ("IRNA English", "https://en.irna.ir/rss", "official", "Middle East / Iran", "en", "state"),
+    ("Iran International (Farsi)", "https://www.iranintl.com/fa/feed", "press", "Middle East / Iran", "fa", ""),
+    # Russia and Central Asia
+    ("TASS English", "https://tass.com/rss/v2.xml", "official", "Russia and Central Asia / Russia", "en", "state"),
+    ("Kremlin press service", "http://kremlin.ru/events/all/feed", "official", "Russia and Central Asia / Russia", "ru", ""),
+    ("Interfax", "https://www.interfax.ru/rss", "press", "Russia and Central Asia / Russia", "ru", ""),
+    ("Meduza English", "https://meduza.io/rss/en/all", "press", "Russia and Central Asia / Russia", "en", ""),
+    ("Bank of Russia", "https://www.cbr.ru/rss/RssNews", "official", "Russia and Central Asia / Russia", "ru", ""),
+    ("Kazinform English", "https://www.inform.kz/rss/eng.xml", "official", "Russia and Central Asia / Kazakhstan", "en", "state"),
+    ("Daryo English", "https://daryo.uz/en/rss-full/", "press", "Russia and Central Asia / Uzbekistan", "en", ""),
+    # Africa
+    ("AllAfrica latest", "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf", "press", "Africa / pan-African", "en", ""),
+    ("Africanews", "https://www.africanews.com/feed/rss", "press", "Africa / pan-African", "en", ""),
+    ("African Union (via Google News)", "https://news.google.com/rss/search?q=site:au.int+when:7d&hl=en-US&gl=US&ceid=US:en", "official", "Africa / African Union", "en", "slow"),
+    ("Premium Times Nigeria", "https://www.premiumtimesng.com/feed", "press", "Africa / Nigeria", "en", ""),
+    ("BusinessDay Nigeria", "https://businessday.ng/feed/", "press", "Africa / Nigeria", "en", ""),
+    ("Daily Maverick", "https://www.dailymaverick.co.za/dmrss/", "press", "Africa / South Africa", "en", ""),
+    ("News24 South Africa", "https://feeds.capi24.com/v1/Search/articles/news24/SouthAfrica/rss", "press", "Africa / South Africa", "en", ""),
+    ("Nation Kenya (via Google News)", "https://news.google.com/rss/search?q=site:nation.africa+when:2d&hl=en-US&gl=US&ceid=US:en", "press", "Africa / Kenya", "en", ""),
+    ("Business Daily Africa", "https://www.businessdailyafrica.com/bd/rss.xml", "press", "Africa / Kenya", "en", ""),
+    ("BBC Swahili", "https://feeds.bbci.co.uk/swahili/rss.xml", "press", "Africa / East Africa", "sw", ""),
+    ("Ahram Online (via Google News)", "https://news.google.com/rss/search?q=site:english.ahram.org.eg+when:2d&hl=en-US&gl=US&ceid=US:en", "press", "Africa / Egypt", "en", "state"),
+    ("Al-Ahram Arabic (via Google News)", "https://news.google.com/rss/search?q=site:gate.ahram.org.eg+when:2d&hl=ar&gl=EG&ceid=EG:ar", "press", "Africa / Egypt", "ar", "state"),
+    ("Central Bank of Egypt (via Google News)", "https://news.google.com/rss/search?q=site:cbe.org.eg+when:7d&hl=en-US&gl=US&ceid=US:en", "official", "Africa / Egypt", "en", "slow"),
+    ("CNBC Africa (via Google News)", "https://news.google.com/rss/search?q=site:cnbcafrica.com+when:2d&hl=en-US&gl=US&ceid=US:en", "press", "Africa / pan-African business", "en", ""),
+    ("RFI Afrique", "https://www.rfi.fr/fr/afrique/rss", "press", "Africa / Francophone", "fr", ""),
+    ("Jeune Afrique (via Google News)", "https://news.google.com/rss/search?q=site:jeuneafrique.com+when:2d&hl=fr&gl=FR&ceid=FR:fr", "press", "Africa / Francophone", "fr", ""),
+    # Blocs that span the hemisphere
+    ("OPEC (via Google News)", "https://news.google.com/rss/search?q=site:opec.org+when:7d&hl=en-US&gl=US&ceid=US:en", "official", "Multilateral / OPEC", "en", "slow"),
+    ("SCO Secretariat (via Google News)", "https://news.google.com/rss/search?q=site:sectsco.org+when:14d&hl=en-US&gl=US&ceid=US:en", "official", "Multilateral / SCO", "en", "slow"),
+]
+EAST_REGIONS = ["East Asia", "Southeast Asia", "South Asia", "Oceania", "Middle East", "Russia and Central Asia", "Africa", "Multilateral"]
 
 DOMAINS = [
     "01 crypto / on-chain / stablecoins", "02 stocks / macro / rates / labor", "03 AI / models / infra / pricing of intelligence",
@@ -143,11 +252,16 @@ def canon_url(u):
 
 
 def tokens(t):
-    return {w for w in re.findall(r"[a-z0-9]+", t.lower()) if w not in STOP and len(w) > 1}
+    # 12/2: any script's letters, not only a-z (same result for English). With a-z only, two different Chinese or Arabic
+    # headlines that share just "2026" looked identical and the second was dropped as a duplicate.
+    return {w for w in re.findall(r"[^\W_]+", t.lower()) if w not in STOP and len(w) > 1}
 
 
 def similar(a, b):
-    ta, tb = tokens(a), tokens(b)
+    return similar_t(tokens(a), tokens(b))
+
+
+def similar_t(ta, tb):
     if not ta or not tb:
         return False
     return len(ta & tb) / len(ta | tb) >= 0.7 or (min(len(ta), len(tb)) >= 5 and len(ta & tb) / min(len(ta), len(tb)) >= 0.9)
@@ -171,24 +285,29 @@ def fetch(url, timeout=20):
     return urllib.request.urlopen(req, timeout=timeout).read()
 
 
-def parse_date(s):
+def parse_date(s, naive_tz=timezone.utc):
+    """naive_tz: the zone to assume when a date carries none (UTC unless the feed says otherwise, e.g. RBI = IST)."""
     if not s:
         return None
     s = s.strip()
     try:
-        d = parsedate_to_datetime(s)
+        # 12/2: "+09:00" in a mail-style date (Korea Herald) was silently dropped and read as UTC; "+0900" parses right
+        d = parsedate_to_datetime(re.sub(r"\s([+-]\d\d):(\d\d)$", r" \1\2", s))
     except Exception:
         try:
             d = datetime.fromisoformat(s.replace("Z", "+00:00"))
         except Exception:
-            return None
+            try:   # 12/2: News24 writes "Wednesday Dec 02 2026 20:42:23" (UTC, checked against Google News)
+                d = datetime.strptime(s, "%A %b %d %Y %H:%M:%S")
+            except Exception:
+                return None
     if d.tzinfo is None:
-        d = d.replace(tzinfo=timezone.utc)
+        d = d.replace(tzinfo=naive_tz)
     return d.astimezone().replace(tzinfo=None)
 
 
-def read_feed(name, url, cls):
-    root = ET.fromstring(fetch(url))
+def read_feed(name, url, cls, timeout=20, naive_tz=timezone.utc):
+    root = ET.fromstring(fetch(url, timeout=timeout))
     out = []
     for node in root.iter():
         tag = node.tag.split("}")[-1]
@@ -208,7 +327,7 @@ def read_feed(name, url, cls):
         d = None
         for k in ("pubDate", "published", "updated", "date"):
             if k in kids:
-                d = parse_date(kids[k].text)
+                d = parse_date(kids[k].text, naive_tz)
                 if d:
                     break
         src = name
@@ -217,6 +336,75 @@ def read_feed(name, url, cls):
             title = re.sub(r"\s+-\s+" + re.escape(kids["source"].text.strip()) + r"$", "", title)
         out.append({"title": title, "url": link, "source": src, "cls": cls, "pub": d})
     return out
+
+
+def feed_jobs(every=False):
+    """Both feed lists as one list of dicts, old set first. Returns (jobs, n_waiting). To keep Google News calls near the old
+    set's level (AP and Reuters come through it and must not be rate-limited), East's Google News feeds take turns: the slow
+    official ones every 3 hours (00, 03 ... 21), the rest every 2 hours, half on even hours and half on odd; the 3:28 run just
+    before the 3:45 writer checks all of them. Every item is still seen: the feed window is 6 hours. every=True (dry run) too."""
+    jobs = [{"name": n, "url": u, "cls": c, "east": False, "tz": timezone.utc} for n, u, c in FEEDS]
+    waiting, turn = 0, 0
+    for ix, (n, u, c, where, lang, flags) in enumerate(FEEDS_EAST):
+        fl = flags.split()
+        if "news.google.com/" in u:
+            due = NOW.hour % 3 == 0 if "slow" in fl else (NOW.hour + turn) % 2 == 0
+            turn += "slow" not in fl
+            if not (due or every or NOW.hour == 3):
+                waiting += 1
+                continue
+        tz = timezone.utc
+        for f in fl:
+            m = re.match(r"tz=([+-])(\d\d):(\d\d)$", f)
+            if m:
+                tz = timezone((1 if m.group(1) == "+" else -1) * timedelta(hours=int(m.group(2)), minutes=int(m.group(3))))
+        region, _, place = where.partition(" / ")
+        jobs.append({"name": n, "url": u, "cls": c, "east": True, "tz": tz, "region": region, "place": place or region,
+                     "lang": lang, "state": "state" in fl, "ix": ix})
+    for j in jobs:
+        j["timeout"] = GN_TIMEOUT if "news.google.com/" in j["url"] else 20
+    return jobs, waiting
+
+
+def fetch_all(jobs):
+    """[(items or None, error or None)] in the same order as jobs. The feeds are fetched side by side (waiting on the network,
+    not the CPU). Google News feeds go one at a time with GN_GAP_S between them, in list order (old set first); a 429 gets
+    one retry, and after a second 429 the rest of Google News is skipped for this run instead of hammering it. One bad feed
+    never stops the others."""
+    res = [None] * len(jobs)
+
+    def one(k):
+        j = jobs[k]
+        try:
+            res[k] = (read_feed(j["name"], j["url"], j["cls"], timeout=j["timeout"], naive_tz=j["tz"]), None)
+        except Exception as e:
+            res[k] = (None, str(e)[:80])
+
+    gn = [k for k, j in enumerate(jobs) if "news.google.com/" in j["url"]]
+
+    def google_line():
+        hit, t0 = None, time.time()
+        for n, k in enumerate(gn):
+            if not hit and time.time() - t0 > GN_LINE_BUDGET_S:
+                hit = f"the Google News line ran past {GN_LINE_BUDGET_S} s"
+            if hit:
+                res[k] = (None, f"skipped: {hit} earlier this run")
+                continue
+            if n:
+                time.sleep(GN_GAP_S)
+            one(k)
+            if res[k][1] and "429" in res[k][1]:   # one 429 can be a blip (12/2 19:28: Reuters and World got one, AP and ISW
+                time.sleep(8)                      # did not): wait and try once more; a second 429 ends the line for this run
+                one(k)
+                if res[k][1] and "429" in res[k][1]:
+                    hit = "Google News answered 429 twice"
+
+    gs = set(gn)
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        futs = [ex.submit(google_line)] + [ex.submit(one, k) for k in range(len(jobs)) if k not in gs]
+        for f in futs:
+            f.result()
+    return res
 
 
 # ---- Perplexity ------------------------------------------------------------------------------------------------
@@ -284,20 +472,35 @@ def load_items(day):
 
 
 def render(day, items, notes, fails):
-    by = {}
+    by, east = {}, {}
     for it in items:
-        by.setdefault(it["domain"], []).append(it)
+        if it.get("set") == "east":
+            east.setdefault(it.get("region") or "Other", []).append(it)
+        else:
+            by.setdefault(it["domain"], []).append(it)
     n_src = len({i["source"] for i in items})
+    n_east = sum(len(v) for v in east.values())
     out = [f"# wire capture — {day}",
            f"Writer: wire | Model: RSS/Atom + Perplexity Sonar, rolling (hourly feeds, Perplexity every 3h) | Time: {NOW.strftime('%H:%M')} (last update) | Window: whole local day, new stories only | Sources: {n_src} different outlets/feeds",
            "Status: " + ("substantive" if len(items) >= 12 else "thin" if items else "unavailable"),
            "Times below are when the wire FIRST SAW the story, not when it happened. Labels: press items are [claim] unless an official source; "
-           "Perplexity lines keep Perplexity's own observed/claim label.", ""]
+           "Perplexity lines keep Perplexity's own observed/claim label.",
+           f"East set (added 12/2, First Light's beat: Asia, the Middle East, Russia and Central Asia, Africa, Oceania): {n_east} items today from "
+           f"{len(FEEDS_EAST)} Eastern feeds, under the '## East - <region>' headings after the topic sections. Each line carries [place · language]; "
+           "headlines stay in their own language (zh Chinese, ja Japanese, ar Arabic, ru Russian, fa Farsi, hi Hindi, ur Urdu, fr French, sw Swahili). "
+           "[state media] = a government-run outlet: official for what that government says about itself, a claim on anything else.", ""]
     for dom in DOMAINS:
         if dom in by:
             out.append(f"## {dom}")
             for it in sorted(by[dom], key=lambda x: x["seen"]):
                 out.append(f"- [{it['seen']} local] [{it['label']}] [{it['cls']}] {it['title']} — {it['source']} — {it['url']} — money: none")
+            out.append("")
+    for reg in EAST_REGIONS + sorted(set(east) - set(EAST_REGIONS)):
+        if reg in east:
+            out.append(f"## East - {reg}")
+            for it in sorted(east[reg], key=lambda x: x["seen"]):
+                tag = " · ".join([it.get("place") or reg, it.get("lang") or "?"] + (["state media"] if it.get("state_media") else []))
+                out.append(f"- [{it['seen']} local] [{it['label']}] [{it['cls']}] [{tag}] {it['title']} — {it['source']} — {it['url']} — money: none")
             out.append("")
     out += ["## Persistence", "Rolling wire: a story already in today's or yesterday's wire is not added again.", "",
             "## Silences", "Stories no feed or Perplexity question surfaced in the window do not appear here.", "",
@@ -433,8 +636,15 @@ def push(day):
 
 
 def main():
+    t0 = time.time()
     args = set(sys.argv[1:])
-    os.makedirs(WIRE, exist_ok=True)
+    dry = "--dry-run" in args   # 12/2: test mode. Reads the real wire and state, writes only to the --out folder.
+    out_dir = next((a.split("=", 1)[1] for a in args if a.startswith("--out=")), os.path.join(tempfile.gettempdir(), "wire-dry-run"))
+    if dry:
+        args |= {"--no-perplexity", "--no-push"}
+        os.makedirs(out_dir, exist_ok=True)
+    else:
+        os.makedirs(WIRE, exist_ok=True)
     state = {}
     try:
         state = json.load(open(STATE, encoding="utf-8"))
@@ -443,21 +653,35 @@ def main():
     today = load_items(DAY)
     known = today + load_items(YDAY)
     seen_urls = {canon_url(i["url"]) for i in known}
-    titles = [i["title"] for i in known]
+    title_toks = [tokens(i["title"]) for i in known]   # tokenised once (was re-tokenised for every candidate)
     first_run_today = not today
 
-    cand, fails = [], []
-    for name, url, cls in FEEDS:
-        try:
-            got = read_feed(name, url, cls)
-        except Exception as e:
-            fails.append(f"{name}: {str(e)[:80]}")
+    jobs, gn_waiting = feed_jobs(every=dry)
+    results = fetch_all(jobs)
+    cand, fails, east_lists, east_undated = [], [], [], 0
+    for j, (got, err) in zip(jobs, results):
+        if err is not None:
+            fails.append(f"{j['name']}: {err}")
             continue
-        recent = [g for g in got if g["pub"] is None or g["pub"] >= NOW - timedelta(hours=FEED_WINDOW_H)]
-        recent.sort(key=lambda g: g["pub"] or NOW, reverse=True)
-        for g in recent[:PER_FEED_CAP]:
-            g["label"] = "observed" if cls == "official" else "claim"
-            cand.append(g)
+        label = "observed" if j["cls"] == "official" else "claim"
+        if not j["east"]:
+            recent = [g for g in got if g["pub"] is None or g["pub"] >= NOW - timedelta(hours=FEED_WINDOW_H)]
+            recent.sort(key=lambda g: g["pub"] or NOW, reverse=True)
+            for g in recent[:PER_FEED_CAP]:
+                g["label"] = label
+                cand.append(g)
+            continue
+        east_undated += sum(1 for g in got if g["pub"] is None)
+        # a Google News hit on a section or author page has no headline ("- African Union" once the outlet is cut off)
+        got = [g for g in got if g["title"].strip(" -|\u2013\u2014").lower() not in ("", g["source"].split(" via ")[0].strip().lower())]
+        recent = [g for g in got if g["pub"] is not None and g["pub"] >= NOW - timedelta(hours=FEED_WINDOW_H)]
+        recent.sort(key=lambda g: g["pub"], reverse=True)
+        for g in recent[:EAST_PER_FEED_CAP]:
+            g.update(label=label, east=j)
+            outlet, via, rest = g["source"].partition(" via ")
+            if via and not re.search(r"[A-Za-z]", outlet):   # "وكالة الأنباء السعودية via ...": add the feed's own name so the
+                g["source"] = f"{outlet} ({j['name'].replace(' (via Google News)', '')}) via {rest}"   # outlet counts on the must-cover list
+        east_lists.append(recent[:EAST_PER_FEED_CAP])
 
     notes, cost = [], 0.0
     if "--no-perplexity" not in args:
@@ -468,26 +692,69 @@ def main():
         except Exception as e:
             notes.append(f"Perplexity failed: {str(e)[:100]}")
 
-    new = []
-    for g in cand:
-        cu = canon_url(g["url"])
-        if cu in seen_urls or any(similar(g["title"], t) for t in titles):
-            continue
+    def fresh(g):
+        cu, tk = canon_url(g["url"]), tokens(g["title"])
+        if cu in seen_urls or any(similar_t(tk, t) for t in title_toks):
+            return False
         seen_urls.add(cu)
-        titles.append(g["title"])
+        title_toks.append(tk)
+        return True
+
+    def item(g):
         it = {"seen": NOW.strftime("%H:%M"), "title": g["title"], "source": g["source"], "url": g["url"], "cls": g["cls"], "label": g["label"],
               "domain": domain_of(g["title"]), "pplx": bool(g.get("pplx")), "pub": g["pub"].isoformat(timespec="minutes") if g.get("pub") else None}
+        j = g.get("east")
+        if j:
+            it.update({"set": "east", "region": j["region"], "place": j["place"], "lang": j["lang"]})
+            if j["state"]:
+                it["state_media"] = True
         it["pub_dt"] = g.get("pub")
-        new.append(it)
+        return it
+
+    new = [item(g) for g in cand if fresh(g)]
+    # East after the old set, so nothing the old set already carries changes. Round-robin across East feeds, one item per feed
+    # per round, starting at the feed after the last one served (wire_state "east_next"), so a busy wire (Xinhua, Yonhap,
+    # TASS) cannot fill East's share alone and no feed waits more than a few runs. Over the cap = left for the next run
+    # (still in its feed's newest few inside the 6-hour window), not written anywhere.
+    east_lists = [lst for lst in east_lists if lst]
+    rr = []
+    if east_lists:
+        nxt = state.get("east_next", 0) if isinstance(state.get("east_next"), int) else 0
+        k0 = next((k for k, lst in enumerate(east_lists) if lst[0]["east"]["ix"] >= nxt), 0)
+        order = east_lists[k0:] + east_lists[:k0]
+        rr = [lst[r] for r in range(EAST_PER_FEED_CAP) for lst in order if r < len(lst)]
+    n_east, east_held = 0, 0
+    for g in rr:
+        if n_east >= EAST_RUN_CAP:
+            east_held += canon_url(g["url"]) not in seen_urls
+            continue
+        if fresh(g):
+            new.append(item(g))
+            n_east += 1
+            state["east_next"] = (g["east"]["ix"] + 1) % len(FEEDS_EAST)
+    if east_held:
+        notes.append(f"East share full ({EAST_RUN_CAP} this run): about {east_held} more East items wait for the next run")
+    if east_undated:
+        notes.append(f"{east_undated} undated East items skipped (an undated item would come back as new every two days)")
 
     n_alert, n_sent = (0, 0)
     if new and "--no-alerts" not in args:
-        n_alert, n_sent = alert(new, state=state)
+        if dry:   # count what WOULD alert, on a copy of the state: no mailbox note, nothing remembered
+            n_alert, n_sent = alert(new, send=False, state=copy.deepcopy(state))
+        else:
+            n_alert, n_sent = alert(new, state=state)
     for it in new:
         it.pop("pub_dt", None)
         it.pop("alert_hits", None)
 
     all_today = today + new
+    if dry:
+        open(os.path.join(out_dir, f"{DAY}.md"), "w", encoding="utf-8").write(render(DAY, all_today, notes, fails))
+        with open(os.path.join(out_dir, f"{DAY}-new.jsonl"), "w", encoding="utf-8") as f:
+            for it in new:
+                f.write(json.dumps(it, ensure_ascii=False) + "\n")
+        dry_report(jobs, results, new, all_today, fails, notes, n_alert, east_held, out_dir, time.time() - t0)
+        return
     if new or not os.path.exists(os.path.join(WIRE, f"{DAY}.md")):
         with open(jl_path(DAY), "a", encoding="utf-8") as f:
             for it in new:
@@ -496,6 +763,7 @@ def main():
     state["pplx"] = [c for c in state.get("pplx", []) if c["ts"] >= (NOW - timedelta(days=62)).strftime("%Y-%m-%d")]
     json.dump(state, open(STATE, "w", encoding="utf-8"))
 
+    t_feeds = time.time() - t0
     try:   # must-cover list (11/6): always fresh next to the wire; the hourly push below carries it
         import build_top
         build_top.build(DAY)
@@ -513,17 +781,44 @@ def main():
             with open(flag, "w", encoding="utf-8") as fh:
                 fh.write(status)
     month_spend = sum(c["cost"] for c in state.get("pplx", []) if c["ts"].startswith(NOW.strftime("%Y-%m")))
-    msg = (f"{NOW:%Y-%m-%d %H:%M} wire: {len(new)} new items (day total {len(all_today)}), feeds failed {len(fails)}/{len(FEEDS)}, "
-           f"safety matches {n_alert} (notes sent {n_sent}), perplexity cost ${cost:.4f} (month ${month_spend:.3f}), {status}")
+    n_east_day = sum(1 for i in all_today if i.get("set") == "east")
+    msg = (f"{NOW:%Y-%m-%d %H:%M} wire: {len(new)} new items (day total {len(all_today)}), east {n_east} new (day {n_east_day}, held {east_held}), "
+           f"feeds failed {len(fails)}/{len(jobs)}, safety matches {n_alert} (notes sent {n_sent}), perplexity cost ${cost:.4f} "
+           f"(month ${month_spend:.3f}), {status}, {t_feeds:.0f}s feeds + {time.time() - t0 - t_feeds:.0f}s top/push")
     print(msg)
     for f in fails:
         print("  feed fail:", f)
     for n in notes:
         print("  ", n)
+    print(f"   {gn_waiting} East Google News feeds sat this hour out (they take turns; the 6-hour window still covers them)")
     try:
         open(os.path.join(WATCH, "collectors", "wire_runs.log"), "a", encoding="utf-8").write(msg + "\n")
     except OSError:
         pass
+
+
+def dry_report(jobs, results, new, all_today, fails, notes, n_alert, east_held, out_dir, secs):
+    east_new = [i for i in new if i.get("set") == "east"]
+    print(f"DRY RUN {NOW:%Y-%m-%d %H:%M} ({secs:.0f}s): nothing written to wire/ or wire_state.json, no notes sent, no push.")
+    print(f"  new items: {len(new)} ({len(new) - len(east_new)} old set, {len(east_new)} East); East over its share, held: about {east_held}")
+    print("  (a dry run checks every East feed; a normal run lets East's Google News feeds take turns, every 2 or 3 hours)")
+    print(f"  safety-word matches that WOULD alert: {n_alert}")
+    print(f"  feeds fetched: {len(jobs)} ({sum(1 for j in jobs if j['east'])} East); failed: {len(fails)}")
+    for f in fails:
+        print("    fail:", f)
+    for n in notes:
+        print("   ", n)
+    print("  East by feed (fetched / dated inside 6 h / new this run, newest-oldest publish time local):")
+    for j, (got, err) in zip(jobs, results):
+        if not j["east"] or err is not None:
+            continue
+        win = [g for g in got if g["pub"] and g["pub"] >= NOW - timedelta(hours=FEED_WINDOW_H)]
+        mine = [i for i in east_new if i["source"] == j["name"] or i["source"].endswith(" via " + j["name"])]
+        pubs = sorted(i["pub"] for i in mine if i["pub"])
+        span = f"{pubs[-1][5:16]} .. {pubs[0][5:16]}" if pubs else "-"
+        future = sum(1 for g in got if g["pub"] and g["pub"] > NOW + timedelta(minutes=10))
+        print(f"    {j['region'][:12]:12} {j['name'][:46]:46} {len(got):4} {len(win):4} {len(mine):3}  {span}" + (f"  FUTURE-DATED {future}" if future else ""))
+    print(f"  files: {os.path.join(out_dir, DAY + '.md')} and {DAY}-new.jsonl in the same folder")
 
 
 if __name__ == "__main__":

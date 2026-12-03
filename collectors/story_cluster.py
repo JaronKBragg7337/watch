@@ -13,7 +13,7 @@ No AI, no network: plain word overlap, weighted so rare words (names, numbers) c
 Roundup lines ("Morning Rundown", "First Thing", "Up First", ...) are left out: they mention many stories and would glue
 unrelated clusters together.
 """
-import json, math, os, re
+import heapq, json, math, os, re
 from datetime import datetime, timedelta
 
 from run_wire import safety_hits, canon_url, STOP  # same safety words as the wire hook
@@ -74,6 +74,15 @@ OUTLET_ALIAS = {"theguardian": "guardian", "guardian": "guardian", "bbcnews": "b
                 "nytimes": "nyt", "newyorktimes": "nyt", "washingtonpost": "wapo", "washpost": "wapo", "timesofisrael": "timesofisrael",
                 "englishnewscn": "xinhua", "xinhuanet": "xinhua", "news": "xinhua", "cnn": "cnn", "politico": "politico",
                 "thehill": "thehill", "bbcco": "bbc", "bbccouk": "bbc", "straitstimes": "straitstimes", "aa": "anadolu", "aacomtr": "anadolu", "mobilaacomtr": "anadolu"}
+# 12/2: the wire's East set names its own feeds ("TASS English", "The National (UAE)", "SCMP China"); the same outlet arriving
+# through Google News under its plain name must count once, not twice, on the must-cover list
+OUTLET_ALIAS.update({"tassenglish": "tass", "nationaluae": "national", "haaretzenglish": "haaretz", "irnaenglish": "irna",
+                     "anadoluagency": "anadolu", "meduzaenglish": "meduza", "kazinformenglish": "kazinform", "daryoenglish": "daryo",
+                     "yonhapenglish": "yonhap", "yonhapnewsagency": "yonhap", "abcaustraliajustin": "abcaustralia",
+                     "hindunational": "hindu", "scmpchina": "scmp", "southchinamorningpost": "scmp", "cnaasia": "cna",
+                     "focustaiwancnaenglish": "focustaiwan", "antaraenglish": "antara", "vnexpressinternational": "vnexpress",
+                     "allafricalatest": "allafrica", "news24southafrica": "news24", "premiumtimesnigeria": "premiumtimes",
+                     "businessdaynigeria": "businessday", "kremlinpressservice": "kremlin", "nhknewstopstories": "nhk"})
 
 
 def norm_outlet(name):
@@ -212,26 +221,40 @@ def cluster(items, thresh=0.5):
             best["items"].append(it)
         else:
             clusters.append({"items": [it]})
-    # merge pass: two clusters whose cores match
+    # merge pass: two clusters whose cores match.
+    # 12/2: a pair's verdict depends only on the two clusters' lines, and clusters only grow, so a "no" is remembered per
+    # (cluster, size) pair and each cluster's rare names are kept per size. The rescan after every merge is then a lookup per
+    # pair instead of recomputing every score: same merges, same order, same result (checked on the 12/1 and 12/2 wire);
+    # 86 s on 1,392 lines before, which the Eastern feed set would have pushed past the wire task's 20-minute limit.
+    no, rare, gone = set(), {}, []
+
+    def rare_names(c):
+        k = (id(c), len(c["items"]))
+        if k not in rare:
+            rare[k] = {s for x in c["items"] for s, nm in x["w"] if nm and idf.get(s, 0) >= NAME_IDF}
+        return rare[k]
     changed = True
     while changed:
         changed = False
         for i in range(len(clusters)):
             for j in range(i + 1, len(clusters)):
                 a, b = clusters[i], clusters[j]
-                sa = sorted((_score(x["set"], y["set"], idf) for x in a["items"] for y in b["items"]), reverse=True)
-                na = {s for x in a["items"] for s, nm in x["w"] if nm and idf.get(s, 0) >= NAME_IDF}
-                nb = {s for x in b["items"] for s, nm in x["w"] if nm and idf.get(s, 0) >= NAME_IDF}
-                if len(na & nb) >= 2 and len(a["items"]) + len(b["items"]) <= 6 and sa and sa[0] >= 0.3:   # same two rare names (Marco Rubio, Russell Brand) = same story
+                key = (id(a), len(a["items"]), id(b), len(b["items"]))
+                if key in no:
+                    continue
+                sa = heapq.nlargest(3, (_score(x["set"], y["set"], idf) for x in a["items"] for y in b["items"]))
+                n_pairs = len(a["items"]) * len(b["items"])
+                if len(rare_names(a) & rare_names(b)) >= 2 and len(a["items"]) + len(b["items"]) <= 6 and sa and sa[0] >= 0.3:   # same two rare names (Marco Rubio, Russell Brand) = same story
                     a["items"] += b["items"]
-                    del clusters[j]
+                    gone.append(clusters.pop(j))   # kept so its id is never reused while the memo lives
                     changed = True
                     break
-                if sa and sa[0] >= max(thresh, 0.6) and (len(sa) < 6 or sa[min(2, len(sa) - 1)] >= thresh * 0.8):
+                if sa and sa[0] >= max(thresh, 0.6) and (n_pairs < 6 or sa[min(2, n_pairs - 1)] >= thresh * 0.8):
                     a["items"] += b["items"]
-                    del clusters[j]
+                    gone.append(clusters.pop(j))
                     changed = True
                     break
+                no.add(key)
             if changed:
                 break
     for c in clusters:
