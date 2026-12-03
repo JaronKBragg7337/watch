@@ -180,6 +180,21 @@ FEEDS_EAST = [
     ("SCO Secretariat (via Google News)", "https://news.google.com/rss/search?q=site:sectsco.org+when:14d&hl=en-US&gl=US&ceid=US:en", "official", "Multilateral / SCO", "en", "slow"),
 ]
 EAST_REGIONS = ["East Asia", "Southeast Asia", "South Asia", "Oceania", "Middle East", "Russia and Central Asia", "Africa", "Multilateral"]
+CJK_RE = re.compile(r"[぀-ヿ㐀-鿿가-힯]")
+
+
+def gn_page_name(title):
+    """12/2 (verifier): a Google News site: search also returns section, author and index pages. In one run 4 of the 25 East
+    items were such pages ("News & Events", "Features | PIB", "Kevin J. Kelley", "驻外报道" = 'overseas reports'), each taking
+    a slot from a real story. The headline is the longest piece between ' | ' / ' - ' separators; under 4 words (under 8
+    characters in Chinese, Japanese or Korean) it is a page name, not a story. Checked on 300 East Google News items over
+    36 h: 15 dropped, about 12 of them page names. A title with a safety word is always kept. East Google News feeds only."""
+    if safety_hits(title):
+        return False
+    head = max(re.split(r"\s+[|–—-]\s+", title.strip()), key=len).strip(" -|–—")
+    if CJK_RE.search(head):
+        return len(re.sub(r"\s", "", head)) < 8
+    return len(head.split()) < 4
 
 DOMAINS = [
     "01 crypto / on-chain / stablecoins", "02 stocks / macro / rates / labor", "03 AI / models / infra / pricing of intelligence",
@@ -658,7 +673,7 @@ def main():
 
     jobs, gn_waiting = feed_jobs(every=dry)
     results = fetch_all(jobs)
-    cand, fails, east_lists, east_undated = [], [], [], 0
+    cand, fails, east_lists, east_undated, east_pages = [], [], [], 0, 0
     for j, (got, err) in zip(jobs, results):
         if err is not None:
             fails.append(f"{j['name']}: {err}")
@@ -674,6 +689,10 @@ def main():
         east_undated += sum(1 for g in got if g["pub"] is None)
         # a Google News hit on a section or author page has no headline ("- African Union" once the outlet is cut off)
         got = [g for g in got if g["title"].strip(" -|\u2013\u2014").lower() not in ("", g["source"].split(" via ")[0].strip().lower())]
+        if "news.google.com/" in j["url"]:
+            n0 = len(got)
+            got = [g for g in got if not gn_page_name(g["title"])]
+            east_pages += n0 - len(got)
         recent = [g for g in got if g["pub"] is not None and g["pub"] >= NOW - timedelta(hours=FEED_WINDOW_H)]
         recent.sort(key=lambda g: g["pub"], reverse=True)
         for g in recent[:EAST_PER_FEED_CAP]:
@@ -736,6 +755,8 @@ def main():
         notes.append(f"East share full ({EAST_RUN_CAP} this run): about {east_held} more East items wait for the next run")
     if east_undated:
         notes.append(f"{east_undated} undated East items skipped (an undated item would come back as new every two days)")
+    if east_pages:
+        notes.append(f"{east_pages} East Google News hits were section or author pages, not stories, and were skipped")
 
     n_alert, n_sent = (0, 0)
     if new and "--no-alerts" not in args:
