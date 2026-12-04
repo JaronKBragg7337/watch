@@ -82,9 +82,9 @@ TODAY = dt.date.fromisoformat(DAY)
 MD = f"{TODAY.month}/{TODAY.day}"
 
 
-def say(*a):
+def say(*a, **kw):
     try:
-        print(*a, flush=True)
+        print(*a, flush=True, **kw)
     except Exception:
         pass
 
