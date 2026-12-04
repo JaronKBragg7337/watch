@@ -3,6 +3,15 @@ Stories moved out of stories/LEDGER.md: closed after 21 quiet days, or moved at 
 Same labels and shape as the ledger. If one of these comes back in the news, the updater moves it back to LEDGER.md with its history.
 Newest moves at the top.
 
+<!-- moved 12/4/2026 by update_ledger.py -->
+
+## [epstein] Epstein files: the second transparency bill (since 11/8; last seen 12/3)
+- Now: Congress passed a second Epstein files bill (House 12/1, Senate 12/2). It is on Trump's desk; no signing seen as of 12/4.
+- Confirmed: House passed H.R. 185 by 419-4 (12/1); it lets state attorneys general and survivors sue for unredacted records. Senate passed it by voice vote (12/2). The first Epstein Files Transparency Act was signed 11/19/2025.
+- Claims still open: A forensic expert says autopsy images point to homicide (11/16); suicide is still the official ruling.
+- Settled since: Massie's push to force a vote (11/13) became the 12/1 vote.
+- Watch for: a signing or veto; the first state lawsuit.
+
 <!-- moved 12/4/2026 at build: still open, quieter than the 25 in the ledger -->
 
 ## [faa] FAA nationwide ground stop and the router failure (since 11/13; last seen 12/3)

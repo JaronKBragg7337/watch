@@ -5,6 +5,46 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/4/2026 (claude-sonnet-5-5)
+- [huang] Hearing ran 3+ hours; Trump defended Huang the day after -> perplexity/2026-12-04.md
+- [huang] No successor lined up at Nvidia (headline) -> perplexity/2026-12-04.md
+- [hormuz] IRGC: "violating" tanker exploded east of the Strait after hitting mines, under US air cover -> kimi/2026-12-04.md
+- [hormuz] Al Jazeera maps about 150 ship attacks -> claude/2026-12-04.md
+- [iran-war] Ghalibaf: Tehran welcomes moves toward regional security -> deepseek/2026-12-04.md
+- [ukraine-strikes] UN: 33 killed, 217 hurt in three cities since 12/1 -> kimi/2026-12-04.md
+- [ukraine-strikes] Mall: police 4 dead, 26 hurt; Guardian headline 5 and 19; Kyiv mourning day -> grok/2026-12-04.md
+- [ukraine-strikes] Zelensky awaits Pentagon interceptor sign-off; Germany summoned ambassador; Iris-T no number -> grok/2026-12-04.md
+- [peace-talks] Advisers met senators; Witkoff, Kushner and Rubio meetings described as planned -> grok/2026-12-04.md
+- [russia-europe] Denmark-France nuclear framework, Nuclear Steering Group -> grok/2026-12-04.md
+- [russia-europe] Russia says Britain and France plan nuclear war; they call it fake -> perplexity/2026-12-04.md
+- [houthis] Riyadh tower hit: two Saudis and two Egyptians hurt; Houthis claim four attacks -> kimi/2026-12-04.md
+- [israel-gov] Talks back on track; hinge on two rabbis before Sunday -> claude/2026-12-04.md
+- [gaza] Jeffers: 500 troops early 2027, Kerem Shalom hub, Rafah base; 22,500 tents, boy drowned -> kimi/2026-12-04.md
+- [gaza] Meningitis warning from a hospital spokesman -> kimi/2026-12-04.md
+- [crypto-ai] Bitcoin about $51,400, down 9.7%; Coinbase -9.9%, Strategy -15.5% -> codex/2026-12-04.md
+- [crypto-ai] ONCD, NSA and CISA joint statement; eight firms back it -> codex/2026-12-04.md
+- [markets] ISM services 55.8; Thursday closes; Kospi -5.01%; FTSE record -> codex/2026-12-04.md
+- [rates] India hikes 50 bp to 6%; mortgage 7.21%; Brent $92.47; BoJ 1.5% -> perplexity/2026-12-04.md
+- [rates] RBA 12/8 at 4.85% -> kimi/2026-12-04.md
+- [ai-labs] Pillowfort; MiniMax M4 -> codex/2026-12-04.md
+- [ant-ipo] Reconstitution results due 12/11 -> codex/2026-12-04.md
+- [north-korea] Kim home by train; strategic talks next week -> kimi/2026-12-04.md
+- [yoon] Seoul High Court cuts Yoon to 23 years; separate life term stays -> grok/2026-12-04-gaps.md
+- [lebanon-syria] Assad adviser held in France over 2013 attack -> claude/2026-12-04.md
+- [sudan] Saudi will continue Quad; Guterres on 19M hungry -> kimi/2026-12-04.md
+- [outbreaks] CDC 12/1 country breakdown -> grok/2026-12-04.md
+
+Changes:
+- New story [yoon]: Seoul High Court cut Yoon's drone-case sentence to 23 years from 30 (separate from his February life term).
+- Archived [epstein] (last seen 12/3, oldest of the quiet stories) to keep the ledger at 25.
+- [huang] Restored the Confirmed fact that during their contacts he "did not believe" Alice Huang was a spy (12/3 testimony), plus the original wording of the 11/23 national-security line.
+- [peace-talks] Corrected: the Witkoff, Kushner and Rubio meetings are reported as planned, not confirmed as held.
+- [gaza] The "60 days" and "early 2027" ISF timelines kept as one plan; added the flood and meningitis-warning facts.
+- [ukraine-strikes] Added UN tolls, the mall toll difference and the interceptor request. [huang] The hearing was Thursday 12/3, not Wednesday.
+- [houthis], [israel-gov], [russia-europe], [crypto-ai], [markets], [rates], [ai-labs], [ant-ipo], [north-korea], [sudan], [outbreaks], [lebanon-syria], [hormuz], [iran-war]: new facts added and "Now" lines refreshed.
+- [megaspeed] unchanged, last seen 12/3. [sarov], [iran-chem], [funding], [hegseth], [deaths]: last seen 12/4, little new.
+
+
 ## Check 12/4/2026 (adversarial review, Claude Opus 5.5)
 Traced 40 facts (every Nvidia/Huang fact plus 17 picked across other stories) to their desk lines. Fixed in LEDGER.md:
 - [huang] "12/3 his own words: Nvidia chips were smuggled into China" was in Confirmed, but every desk saw only headlines (claude/2026-12-04.md:17 is [claim]). Moved to Claims as the lawmaker's 12/1 account plus 12/3 headlines; the "Settled since" line that called it settled was removed.
