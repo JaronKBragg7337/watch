@@ -1,0 +1,134 @@
+# Story ledger sources
+Where each fact in stories/LEDGER.md and stories/ARCHIVE.md came from: desk file and day (and line, where given) in this repo.
+Built 12/4/2026 from four readers' drafts of the desk files 11/1-12/4. Daily updates (collectors/update_ledger.py) add a dated block at the top.
+Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepseek, P=perplexity, W=wire.
+
+<!-- daily updates go below this line, newest first -->
+
+## Cluster: tech-money (built 12/4/2026)
+Ledger tags: Jensen Huang and Nvidia -> [huang]; Megaspeed and chips to China -> [megaspeed]; Anthropic IPO -> [ant-ipo]; AI and encryption -> [crypto-ai]; Bitcoin and AI-stock selloff -> [markets]; Rate hikes and oil -> [rates]; AI labs -> [ai-labs].
+Full reader draft, with facts trimmed from the ledger: stories/build/2026-12-04/tech-money.md
+
+### Sources (desk file : line, in the watch repo C:\Users\lilli\Projects\watch)
+Jensen Huang and Nvidia:
+- claude/2026-11-07.md:22 (11/6 NYT spy report); claude/2026-11-09.md:19 (11/8 staff email, board probe, China denial); claude/2026-11-10.md:19 (11/9 Trump FBI line, "fell short"); claude/2026-11-11.md:20 (11/10 Wachtell, Joon Kim); claude/2026-11-12.md:20 (11/11 NYT second relationship); claude/2026-11-13.md:19 (11/12 8-K resignation), :20 (Blanche "not concluded")
+- claude/2026-11-16.md:16 (11/15 comeback talk, open letter); claude/2026-11-17.md:16 (11/16 board "not considering", Trump "would not mind"); claude/2026-11-18.md:16 (11/17 Q3 8-K), :17 ("honored", Kress "will not reinstate"); codex/2026-11-19.md:31 (Verge on Kress)
+- claude/2026-11-24.md:17 and deepseek/2026-11-24.md:27 (11/23 8-K); codex/2026-11-24.md:28 (Nvidia release, consulted US officials); kimi/2026-11-24.md:14, :28 (Nvidia +31.5%, Trump intervention); kimi/2026-11-23.md:16 (NYT 11/22, not concluded she spied)
+- wire/2026-11-25-top.md:35 (11/24 "terrible mistakes"); claude/2026-11-25.md:19 (Blanche 11/24); codex/2026-11-26.md:14 ("not true" Trump rehired him); claude/2026-11-26.md:17 (CreditWatch), :18 (pardon remark)
+- kimi/2026-12-01.md:17 and codex/2026-12-02.md:41 (12/1 closed House interview; Senate 12/3); wire/2026-12-01.md:74 (Mast "willful blindness"); claude/2026-12-02.md:16 and wire/2026-12-02-top.md:39 (lawmaker: admitted diversion)
+- wire/2026-12-02.md:293, :811 and claude/2026-12-03.md:16 (Teter contradicted Huang); wire/2026-12-02.md:847 and wire/2026-12-03.md:608 (job ask); wire/2026-12-03.md:574 (Mellanox); wire/2026-12-02-top.md:15, :131 and wire/2026-12-03-top.md:146 (Lutnick, 12/17)
+- codex/2026-12-04.md:36 (12/3 public testimony, Senate PDF); claude/2026-12-04.md:17; wire/2026-12-03-top.md:36 ("I don't believe"); wire/2026-12-04-top.md:25, :57 (acknowledged smuggling); wire/2026-12-04.md:79 ("sold out your country"); perplexity/2026-12-04.md:21 (three-plus hours)
+Megaspeed and chips to China:
+- claude/2026-11-08.md:21 (11/6 Fleet Intelligence, Bloomberg); claude/2026-11-13.md:20 ($4.8B, SDNY/Semafor); claude/2026-11-14.md:20 (Bessent "Commerce has the pen"); claude/2026-11-16.md:17 (Megaspeed statement, Singapore MHA, Culper); claude/2026-11-17.md:16 (Commerce-Justice statement, BIS rule, NYT halted probe)
+- kimi/2026-11-23.md:16 (NYT 11/22); claude/2026-11-24.md:18 and kimi/2026-11-24.md:44 (11/23 blacklist, AFP); kimi/2026-11-25.md:75 (Apex, Alibaba denial); deepseek/2026-11-25.md:34 ($270M servers); codex/2026-12-01.md:41 and claude/2026-12-01.md:15 (Nvidia compliance programs, 11/30); wire/2026-12-02.md:514 (DOJ subpoenas)
+Anthropic IPO:
+- claude/2026-11-05.md:25 (amended S-1, 11/2); claude/2026-11-07.md:25 (timing doubts); claude/2026-11-10.md:20 (draft pulled); claude/2026-11-12.md:22 (11/10 roadshow post); claude/2026-11-13.md:21 (Nvidia order under scrutiny); claude/2026-11-17.md:19 (oversubscription)
+- claude/2026-11-19.md:29 (11/18 pricing); codex/2026-11-20.md:36, :39 (open $111.50, close $97.17); kimi/2026-11-21.md:51 and codex/2026-11-21.md:44 (day two); claude/2026-11-25.md:14 and kimi/2026-11-25.md:14 (below $83); codex/2026-12-04.md:41 (Nasdaq-100)
+AI and encryption:
+- perplexity/2026-11-12.md:40 (quantum commission); wire/2026-11-30.md:50 (Reuters: announcement coming), :70 (Verge "mystery paper"), :71 (AP), :474 (BSI examines RSA-2048 claim); msi/2026-12-01.md:12 and deepseek/2026-12-01.md:33 (Anthropic: not broken)
+- codex/2026-12-01.md:14 (ML-KEM/ML-DSA, outside group), :15 (pretraining delay); wire/2026-11-30.md:60 (CNBC on the delay); wire/2026-12-01.md:8 (UK watchdog to banks); codex/2026-12-03.md:64 (NSA release, White House PDF); codex/2026-12-04.md:64 (eight firms, joint ONCD-NSA-CISA statement); wire/2026-12-03.md:45, :46, :49 (firms' statement); msi/2026-12-04.md:12 (Verge "rumors")
+- Not a desk: C:\Users\lilli\AI-Shared\state\cirg-watch.md (the team's cirg.org watcher, entries 11/29-12/4)
+Bitcoin:
+- codex/2026-11-01.md:7 (Binance 95%); codex/2026-11-02.md:38 ($4.649B withdrawals), :66 (TechCrunch); codex/2026-11-03.md:8 (FBI attribution, Kim Yo Jong denial); codex/2026-11-04.md:7 (98%, $2.85B frozen); claude/2026-11-05.md:9 (price), :11 (~$6.34B report)
+- claude/2026-11-13.md:9 (under $70k), :10 (FaceStealer); claude/2026-11-15.md:9 (~$62k); codex/2026-11-20.md:8 (Abu Dhabi freeze, Tether); codex/2026-11-21.md:7 (under $57k); codex/2026-11-22.md:7 ($55,130 low); codex/2026-11-24.md:8 (Strategy), :63 (CFTC); codex/2026-11-25.md:7 and codex/2026-11-26.md:7 (ETF outflows); codex/2026-12-01.md:7 ($59,303); codex/2026-12-04.md:40 (under $52k); kimi/2026-12-04.md:10 (Upbit); grok/2026-12-04.md:9 (Ukraine bill)
+AI-stock selloff:
+- claude/2026-11-06.md:14 (11/5 close); claude/2026-11-07.md:21 (chip index -12.3%); codex/2026-11-19.md:12 (Fed minutes on AI risks); codex/2026-11-20.md:11 (sixth loss); codex/2026-11-21.md:11 and kimi/2026-11-21.md:14 (11/20); codex/2026-11-22.md:10 (correction); grok/2026-11-22-gaps.md:6 (Taiwan short-sale ban)
+- codex/2026-11-24.md:11 (11/23 rally); kimi/2026-11-25.md:11, :14 (reversal); codex/2026-11-28.md:10 (best week); codex/2026-12-02.md:12 (12/1 close); kimi/2026-12-04.md:18, :69 (Nikkei, Kospi, WSJ OpenAI report)
+Rate hikes and oil:
+- codex/2026-11-11.md:10 (CPI); claude/2026-11-14.md:14 (PPI); codex/2026-11-26.md:10 (PCE); codex/2026-11-19.md:12 (minutes); perplexity/2026-11-11.md:27 (Waller); codex/2026-11-21.md:12 (Cook); codex/2026-12-01.md:36 and perplexity/2026-12-03.md:28 (hike odds)
+- codex/2026-11-03.md:12 (RBA); claude/2026-11-05.md:16 (BoE); codex/2026-11-05.md:11 (Riksbank); claude/2026-11-26.md:13 (Korea); perplexity/2026-12-04.md:25 (India); kimi/2026-12-03.md:120 (BOJ); perplexity/2026-12-02.md:29 (ECB); kimi/2026-12-04.md:120 (RBA 12/8); codex/2026-11-27.md:51 (Trump GDP claim)
+- claude/2026-11-05.md:32 (Brent 11/4); kimi/2026-11-30.md:14 (November drop); codex/2026-11-30.md:17 (OPEC+); kimi/2026-12-04.md:35 (Brent $92.94, 12/3)
+AI labs:
+- claude/2026-11-05.md:26 (leaked names); codex/2026-11-06.md:14 (GPT-6 Cyber); kimi/2026-11-11.md:17, :93 (Fable/Mythos 5.2, physics claim); codex/2026-11-13.md:13 (Gemini 4 Hydrogen); kimi/2026-11-14.md:9 (ChatGPT Wallet); wire/2026-11-17.md:727 (GPT-6.2 Astra and Sol); codex/2026-12-03.md:15 (Gemini 4 Live)
+- claude/2026-11-17.md:17 and codex/2026-11-18.md:62 (California v. OpenAI); claude/2026-11-17.md:18 (distillation); kimi/2026-11-06.md:15 (Moonshot); kimi/2026-11-28.md:19 and claude/2026-11-28.md:17 (OpenAI v. Apple); kimi/2026-12-02.md:15 (UK AISI)
+- kimi/2026-11-21.md:19 (Alpöge, Tao); codex/2026-11-21.md:16 (Clay unsolved); codex/2026-11-23.md:66 (Lean/Mathlib certified); wire/2026-11-22.md:28 (France 24); perplexity/2026-11-23.md:42 (one roundup calls it disputed)
+
+## Cluster: mideast (built 12/4/2026)
+Ledger tags: Strait of Hormuz -> [hormuz]; US-Iran war and Bahrain/Kuwait -> [iran-war]; Chemical allegations -> [iran-chem]; Houthis -> [houthis]; Israel -> [israel-gov]; Gaza -> [gaza]; Lebanon and Syria -> [lebanon-syria]; Sudan -> [sudan].
+Full reader draft, with facts trimmed from the ledger: stories/build/2026-12-04/mideast.md
+
+### Sources (desk file and day for every fact above; all in C:\Users\lilli\Projects\watch)
+
+Strait of Hormuz and the blockade
+- War began 2/28: grok/2026-11-04-gaps.md (Khamenei killed 28 Feb); claude/2026-11-13.md (Pentagon count since 28 Feb); kimi/2026-12-03.md (Yonhap: war began late February).
+- JMIC 203 incidents since 3/1, 109 crossings: kimi/2026-11-30.md; deepseek/2026-11-30.md.
+- UKMTO 11/3 and 11/5: claude/2026-11-05.md. 11/16: claude/2026-11-17.md. 11/17: claude/2026-11-18.md, kimi/2026-11-19.md. 11/20: kimi/2026-11-21.md. 11/22 (219-26 etc., "projectile, not mine"): grok/2026-11-25.md. 11/25 (222-26): codex/2026-11-26.md, kimi/2026-11-26.md.
+- CENTCOM Huda and 147/5 count: claude/2026-11-08.md. Pacific Archer: kimi/2026-11-28.md. 11/29 Gulf of Oman ship: claude/2026-11-30.md. Mine-laying boat and "lanes clear": kimi/2026-11-30.md. CENTCOM "open, mine claims inaccurate": claude/2026-11-06.md.
+- Iron Gate: claude/2026-11-09.md.
+- IRGC claims: claude/2026-11-05.md (11/4), claude/2026-11-13.md (11/12), claude/2026-11-16.md (sank, 11/15), claude/2026-11-17.md (six sank), kimi/2026-11-24.md (despite escort), kimi/2026-12-02.md (12/1), perplexity/2026-12-03.md (total five), kimi/2026-12-04.md, claude/2026-12-04.md (12/4). Navigation aids: claude/2026-11-09.md.
+- Kpler 180 cargoes, Ghalibaf: kimi/2026-12-02.md. Abdollahi: kimi/2026-12-03.md. Navy chief: perplexity/2026-12-01.md.
+- Rezaei "seven conditions"/closed: claude/2026-11-10.md; "day 254": claude/2026-11-11.md; OPEC 97%: claude/2026-11-12.md; IEA 18.4m: kimi/2026-11-14.md; NPR escorts: claude/2026-11-19.md; ISW: claude/2026-11-13.md.
+- AP 37 Oct / 33 Nov attacks, US-protected lanes: codex/2026-12-02.md.
+
+US-Iran war
+- Ceasefire market resolved NO 11/3: kimi/2026-11-03.md. Qeshm 11/2-3, "minor attack": claude/2026-11-05.md, grok/2026-11-03.md.
+- Trump 11/5: claude/2026-11-06.md, codex/2026-11-06.md. 11/8: claude/2026-11-09.md. 11/9: claude/2026-11-10.md. Rubio 11/10: claude/2026-11-11.md. "No deal" 11/12: claude/2026-11-13.md, kimi/2026-11-13.md.
+- Qeshm missile site 11/17: claude/2026-11-19.md. Senate 51-48: perplexity/2026-11-20.md, codex/2026-11-20.md. Deferral to 2027: perplexity/2026-11-20.md, deepseek/2026-11-20.md, wire/2026-11-20.md. Funded to January: grok/2026-11-25-gaps.md.
+- Islamabad MOU off table: kimi/2026-11-23.md. Araghchi conditions 11/21: kimi/2026-11-22.md. No progress 11/30: perplexity/2026-11-30.md, claude/2026-11-30.md. Conditions incl. Lebanon: codex/2026-11-04.md.
+- Israel sought approval: perplexity/2026-11-27.md, perplexity/2026-12-01.md. Uranium: perplexity/2026-11-10.md, perplexity/2026-11-12.md, perplexity/2026-11-14.md. Jan 1 postponement: perplexity/2026-11-24.md.
+- Qatar "false" 11/7: claude/2026-11-08.md. Hegseth referral: claude/2026-11-11.md, codex/2026-11-11.md.
+- Dec 11 deadline: perplexity/2026-11-28.md; Van Hollen's Dec funding-bill plan: claude/2026-11-13.md. Senate Democrats' curb: claude/2026-12-02.md. "Break the stalemate": perplexity/2026-12-03.md (yalibnan source).
+
+Chemical allegations
+- CNN 11/16, White House, Iran UN mission: claude/2026-11-17.md. Trump "very seriously": claude/2026-11-18.md. Rubio and Iran denial 11/18: perplexity/2026-11-18.md. Trump chem/bio: perplexity/2026-11-19.md, perplexity/2026-11-20.md. Iraq comparison: perplexity/2026-11-22.md. Katz 11/24: claude/2026-11-25.md. One-outlet strike prep: claude/2026-11-26.md. Iran denials 11/24, 11/26, 11/28, 12/1: deepseek/2026-11-24.md, perplexity/2026-11-26.md, perplexity/2026-11-28.md, perplexity/2026-12-01.md. Trump resisted: perplexity/2026-11-27.md, perplexity/2026-12-01.md. Israeli intelligence 12/4: perplexity/2026-12-04.md, wire/2026-12-04-top.md.
+
+Bahrain and Kuwait
+- Port Shuaiba 3/1, Army inquiry: codex/2026-12-02.md, claude/2026-12-02.md. Soldiers dispute: wire/2026-12-04-top.md.
+- CENTCOM 11/13: claude/2026-11-14.md. Bahrain 11/15: claude/2026-11-16.md. Kuwait 11/18: perplexity/2026-11-18.md, kimi/2026-11-19.md. Sitra 11/21 and injuries 11/22: kimi/2026-11-22.md, kimi/2026-11-23.md.
+- Italians killed: claude/2026-11-27.md; denial: perplexity/2026-11-27.md; ambassador: claude/2026-11-29.md. Embassy warning: claude/2026-12-03.md.
+
+Houthis and Saudi Arabia
+- Desks tracking since 10/18: claude/2026-11-05.md. Aramco building: claude/2026-11-09.md, kimi/2026-11-09.md. Pipeline: claude/2026-11-10.md. PIF 11/19: kimi/2026-11-20.md. PIF 11/24: kimi/2026-11-25.md, claude/2026-11-25.md. Riyadh tower 12/3: kimi/2026-12-04.md, perplexity/2026-12-03.md.
+- Commander replaced: claude/2026-11-17.md. WHO: kimi/2026-11-12.md. Saudi-Qatar pact: kimi/2026-12-04.md.
+- Houthi claims: claude/2026-11-11.md, claude/2026-11-13.md, kimi/2026-11-16.md, kimi/2026-11-29.md, claude/2026-11-30.md. Jazan: claude/2026-11-27.md, perplexity/2026-11-27.md. Sanaa toll: claude/2026-11-10.md. 109 Houthis: perplexity/2026-12-03.md.
+- Syrian officers: wire/2026-12-03.md (Reuters source, Al Jazeera, Times of Israel, NBC), wire/2026-12-04.md (Houthi claim), claude/2026-12-04.md. "First time" headline: wire/2026-12-04-top.md.
+- Aden: claude/2026-11-16.md, codex/2026-11-16.md, perplexity/2026-11-25.md. Mecca Pact condemnation: claude/2026-11-28.md.
+
+Israel
+- Election 10/27: perplexity/2026-11-09.md. Results 11/4: kimi/2026-11-05.md. 67-46: claude/2026-11-06.md. Mandate 11/8: codex/2026-11-09.md, claude/2026-11-09.md. 28+14 days: claude/2026-11-08.md. 12/6 deadline: kimi/2026-11-25.md, kimi/2026-12-02.md, perplexity/2026-12-04.md (Sunday deadline, rabbis).
+- Knesset sworn: claude/2026-11-11.md. Speaker 66-52: claude/2026-11-18.md. Channel 12 and response: claude/2026-11-16.md, claude/2026-11-17.md.
+- Pacts: kimi/2026-11-25.md, claude/2026-11-27.md, kimi/2026-12-02.md. Rotation offer: claude/2026-11-29.md. Unity call 11/14: claude/2026-11-15.md. Talks ended: claude/2026-11-30.md. Trump call: claude/2026-12-02.md, wire/2026-12-01.md (Eisenkot's office via Reuters). Bennett: claude/2026-12-03.md, claude/2026-12-04.md, wire/2026-12-03.md (six MKs). Haredi draft law: wire/2026-12-04-top.md.
+
+Gaza
+- Cabinet ISF approval: kimi/2026-11-30.md. Jeffers: kimi/2026-12-04.md, claude/2026-12-04.md. Rafah commander: claude/2026-11-15.md. Nasser strike: claude/2026-11-12.md, codex/2026-11-13.md. Floods: claude/2026-11-08.md, codex/2026-11-08.md, kimi/2026-12-04.md. MSF: kimi/2026-11-28.md, codex/2026-11-29.md. Meningitis: kimi/2026-12-04.md. Axios next phase: claude/2026-11-09.md. Hamas reply: kimi/2026-11-30.md.
+
+Lebanon and Syria
+- Eastern Lebanon strike: codex/2026-11-20.md. Determination: kimi/2026-12-03.md, claude/2026-12-03.md. UN report and soldier: claude/2026-12-02.md, perplexity/2026-12-02.md. Southern Lebanon strikes: perplexity/2026-12-01.md. Mecca Pact: kimi/2026-11-01.md. Al-Hassan: claude/2026-12-01.md, claude/2026-12-03.md, wire/2026-12-03-top.md.
+
+Sudan
+- Quad exit: grok/2026-12-04.md, perplexity/2026-12-03.md. UN rights office: kimi/2026-11-19.md. Guterres: kimi/2026-12-04.md. IOM: kimi/2026-11-26.md. UN panel: grok/2026-11-07-gaps.md. Blue Nile: grok/2026-11-26.md, claude/2026-11-26.md. Ethiopia: claude/2026-11-16.md. Iyal Bakhit: grok/2026-11-08-gaps.md. Al-Nuhud: grok/2026-11-15.md.
+
+## Cluster: russia-asia (built 12/4/2026)
+Ledger tags: Winter strikes and long-range strikes -> [ukraine-strikes]; Peace talks and Shenzhen -> [peace-talks]; Russia and Europe -> [russia-europe]; Sarov -> [sarov]; North Korea -> [north-korea]; Taiwan and Japan -> ARCHIVE [taiwan-japan]; Pakistan and India -> ARCHIVE [south-asia] (Pakistan troops in [houthis], RBI in [rates]).
+Full reader draft, with facts trimmed from the ledger: stories/build/2026-12-04/russia-asia.md
+
+### Sources (key: C=claude, G=grok, K=kimi, X=codex, D=deepseek, P=perplexity, W=wire; "G12/3" = watch/grok/2026-12-03.md; "W12/4-top" = watch/wire/2026-12-04-top.md)
+Repo: C:\Users\lilli\Projects\watch
+
+Russia's winter strikes: G11/3 (Komyshuvakha, nine 3,000 kg bombs, first tolls); G11/5 (toll 40, Russia "up to 25 servicemen"); G11/10 (55, 29 identified); G11/17 (72 dead, 4 missing, rescue stopped); C11/8 (36 ballistic, 4 intercepted); C11/17 (Kyiv bridges, Klitschko); G11/20 (cathedral and two embassies 11/19; Putin "far more painful"); C11/21 (three Kyiv bridges 11/20); G12/2 (12/1: 5 killed, UK residence, MoD target list); G12/3 (12/2: German embassy, Melnyk, Kharkiv, BBC 25); G12/4 (12/3: Oasis mall, police 4/26, Zakharova, mourning day, interceptor sign-off, IRIS-T).
+Peace talks: C11/6 (White House 11/5); C11/10, C11/11, C11/12 (Abu Dhabi, swap agreed); G11/13, C11/13 (Kremlin transcript); G11/14 (E5); G11/15, X11/15 (Donbas-for-NATO claim); K11/15 (ISW non-paper); G11/16 (1,200-1,300); G11/17 (Ushakov); G11/20 (Berlin pauses, Putin refusal); G11/21 (Kushner, Ryabkov); G11/22 (two-year pause); G11/30 (contact line); G12/2 (swap "closer"); G12/4 (advisers in Washington); W12/3 (Lavrov); W12/4-top (Rubio to NATO); X11/20 (AP: declaration omits Ukraine).
+Russia and Europe: G11/21 (Kh-101 in Poland, Rutte); G11/22 (prosecutor names Kh-101); G12/1 (Estonia order, in force); C11/21 (Denmark, Estonia "Iron Curtain"); C12/2 (Estonia sabotage blame); X11/25 (nuclear-satellite report, Russian denial); G12/3 (Wadephul at NATO); G12/4 (German summons, Pistorius, Peskov); W12/3 (Lavrov, ambassadors summoned); W12/4 (UK foreign secretary "ridiculous nonsense"); C12/4 (Channel One journalist).
+Ukraine's long-range strikes: C11/16 (Aksyonov, Sobyanin); G11/18 (SBU, Transport Ministry, Peskov); G11/19 (second Kerch hit); C11/17 (Flamingo claim); G11/5 (Ryazan); G11/6 (Reuters geolocation); G11/10 (Kirishi); C11/11 (Ust-Luga); G11/16 (55% refining claim); G11/22 (Sparta II); K11/23 (Libyan officials on Merkury); G11/24 (Zelensky: Merkury sunk); C11/28 (Reuters flotilla); G11/28 (Meloni); C11/26 (air base claim); K12/1 (Yeysk claim); C12/1 (Merz); C12/4 (Bloomberg fuel bill).
+Sarov: W12/4 (Reuters 03:28 centre statement; NBC, Guardian 04:28; AP, Al Jazeera 05:28); W12/4-top (BBC "officials say" five dead). Not in any desk file before 12/4.
+North Korea: K11/25 (Swiss expulsion); K11/26, D11/26 (KCNA tactical nukes); C11/27 (PBS US overture); D11/19 (IAEA enrichment); C11/17 (Trump "in China"); W11/21 (Japan Times on no meeting); C11/24, D11/24 (Ulleung); C11/28 (Seoul watching); X11/30 (China announcement); K12/1 (arrival); X12/1 (AP "second visit"); K12/2 (readouts); X12/2 (KCNA "primary strategic task"); C12/2 (CBS link); P12/3 (Cambodia ships); K12/3 (no tests); K12/4 (return, "new higher stage"); D12/4 (submarine); P12/4 (US-ROK talks).
+Shenzhen and the links: C11/14 (White House confirms); X11/16 (China MFA); D11/18 (Xi "lead" multipolar); K11/19 (official photo); C11/19 (meeting lengths); G11/20, D11/20 (readout, 1h20m); X11/20 (AP on declaration); K11/21 (Japan's worry); K11/22 (Polymarket resolved); G11/12, D11/12 (G7 declaration); G11/23 (North Korean missiles); C11/27 (NK shipments halted claim; Trump on Iran help); K12/3 (Seoul unification vice minister); W12/4 (Shehbaz Moscow to Tehran).
+Taiwan and Japan: K11/7 (PNG office); C11/10, D11/10 (Koo area-denial drills); C11/12 (Xi); C11/13 (Reuters silent intimidation); W11/17-top (Russian aircraft over Japan); W11/19 (Takaichi-Putin, frosty welcome); D11/27 (landing tactics); K11/29, K11/30 (Taiwan elections, PNG PM); C11/29 (China on reunification); K12/3 (MND none detected, KMT apology); C12/3 (orbiting weapon, patrols); W12/2, W12/3 (East China Sea patrols, Japan alert); K11/12 (Japan security papers); C11/26 (Yuki Imai).
+Pakistan and India: C11/6 (Turkey approves Mecca pact); K11/28 (Islamabad meeting); K11/30 (deployment); K11/23 (Islamabad MOU); C11/30 (coal miners); K12/3 (Bannu); K12/4 (IMF 12/11; Rajya Sabha 177-65); W11/30, W12/4 (Shehbaz Moscow, Tehran); K11/4 (Pakistan airspace, Air India); K11/10 (Modi-Zelensky); K12/1, K12/2 (April failure, Lok Sabha 363-166); C12/4, W12/4 (RBI statement, 50 bp reports); W12/4-top (AP analysis).
+
+## Cluster: us-world (built 12/4/2026)
+Ledger tags: FAA -> ARCHIVE [faa]; Epstein -> [epstein]; Hegseth -> [hegseth]; Lutnick -> [megaspeed]; Funding deadline -> [funding]; Measles and Ebola -> [outbreaks]; Buffett and Caine -> [deaths]; Southern California storm -> ARCHIVE [socal-storm]; MLB lockout -> ARCHIVE [mlb-lockout]; Space -> ARCHIVE [space-launch].
+Full reader draft, with facts trimmed from the ledger: stories/build/2026-12-04/us-world.md
+
+### Sources (desk file and day for each story)
+- FAA ground stop: claude 11-14, 11-15, 11-16, 11-17, 11-18, 11-19, 12-02, 12-03; codex 11-15, 11-16, 11-18, 12-03; perplexity 11-25, 12-01; wire 12-01-top, 12-03-top.
+- Epstein files: claude 11-09, 11-11, 12-02, 12-03; codex 12-02 (House Clerk roll call), 12-03; kimi 12-02; perplexity 11-13, 12-02, 12-03; wire 11-10-top, 11-16-top, 11-17-top, 12-02-top, 12-03-top. No signing in claude 12-04 or wire 12-04-top.
+- Hegseth: claude 11-06, 11-07, 11-09, 11-10, 11-11, 11-12, 11-13, 12-04; codex 11-10 (massie.house.gov), 11-11; perplexity 12-03; wire 12-03-top, 12-04-top.
+- Lutnick: claude 11-12, 11-13, 11-14, 11-16, 11-17, 12-03; deepseek 11-13, 11-16; wire 12-01-top, 12-02-top, 12-03-top.
+- Funding deadline: perplexity 11-10, 11-25, 11-27, 11-28, 12-01, 12-04; wire 12-02-top; claude 11-18 (FAA $50B vs $30B).
+- Measles: claude 11-06, 11-07, 11-09, 11-14, 11-15, 11-16, 11-18, 11-19, 11-20; codex 11-07 (CDC), 11-18 (paho.org), 11-22, 11-25, 11-26 (CDC), 12-01, 12-02.
+- Ebola: grok 12-04 (CDC page); codex 11-11 (CDC order PDF), 11-12, 11-13 (CDC, ECDC), 11-16 (Africa CDC), 11-26, 11-27, 11-30, 12-02.
+- Buffett and Caine: codex 12-02 (berkshirehathaway.com release); kimi 12-02; claude 12-02, 12-03; deepseek 12-02; grok 12-02-gaps; wire 11-16-top, 12-01-top, 12-02-top, 12-03-top, 12-04-top.
+- Southern California storm: codex 11-30, 12-01 (NWS), 12-02 (NWS, AP), 12-03 (AP); claude 11-30 (quake), 12-01, 12-02, 12-03, 12-04; wire 11-30-top, 12-01-top, 12-02-top, 12-03-top, 12-04-top (lacounty.gov).
+- MLB lockout: codex 12-01, 12-02 (mlb.com); claude 12-02; wire 12-02-top.
+- Space: claude 11-13, 11-14, 11-15, 11-16, 11-17, 11-19, 12-04; codex 11-06, 11-14, 11-15, 11-16 (aboutamazon.com), 11-17.
+- Checked and left out: Indiana Senate District 45 count fight (claude 11-17, 11-18 only, no follow-up); Fort Wayne local items (desk coverage stopped after 11-19); SCOTUS AR-15 argument 12/2 (one day, ruling months away); other sports (one-day scores, Tiger Woods's return).

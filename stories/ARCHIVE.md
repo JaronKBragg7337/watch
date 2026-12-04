@@ -1,0 +1,48 @@
+# Story ledger archive
+Stories moved out of stories/LEDGER.md: closed after 21 quiet days, or moved at the 12/4/2026 build to keep the ledger at 25 stories.
+Same labels and shape as the ledger. If one of these comes back in the news, the updater moves it back to LEDGER.md with its history.
+Newest moves at the top.
+
+<!-- moved 12/4/2026 at build: still open, quieter than the 25 in the ledger -->
+
+## [faa] FAA nationwide ground stop and the router failure (since 11/13; last seen 12/3)
+- Now: The cause is pinned on a contractor's router work; on 12/2 Duffy told Congress the FAA's oversight of the contractor fell short. No final FAA root-cause report yet.
+- Confirmed: 11/13 the FAA halted every US departure from about 3:54 to 8:15 pm ET over "communication issues" at several en-route centers (FAA statement). 11/14-15 Duffy, in his own words: an L3Harris copper-to-fiber job; a router at El Dorado, Ark. flooded the network; 17 of 22 centers hit. 11/17 the FAA paused new Juniper router installs (FAA statement). 12/1 the FAA chief told a House panel a faulty router install caused it.
+- Claims still open: Cancellation totals never matched (about 12,462 per the FAA via CBS). L3Harris calls it a "cascading configuration failure" (AP, 12/2). Duffy's $50B upgrade ask vs a $30B DOT/OMB request.
+- Settled since: Cyberattack: DHS (11/13) and the DNI (11/18) said no evidence, and nobody has shown any. One common cause behind the November outages (FAA, Chase, United, Apple) is a Reddit theory; the DNI and Rubio said no link (11/17-18).
+- Watch for: the FAA's final report; L3Harris contract action; air-traffic money in the 12/11 funding bill.
+
+## [taiwan-japan] China's military pressure on Taiwan and Japan (since 11/6; last seen 12/3)
+- Now: Taiwan saw no new PLA exercise near the island this week (12/3). China flew East China Sea air patrols citing Japanese "provocations" (12/2); Tokyo says it is staying alert.
+- Confirmed: Taiwan's defence minister: China ran undeclared "area denial" drills in the Western Pacific with the Liaoning carrier group (11/9-10). Xi: Taiwan's "reunification" must happen (11/12). Taiwan local elections 11/28: the KMT held Taipei, the DPP gained elsewhere; the KMT chair apologised 12/3. Tokyo protested two suspected Russian aircraft in its airspace (11/17).
+- Claims still open: China staged unannounced Pacific drills as "silent intimidation" (Reuters, 11/12). The PLA tested new Taiwan landing tactics (Japan Times, 11/27). China tested an orbiting weapon (CBS, 12/2).
+- Settled since: Nothing yet.
+- Watch for: a named PLA drill around Taiwan; Japan-China air or sea incidents; Japan's December security papers; Japanese journalist Yuki Imai, held in Russia since 11/26.
+
+## [south-asia] Pakistan and India headline threads (since 11/3; last seen 12/4)
+- Now: Pakistan's troops are in Saudi Arabia (see [houthis]); its PM went from Moscow to Tehran on 12/4. India's parliament passed the seat-expansion package (12/3). India's central bank hiked rates 12/4 (see [rates]).
+- Confirmed: Pakistan, Saudi Arabia and Turkey reaffirmed the Mecca defence pact (11/27). India's Lok Sabha passed the expansion package 363-166 (12/1) and the Rajya Sabha 177-65 (12/3); it also reserves 33% of seats for women.
+- Claims still open: Critics say the expansion favours Modi (AP analysis, 12/3). Militant attacks in Pakistan: 11 coal miners killed (11/29), a Bannu bomb killed 3 (12/2).
+- Settled since: India's expansion failed in April and passed in December.
+- Watch for: the IMF board on 12/11 on $1.21bn for Pakistan; India's boundary redrawing; any India-Pakistan border clash (none 11/1-12/4).
+
+## [socal-storm] Southern California storm and floods (since 11/30; last seen 12/4)
+- Now: The storm is over. LA County lifted evacuation orders on 12/3. (A separate M5.0 quake hit Southern California on 11/29.)
+- Confirmed: NWS flood watch for LA, Ventura and southern Santa Barbara counties (11/30); more than 9 inches near Thousand Oaks, rivers overtopped (NWS, 12/2); evacuation orders lifted (LA County, 12/3).
+- Claims still open: Three dead across Southern California and Tijuana (AP, 12/2). Long Beach 4.06 inches; 10+ inches near Ventura (AP). 260+ animals died at a ranch (Guardian, 12/3).
+- Settled since: Nothing yet.
+- Watch for: a final death toll; a disaster declaration.
+
+## [space-launch] Starship Flight 15 and the launch failures (since 11/13; last seen 12/3)
+- Now: Starship's upper stage was caught by the tower for the first time; ULA's Vulcan is off military missions after losing Amazon satellites; Amazon bought 120 Blue Origin launches (12/3, headline).
+- Confirmed: Starship Flight 15 reached orbit (11/13); Ship 42 was caught by the Starbase tower arms, the first catch from orbit; the booster catch was called off and it was destroyed offshore (SpaceX webcast, 11/14). Vulcan failed about 10 minutes into flight and lost the Amazon Leo payload (Amazon, 11/15).
+- Claims still open: The booster abort's root cause (under investigation). ULA's early findings point to fuel supply, not the BE-4 engines (GeekWire, 11/18). Space Force suspended Vulcan national-security launches (press, 11/16).
+- Settled since: Nothing yet.
+- Watch for: Vulcan's return to flight; New Glenn's return (January 2027); the next Starship flight.
+
+## [mlb-lockout] MLB lockout (since 12/1; last seen 12/2)
+- Now: Owners locked out the players at 12:01 am ET on 12/2 after the labor deal expired; signings and trades are frozen.
+- Confirmed: MLB said no new deal was reached and started the lockout (MLB.com, 12/2).
+- Claims still open: It threatens the 2027 season (headlines). Second lockout in five years (AP).
+- Settled since: AP's "nearing a lockout" (12/1) was answered 12/2: it happened.
+- Watch for: talks restarting; spring training in February.
