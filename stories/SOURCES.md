@@ -5,6 +5,17 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Check 12/4/2026 (adversarial review, Claude Opus 5.5)
+Traced 40 facts (every Nvidia/Huang fact plus 17 picked across other stories) to their desk lines. Fixed in LEDGER.md:
+- [huang] "12/3 his own words: Nvidia chips were smuggled into China" was in Confirmed, but every desk saw only headlines (claude/2026-12-04.md:17 is [claim]). Moved to Claims as the lawmaker's 12/1 account plus 12/3 headlines; the "Settled since" line that called it settled was removed.
+- [huang] "he does not believe Alice Huang is a spy" was headline wording (wire/2026-12-03-top.md:36). His written testimony says "During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy" (past tense).
+- [huang] Second relationship: still unconfirmed, but his written testimony says "My affairs" (plural), naming no one. Added.
+- [huang] Added the 12/3 written testimony as Confirmed: https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf (the link is in codex/2026-12-04.md:36; opened and read 12/4 by this check).
+- [huang] Spy question: added "US officials 11/22 had not concluded she spied" (kimi/2026-11-23.md:16).
+- [megaspeed] "DOJ subpoenaed Nvidia" sat in Now as plain fact; desks have it only as [claim] headlines (wire/2026-12-02.md:514 NBC; wire/2026-12-02.md:32 Reuters "source says"). Now marked a claim.
+Wire line numbers in this file can shift: the wire files are rewritten during the day. If a line number misses, search the wire file for the headline words.
+
+
 ## Cluster: tech-money (built 12/4/2026)
 Ledger tags: Jensen Huang and Nvidia -> [huang]; Megaspeed and chips to China -> [megaspeed]; Anthropic IPO -> [ant-ipo]; AI and encryption -> [crypto-ai]; Bitcoin and AI-stock selloff -> [markets]; Rate hikes and oil -> [rates]; AI labs -> [ai-labs].
 Full reader draft, with facts trimmed from the ledger: stories/build/2026-12-04/tech-money.md
@@ -17,7 +28,7 @@ Jensen Huang and Nvidia:
 - wire/2026-11-25-top.md:35 (11/24 "terrible mistakes"); claude/2026-11-25.md:19 (Blanche 11/24); codex/2026-11-26.md:14 ("not true" Trump rehired him); claude/2026-11-26.md:17 (CreditWatch), :18 (pardon remark)
 - kimi/2026-12-01.md:17 and codex/2026-12-02.md:41 (12/1 closed House interview; Senate 12/3); wire/2026-12-01.md:74 (Mast "willful blindness"); claude/2026-12-02.md:16 and wire/2026-12-02-top.md:39 (lawmaker: admitted diversion)
 - wire/2026-12-02.md:293, :811 and claude/2026-12-03.md:16 (Teter contradicted Huang); wire/2026-12-02.md:847 and wire/2026-12-03.md:608 (job ask); wire/2026-12-03.md:574 (Mellanox); wire/2026-12-02-top.md:15, :131 and wire/2026-12-03-top.md:146 (Lutnick, 12/17)
-- codex/2026-12-04.md:36 (12/3 public testimony, Senate PDF); claude/2026-12-04.md:17; wire/2026-12-03-top.md:36 ("I don't believe"); wire/2026-12-04-top.md:25, :57 (acknowledged smuggling); wire/2026-12-04.md:79 ("sold out your country"); perplexity/2026-12-04.md:21 (three-plus hours)
+- codex/2026-12-04.md:36 (12/3 public testimony, Senate PDF); claude/2026-12-04.md:17; wire/2026-12-03-top.md:36 ("I don't believe"); wire/2026-12-04-top.md:25, :61 and wire/2026-12-03-top.md:105 (acknowledged smuggling); wire/2026-12-04.md:96 and wire/2026-12-04-top.md:20 ("sold out your country"); wire/2026-12-03.md:62 (DW "leakages"); perplexity/2026-12-04.md:21 (three-plus hours)
 Megaspeed and chips to China:
 - claude/2026-11-08.md:21 (11/6 Fleet Intelligence, Bloomberg); claude/2026-11-13.md:20 ($4.8B, SDNY/Semafor); claude/2026-11-14.md:20 (Bessent "Commerce has the pen"); claude/2026-11-16.md:17 (Megaspeed statement, Singapore MHA, Culper); claude/2026-11-17.md:16 (Commerce-Justice statement, BIS rule, NYT halted probe)
 - kimi/2026-11-23.md:16 (NYT 11/22); claude/2026-11-24.md:18 and kimi/2026-11-24.md:44 (11/23 blacklist, AFP); kimi/2026-11-25.md:75 (Apex, Alibaba denial); deepseek/2026-11-25.md:34 ($270M servers); codex/2026-12-01.md:41 and claude/2026-12-01.md:15 (Nvidia compliance programs, 11/30); wire/2026-12-02.md:514 (DOJ subpoenas)
