@@ -586,16 +586,34 @@ def main():
     tried = []
     for name in order:
         t1 = time.time()
-        try:
-            ans = ask_claude(pfile) if name == "claude" else ask_deepseek(pfile)
-            raw = os.path.join(tempfile.gettempdir(), f"story-ledger-answer-{name}.txt")
-            with open(raw, "w", encoding="utf-8") as f:
-                f.write(ans)
-            sec = sections(ans)
-            new, arch, unarch, problems, notes = check(old, old_archive, sec)
-        except Exception as x:
-            tried.append(f"{name}: {type(x).__name__}: {str(x)[:200]}")
-            say(f"{name} failed after {time.time() - t1:.0f}s: {x}")
+        # 12/4: the first live run failed both models on fixable things (a stray header, one dropped story, an early archive,
+        # lost Confirmed facts). So each model gets ONE repair try: its own answer back plus the exact failed checks.
+        ask_file, problems, ans = pfile, [], ""
+        for attempt in (1, 2):
+            try:
+                ans = ask_claude(ask_file) if name == "claude" else ask_deepseek(ask_file)
+                raw = os.path.join(tempfile.gettempdir(), f"story-ledger-answer-{name}-{attempt}.txt")
+                with open(raw, "w", encoding="utf-8") as f:
+                    f.write(ans)
+                sec = sections(ans)
+                new, arch, unarch, problems, notes = check(old, old_archive, sec)
+            except Exception as x:
+                problems = [f"{type(x).__name__}: {str(x)[:200]}"]
+                say(f"{name} try {attempt} failed after {time.time() - t1:.0f}s: {x}")
+                break
+            if not problems or attempt == 2:
+                break
+            say(f"{name} try 1 failed {len(problems)} checks; asking it to repair them")
+            ask_file = os.path.join(tempfile.gettempdir(), f"story-ledger-repair-{DAY}-{name}.md")
+            with open(ask_file, "w", encoding="utf-8") as f:
+                f.write(prompt + "\n\n=== YOUR PREVIOUS ANSWER (it FAILED the checks below) ===\n" + ans +
+                        "\n\n=== FAILED CHECKS: fix exactly these, change nothing else, and return the FULL corrected answer "
+                        "in the same sections and format ===\n- " + "\n- ".join(problems) +
+                        "\nReminders: never drop a story (keep it, archive it only if quiet 21+ days, or merge it with a MERGED line); "
+                        "never remove a Confirmed fact; never wipe 'Settled since' history; every header must be "
+                        "'## [tag] Title (since M/D; last seen M/D)' with a real story.\n")
+        if problems and not ans:
+            tried.append(f"{name}: " + "; ".join(problems[:3]))
             continue
         if problems:
             tried.append(f"{name}: failed checks: " + "; ".join(problems[:6]))
