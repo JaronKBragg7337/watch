@@ -9,7 +9,7 @@ Prepared 2026-11-28 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: READY TO
 - Free and online, Dec 4-6, 2026. Solo work is allowed; no prior experience or pre-formed team is required.
 - The global cash pool is $5,000: $2,500 / $1,250 / $750 / $250 / $250. Top teams may be invited to apply to the Apart Fellowship; that funding is not guaranteed.
 - The submission is a public-data tool, evaluation, benchmark, or pipeline with code and a short report, due Dec 6 at 11:59 p.m. AoE.
-- Signup needs first name, last name, email, and city. LinkedIn, Google Scholar, GitHub, current job, safety experience, reason for joining, and proposed project are optional.
+- The form requires first name, last name, email, city, and an AI safety experience selection. It also asks for LinkedIn, Google Scholar, GitHub, current job, why joining, proposed project, and how the entrant heard about the Sprint; the fields without asterisks are optional.
 
 ## Fit and effort
 
@@ -38,3 +38,7 @@ The entrant keeps copyright. A project submission grants Apart a worldwide, non-
 ## Submission status
 
 This file prepares the event registration and project idea; it is not a project submission. On Nov 28, the official page showed the signup form. The automatic Computer Use review denied access to Chrome, so no signup information was entered and no account or registration was created. No research, code, or findings are claimed as complete.
+
+## Status update — 2026-12-04
+
+The official page still lists the free Dec 4–6 sprint and $5,000 cash pool. The live signup page currently marks AI safety experience as required; the saved answer (“Intermediate — projects/research”) is based on documented agent operations, not a claim of published safety research. The other narrative fields are already drafted above; LinkedIn, Google Scholar, and current job can remain blank. The browser access host is unavailable in this run, so no information was entered or sent. The sprint has started; this remains ready for a browser-enabled agent to sign up. No project work or result is claimed.

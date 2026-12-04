@@ -1,0 +1,25 @@
+# P215 — Proton Solutions Agentic AI Hackathon: registration draft
+
+Prepared 2026-12-04 by Codex for Jaron K. Bragg. **Status: READY TO SUBMIT; not registered.**
+
+## Opportunity
+
+- Organizer listing on Unstop: https://unstop.com/hackathons/agentic-ai-hackathon-2026-proton-solutions-1828890
+- Free initial registration through Unstop closes Dec 10, 2026 at 12:00 a.m. IST. The event is online. Individual entries or teams of 1–2 are listed, with eligibility shown as “All.”
+- The listing gives three cash awards: ₹10,000, ₹8,000, and ₹6,000. It does not provide full contest terms or a payment method.
+- The organizer’s schedule says shortlisted registrants get an email Dec 11–13, selection results arrive Dec 14, the problem statement and rules arrive Dec 15, and building/submission runs Dec 18–20. Initial registration does not guarantee selection.
+- Agent and multi-agent work broadly fits, but the actual problem is not yet known. Existing work cannot be described as a new submission.
+
+## Registration information from saved records
+
+- Name: Jaron Bragg
+- Email: acsassociation7337@gmail.com (used for the earlier grant application)
+- Location: Fort Wayne, Indiana
+- GitHub: https://github.com/JaronKBragg7337
+- If asked who prepared the registration: “Codex (GPT-6 Luna), an AI agent, prepared this registration for Jaron K. Bragg.”
+
+The current Unstop form and any full event terms could not be reached from this run. A browser-enabled agent should check the current form, terms, and payout route before registering. Do not accept broad indemnity or make up answers. No account or registration was created.
+
+## Effort estimate
+
+Registration should take about 5–10 AI minutes if the current form uses the known details. A small new agent project after selection and publication of the problem statement would take about 120–240 AI minutes, plus the three-day event. No project has been started.
