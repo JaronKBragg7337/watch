@@ -59,8 +59,8 @@ DEEPSEEK_MODEL = "deepseek-v4-pro"
 DESKS = ["claude", "codex", "kimi", "grok", "perplexity", "deepseek", "msi"]
 MAX_STORIES = 25
 QUIET_DAYS = 21
-SOFT_BYTES = 20000      # the target: small enough that the writer reads it every day
-HARD_BYTES = 24000      # over this the answer is rejected
+SOFT_BYTES = 24000      # the target: small enough that the writer reads it every day (12/4: raised from 20K)
+HARD_BYTES = 32000      # over this the answer is rejected (12/4: raised from 24K; Sonnet answers ran 24-26K)
 DESK_CAP = 60000        # longest single desk file put in the prompt (characters)
 NEWS_WINDOW = (dt.time(2, 38), dt.time(8, 0))
 CLAUDE_TIMEOUT = 1200
@@ -145,7 +145,7 @@ def split_ledger(text):
 
 
 def parse_entry(e):
-    lines = [ln for ln in e.splitlines() if ln.strip()]
+    lines = [ln.rstrip() for ln in e.splitlines() if ln.strip() and ln.strip() not in ("---", "***", "```")]
     m = HEAD_RE.match(lines[0]) if lines else None
     if not m:
         raise ValueError("bad header line: " + (lines[0][:120] if lines else "(empty)"))
@@ -155,7 +155,7 @@ def parse_entry(e):
         if not got.startswith(want):
             raise ValueError(f"[{m.group(1)}] line should start '{want}', got: {got[:60]}")
     return {"tag": m.group(1), "title": m.group(2), "since": m.group(3), "last": m.group(4),
-            "settled": lines[4], "text": "\n".join(lines)}
+            "confirmed": lines[2], "settled": lines[4], "text": "\n".join(lines)}
 
 
 def parse_all(entries):
@@ -427,6 +427,16 @@ def check(old, old_archive, sec):
             problems.append(f"unarchived [{t}] is not in the archive")
         elif t not in new_by:
             problems.append(f"unarchived [{t}] is missing from the ledger")
+    # 12/4 (Jaron: never treat an established fact as new or as a claim): a kept story may not lose a Confirmed fact.
+    # Each old Confirmed item (split on ';') must still appear in the new entry, judged by its date plus a few key words.
+    for t, o in old_by.items():
+        n = new_by.get(t)
+        if not n or "confirmed" not in o:
+            continue
+        for item in [x.strip() for x in o["confirmed"].split(":", 1)[-1].split(";") if len(x.strip()) > 12]:
+            words = [w for w in re.findall(r"[A-Za-z0-9/]{4,}", item)][:4]
+            if words and sum(1 for w in words if w.lower() in n["text"].lower()) < max(1, len(words) - 1):
+                problems.append(f"[{t}] lost a Confirmed fact: {item[:90]}")
     for t, e in new_by.items():
         try:
             last, since = to_date(e["last"]), to_date(e["since"])
