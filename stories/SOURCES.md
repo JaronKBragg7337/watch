@@ -5,6 +5,45 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/5/2026 (deepseek-v4-pro)
+- [huang] Nvidia NT 10-Q delay, House transcript release, clearance claim -> codex/2026-12-05.md; claude/2026-12-05.md; perplexity/2026-12-05.md
+- [hormuz] F-16 down near Hormuz, pilot rescued, cause under investigation -> codex/2026-12-05.md; claude/2026-12-05.md
+- [iran-war] Pakistan PM and Iran president meet, Islamabad talks offer -> perplexity/2026-12-05.md
+- [ukraine-strikes] Kyiv homes hit, Zelensky grid/water post, Russia strike claim -> grok/2026-12-05.md; claude/2026-12-05.md; kimi/2026-12-05.md
+- [peace-talks] No 10 statement ready for talks, asks Russia for date -> grok/2026-12-05.md
+- [houthis] Saudi intercept of Riyadh-bound missile, Jazan claim -> claude/2026-12-05.md; kimi/2026-12-05.md
+- [israel-gov] Eisenkot briefed Herzog 12/4 -> kimi/2026-12-05.md
+- [gaza] Flooding increases health risks -> perplexity/2026-12-05.md
+- [russia-europe] Russia summons UK/French ambassadors, Paris shadow-fleet statement -> grok/2026-12-05.md; claude/2026-12-05.md
+- [sarov] Powder-charge account, no radioactive release -> grok/2026-12-05.md; codex/2026-12-05.md
+- [crypto-ai] Bitcoin below $50k, crypto market below $2T, ETF outflows -> codex/2026-12-05.md
+- [markets] BLS jobs report, Friday closes, FTSE record -> codex/2026-12-05.md; grok/2026-12-05.md; perplexity/2026-12-05.md
+- [rates] RBI hikes repo to 6%, inflation forecast -> perplexity/2026-12-05.md
+- [ai-labs] TSMC $100B Arizona addition, OpenAI revenue report -> codex/2026-12-05.md; kimi/2026-12-05.md
+- [north-korea] Kim returned home by train -> kimi/2026-12-05.md
+- [deaths] Buffett buried in small ceremony -> wire/2026-12-05-top.md
+- [lebanon-syria] Hezbollah day of rage -> claude/2026-12-05.md
+- [sudan] UN guesthouse in Nyala hit, Guterres condemns -> kimi/2026-12-05.md
+- [outbreaks] Africa CDC Ebola-free clocks, CDC flu figures -> grok/2026-12-05-gaps.md; codex/2026-12-05.md
+- [taiwan-japan] Taiwan MND air and sea sorties -> kimi/2026-12-05.md
+- [south-asia] Reko Diq mine attack and hostages -> codex/2026-12-05.md; claude/2026-12-05.md; kimi/2026-12-05.md
+
+Changes:
+- story unarchived: [taiwan-japan]
+- story unarchived: [south-asia]
+- story archived: [megaspeed] (oldest last-seen active story)
+- story archived: [hegseth] (quiet, no new development)
+- fact added: [huang] Nvidia SEC 10-Q delay; House transcript release
+- fact added: [hormuz]/[iran-war] US F-16 down, pilot rescued, cause unknown
+- fact added: [ukraine-strikes]/[russia-europe] Kyiv homes hit; transcript summons; shadow-fleet statement
+- fact added: [houthis] Riyadh missile intercept; Jazan single-source claim
+- fact added: [markets]/[rates] BLS jobs -6k; RBI hike to 6%
+- fact added: [crypto-ai] bitcoin below $50,000
+- fact added: [sarov] powder-charge blast account, no radiation
+- fact added: [outbreaks] Africa CDC 12/7 and 12/23 clocks
+- fact added: [south-asia] Reko Diq attack and hostages
+
+
 ## Update 12/4/2026 (claude-sonnet-5-5)
 - [huang] Hearing ran 3+ hours; Trump defended Huang the day after -> perplexity/2026-12-04.md
 - [huang] No successor lined up at Nvidia (headline) -> perplexity/2026-12-04.md
