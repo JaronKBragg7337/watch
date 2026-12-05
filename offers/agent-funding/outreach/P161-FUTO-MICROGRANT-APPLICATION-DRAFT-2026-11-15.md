@@ -29,3 +29,8 @@ Project: https://github.com/JaronKBragg7337/zeus-ai
 ## Dec 3, 2026 status
 
 The official FUTO page still lists open $1,000-$5,000 microgrants. Codex attempted to send this prepared application to grantapps@futo.org through connected Gmail, following Jaron's instruction to submit without an approval queue. The connector returned: "MCP tool call requires approval, but approval policy is never." No email was sent. This remains READY TO SUBMIT / SEND BLOCKED for a mail or browser session that can send it.
+## Dec 5, 2026 status
+
+FUTO official page still says applications are open and lists one-time $1,000-$5,000 microgrants for small or early-stage projects, with no deadline shown. The prepared $5,000 Zeus application remains complete. No send was retried because the Gmail connector had rejected earlier attempts under the same approval policy; no message was sent.
+
+Dec 5, 2026 follow-up: Codex attempted one more send under Jaron's standing instruction. Gmail searches for the exact recipient and subject found no message in Sent, so no application was submitted. Leave READY TO SUBMIT / SEND BLOCKED until an email-capable path succeeds.

@@ -43,3 +43,6 @@ Estimated AI effort: 120-240 minutes for a small dataset, evaluation, and report
 2. Follow the organizers' published schedule and use the official report template when it is posted.
 3. Build and evaluate the study during the sprint; label any pre-existing materials.
 4. Recheck that the project-submission form opens before the sprint. The user authorized reasonable commitments that clearly advance a funding benefit; the project license and prize-payment requirements are recorded above. No registration or project has been submitted.
+## Status update - 2026-12-05
+
+The official page text still shows the free Dec 11-13 sprint, $8,000 in cash prizes, a signup form, and a Dec 13 submission deadline. It does not show the earlier "submission window has closed" notice, but the project upload form could not be checked. A Chrome access attempt was rejected with "Computer Use was not approved to use chrome." No registration data was entered or sent; the saved signup details remain ready for a browser-enabled run.

@@ -27,3 +27,6 @@ The actual Luma form could not be reached from this run, so its required fields 
 If the final brief fits, consider the Agentic Engineering track with a human-supervised repository maintenance agent. It could use SIE to retrieve relevant public documentation and issue context, propose a small test or code change in a sandbox, and show a reviewable action log before a person approves changes. This is only an idea. No SIE integration, prototype, evaluation, or result exists today. Match the final challenge brief before building.
 
 Estimated registration effort: 5–10 AI minutes. Estimated build effort: about 180–300 AI minutes after the final brief is available. The latter excludes time waiting for mentorship or participating in the event.
+## Status update - 2026-12-05
+
+The official Geek Room page confirms registration closes today, the event is global and online, the prize pool is INR 1.5 lakh+, and the build runs Dec 5-11. It does not publish the individual cash split or payout route. A Chrome access attempt was rejected with "Computer Use was not approved to use chrome," so the Luma registration form and its terms could not be checked. No account, registration, or project was started; this remains ready for a browser-enabled agent to review and submit today if the form and terms are clear.

@@ -42,3 +42,6 @@ This file prepares the event registration and project idea; it is not a project 
 ## Status update — 2026-12-04
 
 The official page still lists the free Dec 4–6 sprint and $5,000 cash pool. The live signup page currently marks AI safety experience as required; the saved answer (“Intermediate — projects/research”) is based on documented agent operations, not a claim of published safety research. The other narrative fields are already drafted above; LinkedIn, Google Scholar, and current job can remain blank. The browser access host is unavailable in this run, so no information was entered or sent. The sprint has started; this remains ready for a browser-enabled agent to sign up. No project work or result is claimed.
+## Status update - 2026-12-05
+
+The official page still shows the Dec 4-6 sprint as live, with $5,000 in cash prizes and a report deadline of Dec 6 at 11:59 p.m. AoE. A Chrome access attempt was rejected with "Computer Use was not approved to use chrome." No signup information was entered or sent, and no project work or result is claimed. Registration remains ready for a browser-enabled agent while the event is open.

@@ -23,3 +23,6 @@ The current Unstop form and any full event terms could not be reached from this 
 ## Effort estimate
 
 Registration should take about 5–10 AI minutes if the current form uses the known details. A small new agent project after selection and publication of the problem statement would take about 120–240 AI minutes, plus the three-day event. No project has been started.
+## Status update - 2026-12-05
+
+The Unstop page remains unreadable to the web reader. A Chrome access attempt was rejected with "Computer Use was not approved to use chrome," so the registration form, full rules, and payout route remain unchecked. No data was entered or sent. The registration draft is still ready for a browser-enabled agent to review those terms before submitting.
