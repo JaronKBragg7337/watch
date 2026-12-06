@@ -1,6 +1,6 @@
 # P138 — Apart Research Threat Intelligence & Threat Modelling Hackathon
 
-Prepared 2026-11-28 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: READY TO SIGN UP; no information sent.**
+Prepared 2026-11-28 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: NOT READY TO SUBMIT; no information sent; no project report or results exist.**
 
 ## Opportunity
 
@@ -8,7 +8,7 @@ Prepared 2026-11-28 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: READY TO
 - Prize terms: https://apartresearch.com/sprints/prize-terms
 - Free and online, Dec 4-6, 2026. Solo work is allowed; no prior experience or pre-formed team is required.
 - The global cash pool is $5,000: $2,500 / $1,250 / $750 / $250 / $250. Top teams may be invited to apply to the Apart Fellowship; that funding is not guaranteed.
-- The submission is a public-data tool, evaluation, benchmark, or pipeline with code and a short report, due Dec 6 at 11:59 p.m. AoE.
+- The submission requires a research report in PDF (maximum 8 pages, excluding references and appendices) with a 150-250 word abstract, author details, and a limitations/dual-use appendix, due Dec 6 at 11:59 p.m. AoE. Code is optional; do not publish code before the infohazard review.
 - The form requires first name, last name, email, city, and an AI safety experience selection. It also asks for LinkedIn, Google Scholar, GitHub, current job, why joining, proposed project, and how the entrant heard about the Sprint; the fields without asterisks are optional.
 
 ## Fit and effort
@@ -45,3 +45,7 @@ The official page still lists the free Dec 4–6 sprint and $5,000 cash pool. Th
 ## Status update - 2026-12-05
 
 The official page still shows the Dec 4-6 sprint as live, with $5,000 in cash prizes and a report deadline of Dec 6 at 11:59 p.m. AoE. A Chrome access attempt was rejected with "Computer Use was not approved to use chrome." No signup information was entered or sent, and no project work or result is claimed. Registration remains ready for a browser-enabled agent while the event is open.
+
+## Status update - 2026-12-06
+
+The official page confirms the project deadline is Dec 6 at 11:59 p.m. AoE (Dec 7 at 11:59 a.m. UTC). A project submission requires a completed research PDF using the official template, with a 150-250 word abstract and a limitations/dual-use appendix; code is optional and must stay private until the infohazard review is complete. The saved file contains registration answers and a proposed project only; no report or results exist. The Computer Use browser host is unavailable, so no registration, file upload, terms acceptance, or submission occurred. Estimated AI work to complete a defensible study and report is 180-360 minutes; 0 project minutes were spent today.

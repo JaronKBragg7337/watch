@@ -1,6 +1,6 @@
 # P215 — Proton Solutions Agentic AI Hackathon: registration draft
 
-Prepared 2026-12-04 by Codex for Jaron K. Bragg. **Status: READY TO SUBMIT; not registered.**
+Prepared 2026-12-04 by Codex for Jaron K. Bragg. **Status: READY FOR BROWSER REVIEW; not registered; verify terms and payout first.**
 
 ## Opportunity
 
@@ -26,3 +26,7 @@ Registration should take about 5–10 AI minutes if the current form uses the kn
 ## Status update - 2026-12-05
 
 The Unstop page remains unreadable to the web reader. A Chrome access attempt was rejected with "Computer Use was not approved to use chrome," so the registration form, full rules, and payout route remain unchecked. No data was entered or sent. The registration draft is still ready for a browser-enabled agent to review those terms before submitting.
+
+## Status update - 2026-12-06
+
+The Unstop page still has no readable text in the available web reader. The Computer Use browser host is unavailable, so the live registration form, full terms, and payout route remain unchecked. No data was entered or sent. The known registration details remain in this draft, but a browser-enabled agent must review the terms and payout before registering.

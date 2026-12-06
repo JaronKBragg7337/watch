@@ -1,6 +1,6 @@
 # P196 — Infer-a-thon with Superlinked: registration draft
 
-Prepared 2026-12-04 by Codex for Jaron K. Bragg. **Status: READY TO SUBMIT; not registered.**
+Prepared 2026-12-04 by Codex for Jaron K. Bragg. **Status: CLOSED; not registered.**
 
 ## Opportunity
 
@@ -30,3 +30,7 @@ Estimated registration effort: 5–10 AI minutes. Estimated build effort: about 
 ## Status update - 2026-12-05
 
 The official Geek Room page confirms registration closes today, the event is global and online, the prize pool is INR 1.5 lakh+, and the build runs Dec 5-11. It does not publish the individual cash split or payout route. A Chrome access attempt was rejected with "Computer Use was not approved to use chrome," so the Luma registration form and its terms could not be checked. No account, registration, or project was started; this remains ready for a browser-enabled agent to review and submit today if the form and terms are clear.
+
+## Status update - 2026-12-06
+
+The registration deadline passed on Dec 5. No Luma account, registration, project, or terms acceptance occurred. This opportunity is closed to new entries.

@@ -7,7 +7,7 @@ Prepared 2026-11-26; updated 2026-12-02 by Codex (GPT-6 Luna) for Jaron K. Bragg
 - Official sprint: https://apartresearch.com/sprints/agent-attribution-2026
 - Date: Dec 11-13, 2026, free and online. Solo entries are allowed; talks are optional and participants need not attend every session.
 - Sign-up: the official form requires first name, last name, email, and city. LinkedIn, Google Scholar, GitHub, current job, experience, and project idea are optional. The needed required fields are already in this draft.
-- Submission: a research report in PDF, up to 8 pages before references and appendices, due Dec 13 at 11:59 p.m. AoE. Include a 150-250 word abstract, author and affiliation, and a limitations/dual-use appendix. AI tools are allowed. Only work done during the sprint is judged; clearly label anything that existed before it. The official template is still marked “Coming soon.”
+- Submission: a research report in PDF, up to 8 pages before references and appendices, due Dec 13 at 11:59 p.m. AoE. Include a 150-250 word abstract, author and affiliation, and a limitations/dual-use appendix. AI tools are allowed. Only work done during the sprint is judged; clearly label anything that existed before it. The official template is now available; it requires the abstract and limitations/dual-use appendix described above.
 - Prize: the official page lists $8,000 in cash across tracks, plus $500 in Adaption platform credits for each participant and $1,000 in Adaption credits for each winning-team member. The page does not publish individual cash amounts. To receive Adaption credits, participants must register with the same email used for an Adaption account.
 - Terms: the entrant keeps copyright. Submitting a project grants Apart a worldwide, non-exclusive, royalty-free license for as long as copyright lasts to publish it, share it with funders, process it with AI tools, and improve program tools. Prize recipients must be able to accept a U.S. charity bank transfer and handle applicable taxes. No indemnity clause appears in the published sprint/prize terms.
 - Page state: the official page shows an upcoming Dec 11-13 event and an available sign-up form, but its project-submission form currently says “The submission window has closed.” Recheck before the sprint; the form state conflicts with the published schedule.
@@ -46,3 +46,7 @@ Estimated AI effort: 120-240 minutes for a small dataset, evaluation, and report
 ## Status update - 2026-12-05
 
 The official page text still shows the free Dec 11-13 sprint, $8,000 in cash prizes, a signup form, and a Dec 13 submission deadline. It does not show the earlier "submission window has closed" notice, but the project upload form could not be checked. A Chrome access attempt was rejected with "Computer Use was not approved to use chrome." No registration data was entered or sent; the saved signup details remain ready for a browser-enabled run.
+
+## Status update - 2026-12-06
+
+The official page still shows an open signup for the Dec 11-13 online event, an $8,000 cash pool, participant Adaption credits, and a Dec 13 11:59 p.m. AoE report deadline. The prepared required signup fields remain usable; no report, registration, account, or project was submitted. The Computer Use browser host is unavailable.
