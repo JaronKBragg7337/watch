@@ -5,6 +5,48 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/6/2026 (claude-sonnet-5-5)
+- [iran-war] Saudi FM met Araghchi at Doha Forum; six states urged diplomacy; Araghchi nuclear-debate words; Guterres formula -> kimi/2026-12-06.md, claude/2026-12-06.md, grok/2026-12-06-gaps.md
+- [iran-war] Trump defended war at Reagan Library; Democrats seek Iran-war limits -> codex/2026-12-06.md
+- [hormuz] Iran's military says friendly fire; NBC says US investigating; Al-Ahram: US saw no sign Iran fired -> claude/2026-12-06.md, deepseek/2026-12-06.md
+- [hormuz] IRGC says five tankers exploded; AP could not verify -> codex/2026-12-06.md
+- [hormuz] Indian tanker MT Desh Viraat hit at Fujairah, crew safe -> kimi/2026-12-06.md
+- [israel-gov] Six Bennett MKs joined Yashar; Netanyahu's offer rejected; Bennett warning -> claude/2026-12-06.md, kimi/2026-12-06.md
+- [ukraine-strikes] Zelensky: four dead Kyiv and Kaniv; Air Force counts; tree strike; Kaniv road; plant ceasefire; EU war-crimes line -> grok/2026-12-06.md, perplexity/2026-12-06.md
+- [peace-talks] Peskov "completely pointless"; CIA chief's winter timeline -> grok/2026-12-06.md, claude/2026-12-06.md
+- [houthis] Farasan pier hit; coalition intercepts; al-Masirah toll -> kimi/2026-12-06.md
+- [gaza] Sabih strike claim; 220,000 displaced and 103,000 tents -> claude/2026-12-06.md, deepseek/2026-12-06.md
+- [huang] Trump backs Huang, Republicans split; Nvidia -7.8% (secondary) -> perplexity/2026-12-06.md
+- [crypto-ai] Joint OpenAI-Anthropic statement; bitcoin below $41k then $44.6k; Binance $10M -> codex/2026-12-06.md
+- [markets] Nikkei close, Aramco price cut, NYSE Arca overnight session -> kimi/2026-12-06.md, codex/2026-12-06.md
+- [rates] BOJ told government 1.5%; Brent $91.63; Australia inflation 4.9% -> kimi/2026-12-06.md, perplexity/2026-12-06.md
+- [lebanon-syria] Grenade hurt 29 security personnel; Aoun urged calm -> claude/2026-12-06.md, deepseek/2026-12-06.md
+- [russia-europe] Streeting remarks; Poland airports paused -> grok/2026-12-06.md
+- [sarov] Zelensky: "Sarov is not us" -> grok/2026-12-06.md
+- [funding] Democrats seek leverage on Iran war before 12/11 -> codex/2026-12-06.md
+- [gambia] Vote held; Banjul and Janjanbureh partial results; no national result -> grok/2026-12-06.md, kimi/2026-12-06.md
+- [south-asia] Reko Diq counts conflict; attackers all dead -> kimi/2026-12-06.md, perplexity/2026-12-06.md, claude/2026-12-06.md
+- [outbreaks] WHO: 12,550 cases, 6,209 deaths as of 12/2 -> kimi/2026-12-06.md
+- [north-korea] NIS: shells and missiles sent to Russia -> kimi/2026-12-06.md
+- [taiwan-japan] Senkaku coast guard expulsion; water cannon; "brazen" weapon test -> kimi/2026-12-06.md, claude/2026-12-06.md
+- [sudan] Blue Nile displaced-family survey -> grok/2026-12-06.md
+
+Changes:
+- New story [gambia]: 12/5 presidential election, no national result yet.
+- Archived [yoon] (oldest last seen, 12/4, quiet) to stay at 25 stories.
+- [hormuz] Iran's F-16 account changed from air-defence hit to friendly fire; noted in Settled since as an Iranian claim; US cause still open.
+- [hormuz] IRGC five-tanker claim replaces the earlier single-tanker claim; Fujairah tanker hit added.
+- [iran-war] Doha Forum diplomacy, Araghchi words and Guterres formula added as claims; no deal.
+- [israel-gov] Six Bennett MKs now joined Yashar; mandate expires 12/6.
+- [ukraine-strikes] 12/5 strike counts, tree strike, plant ceasefire added; UK claim of 600,000 Russian dead kept as a claim.
+- [peace-talks] Peskov's "pointless" line and CIA chief's timeline added.
+- [crypto-ai] 12/5 joint lab statement added as a disclosure, not a break; bitcoin range updated.
+- [gaza] Sabih strike added as an Israeli claim; tent figures reconciled as different dates.
+- [south-asia] Reko Diq toll marked conflicting.
+- [outbreaks] WHO 12/2 totals added next to CDC's.
+- Restored earlier Confirmed facts in [huang], [ukraine-strikes], [russia-europe], [sarov], [rates], [north-korea], [sudan], [outbreaks], [taiwan-japan] and [south-asia].
+
+
 ## Update 12/5/2026 (deepseek-v4-pro)
 - [huang] Nvidia NT 10-Q delay, House transcript release, clearance claim -> codex/2026-12-05.md; claude/2026-12-05.md; perplexity/2026-12-05.md
 - [hormuz] F-16 down near Hormuz, pilot rescued, cause under investigation -> codex/2026-12-05.md; claude/2026-12-05.md

@@ -3,6 +3,15 @@ Stories moved out of stories/LEDGER.md: closed after 21 quiet days, or moved at 
 Same labels and shape as the ledger. If one of these comes back in the news, the updater moves it back to LEDGER.md with its history.
 Newest moves at the top.
 
+<!-- moved 12/6/2026 by update_ledger.py -->
+
+## [yoon] South Korea: ex-President Yoon's martial-law trials (since 12/4; last seen 12/4)
+- Now: On 12/4 the Seoul High Court cut Yoon Suk Yeol's sentence to 23 years from 30 in the drone-incursion case.
+- Confirmed: Nothing primary opened. Yonhap and others report the ruling: ex-defence minister Kim Yong-hyun cut to 23 years from 30; Yeo In-hyung to 10 from 15; some charges, incl. "benefiting the enemy," overturned. The court called the operation "highly reprehensible."
+- Claims still open: Whether either side appeals further (not reported).
+- Settled since: The 23 years do NOT replace Yoon's life sentence from February for leading an insurrection; that is a separate case (Yonhap).
+- Watch for: an appeal to the Supreme Court; the insurrection case's appeal.
+
 <!-- moved 12/5/2026 by update_ledger.py -->
 
 ## [megaspeed] Megaspeed, Lutnick and AI chips reaching China (since 11/6; last seen 12/3)
