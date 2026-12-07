@@ -3,6 +3,15 @@ Stories moved out of stories/LEDGER.md: closed after 21 quiet days, or moved at 
 Same labels and shape as the ledger. If one of these comes back in the news, the updater moves it back to LEDGER.md with its history.
 Newest moves at the top.
 
+<!-- moved 12/7/2026 by update_ledger.py -->
+
+## [iran-chem] Iran chemical-weapons and dirty-bomb allegations (since 11/16; last seen 12/4)
+- Now: Still allegations only. Israeli officials presented intelligence on an Iranian chemical program (Times of Israel, 12/4, one outlet). Iran denies it; no evidence shown publicly.
+- Confirmed (that these were SAID, not that they are true): CNN, citing seven US officials, reported Iranian options for a dirty-bomb or chemical attack on officials in Washington (11/16); White House: "no credible threats to the homeland"; Trump and Katz said Iran is pursuing chemical weapons, no evidence (11/19-24). Iran: "false and fabricated" (11/16), denied through 12/1.
+- Claims still open: That Iran is developing such weapons; the Washington plot; strike preparations (one outlet, 11/25).
+- Settled since: Nothing confirmed or debunked as of 12/4. Not new: it has run since 11/16.
+- Watch for: named US evidence; an OPCW step. Syria's 2013 sarin case is separate (see [lebanon-syria]).
+
 <!-- moved 12/6/2026 by update_ledger.py -->
 
 ## [yoon] South Korea: ex-President Yoon's martial-law trials (since 12/4; last seen 12/4)

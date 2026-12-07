@@ -5,6 +5,51 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/7/2026 (claude-sonnet-5-5)
+- [hormuz] US command says F-16 hit by another US jet, "incorrect targeting" (press; statement unread) -> claude/2026-12-07.md
+- [hormuz] CENTCOM disabled tanker in Gulf of Oman; IRGC Navy mine claim, army says second tanker -> claude/2026-12-07.md
+- [hormuz] Brent $93.05, six tanker attacks off UAE in 48h, departures about half of prewar -> kimi/2026-12-07.md
+- [hormuz] Iran says it seized US sea drone -> claude/2026-12-07.md
+- [iran-war] Araghchi hint on nuclear doctrine/NPT -> perplexity/2026-12-07.md
+- [israel-gov] Eisenkot told Herzog he formed 38th government; 47 MKs, Ra'am outside, vote within 7 days -> kimi/2026-12-07.md
+- [ukraine-strikes] Zaporizhzhia 29 hurt, Kramatorsk 2 killed, Dnipro hydro plant, weekly counts -> grok/2026-12-07.md
+- [ukraine-strikes] Luhansk 80,000 without power; EU war-crimes line -> codex/2026-12-07.md
+- [ukraine-strikes] Energoatom line-back claim vs IAEA update 378 -> grok/2026-12-07.md
+- [russia-europe] Romania F-16s scrambled near Sulina -> grok/2026-12-07.md
+- [peace-talks] Politico framework; CIA/ITV CBRN line; US plane in Moscow -> kimi/2026-12-07.md
+- [houthis] Al Faisaliah Tower and Farasan power plant hits; Houthi casualty figures -> claude/2026-12-07.md
+- [gaza] Sabih and three others; fifth Hamas chief -> claude/2026-12-07.md
+- [lebanon-syria] Hezbollah pulled back from airport road; 111+ hurt -> claude/2026-12-07.md
+- [huang] DOJ probes Alice Huang; Blanche remarks -> claude/2026-12-07.md
+- [huang] TAIEX -5.07%, TSMC -5.31% -> kimi/2026-12-07.md
+- [crypto-ai] Axios NSA/pause report; bitcoin about $46,500 -> codex/2026-12-07.md
+- [markets] Nikkei, KOSPI, KSE-100 moves; 23-hour trading -> kimi/2026-12-07.md
+- [rates] Polymarket 97.2%; Trump rate-cut demand; RBA hold expected -> codex/2026-12-07.md
+- [gambia] IEC declared Barrow winner about 39%; Darboe conceded -> codex/2026-12-07.md
+- [cyber-wave] LG Energy halt, Transnet force majeure, Standard Chartered, Tokyu -> kimi/2026-12-07.md
+- [south-asia] Naqvi: car bomb, RAW, 1,693 rescued, 8 killed; India rejects -> kimi/2026-12-07.md
+- [south-asia] Odisha liquor toll 41 -> grok/2026-12-07-gaps.md
+- [sudan] HRW says UAE trained Colombian and RSF fighters -> grok/2026-12-07-gaps.md
+- [outbreaks] Tedros: containment nearly impossible; CDC 12,581 and 6,213 -> grok/2026-12-07.md
+- [taiwan-japan] MND tally; Zhuhai air show; Hegseth 3.5% -> kimi/2026-12-07.md
+- [north-korea] Kim Tok-hun back from Russia -> kimi/2026-12-07.md
+- [ai-labs] MiniMax M4 launch -> kimi/2026-12-07.md
+- [funding] Democrats seek Iran-war limits -> perplexity/2026-12-07.md
+
+Changes:
+- New story [cyber-wave]: LG Energy Solution, Transnet, Standard Chartered cyber incidents.
+- Archived [iran-chem] (last seen 12/4) to keep the ledger at 25 stories.
+- [hormuz] US now gives a cause for the F-16 loss (claim, statement unread); IRGC mine claim added; Iran's earlier stories noted as contradicted but not settled.
+- [israel-gov] Eisenkot announced a government before the deadline; confidence vote due within seven days; no confirmed 61.
+- [gambia] Result declared; 12/5-6 partial counts moved to Settled since; earlier confirmed partial figures kept.
+- [sudan] HRW allegation against the UAE added as a claim, with the UAE denial noted.
+- [south-asia] Pakistan's car-bomb and RAW claim added; India rejects; toll 8 per interior minister; Odisha liquor toll added.
+- [huang] DOJ probe of Alice Huang added as a claim; AG remark noted; TAIEX drop added.
+- [crypto-ai] Axios NSA and pause report added as a claim; bitcoin moves updated.
+- [ukraine-strikes], [houthis], [gaza], [lebanon-syria], [peace-talks], [markets], [rates], [outbreaks], [taiwan-japan], [north-korea], [russia-europe], [funding], [iran-war], [ai-labs] updated to 12/7.
+- Restored all earlier Confirmed facts that the first pass had compressed away; trimmed only Claims and Now lines.
+
+
 ## Update 12/6/2026 (claude-sonnet-5-5)
 - [iran-war] Saudi FM met Araghchi at Doha Forum; six states urged diplomacy; Araghchi nuclear-debate words; Guterres formula -> kimi/2026-12-06.md, claude/2026-12-06.md, grok/2026-12-06-gaps.md
 - [iran-war] Trump defended war at Reagan Library; Democrats seek Iran-war limits -> codex/2026-12-06.md
