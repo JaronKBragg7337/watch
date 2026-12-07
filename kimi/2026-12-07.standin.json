@@ -1,0 +1,532 @@
+{
+ "day": "2026-12-07",
+ "writer": "DeepSeek",
+ "model": "deepseek-flash",
+ "verdict": "ok",
+ "given": 90,
+ "kept": 75,
+ "regions_with_items": 5,
+ "links_checked": 86,
+ "opened": 76,
+ "blocked": 8,
+ "dead": 2,
+ "dropped": {
+  "not from its own search": 4,
+  "placeholder link": 0,
+  "repeat": 0,
+  "no text": 0,
+  "dead": 2,
+  "old": 0,
+  "blocked, no date in link": 7,
+  "no date found": 2
+ },
+ "numbers_on_page": "60 of 62",
+ "per_region": {
+  "china": {
+   "name": "China",
+   "call": "ok",
+   "given": 18,
+   "search_results": 414,
+   "kept": 15,
+   "seconds": 98
+  },
+  "east_asia": {
+   "name": "Rest of East Asia",
+   "call": "ok",
+   "given": 18,
+   "search_results": 522,
+   "kept": 17,
+   "seconds": 113
+  },
+  "south_se_oceania": {
+   "name": "South Asia, Southeast Asia and Oceania",
+   "call": "ok",
+   "given": 18,
+   "search_results": 483,
+   "kept": 11,
+   "seconds": 67
+  },
+  "mideast_russia": {
+   "name": "Middle East, Russia and Central Asia",
+   "call": "ok",
+   "given": 18,
+   "search_results": 460,
+   "kept": 17,
+   "seconds": 61
+  },
+  "africa_calendars": {
+   "name": "Africa + calendars that move markets",
+   "call": "ok",
+   "given": 18,
+   "search_results": 617,
+   "kept": 15,
+   "seconds": 112
+  }
+ },
+ "kept_how": {
+  "kept: blocked page, date in link": 1,
+  "kept: date in link": 32,
+  "kept: date on page": 7,
+  "kept: page date": 35
+ },
+ "tokens_in": 4821729,
+ "tokens_in_cached": 4366848,
+ "tokens_out": 79328,
+ "searches": 278,
+ "seconds": 205,
+ "persistence": 17,
+ "kept_items": [
+  {
+   "region": "china",
+   "how": "kept: date on page",
+   "url": "https://www.bjnews.com.cn/detail/1796627546019580.html"
+  },
+  {
+   "region": "china",
+   "how": "kept: page date",
+   "url": "https://www.rti.org.tw/news?uid=3&pid=1055982&typeid=1"
+  },
+  {
+   "region": "china",
+   "how": "kept: date in link",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1880583-20261207.htm"
+  },
+  {
+   "region": "china",
+   "how": "kept: date in link",
+   "url": "https://gbcode.rthk.hk/TuniS/newsprd.rthk.hk/rthk/ch/component/k2/1880557-20261207.htm"
+  },
+  {
+   "region": "china",
+   "how": "kept: date on page",
+   "url": "https://m.aastocks.com/sc/stocks/news/aafn-con/GLH2797243L/latest-news/GLH"
+  },
+  {
+   "region": "china",
+   "how": "kept: date in link",
+   "url": "https://www.news.cn/politics/20261207/413774b75ae04d05827a34b8ddc363b4/c.html"
+  },
+  {
+   "region": "china",
+   "how": "kept: date in link",
+   "url": "https://finance.china.com/TMT/13004688/20261207/50010684.html"
+  },
+  {
+   "region": "china",
+   "how": "kept: page date",
+   "url": "https://www.rti.org.tw/news?uid=3&pid=1055913&typeid=1"
+  },
+  {
+   "region": "china",
+   "how": "kept: date in link",
+   "url": "https://nanjing.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026120708542411321/index.html"
+  },
+  {
+   "region": "china",
+   "how": "kept: date in link",
+   "url": "https://m.gmw.cn/2026-12/07/content_1304592633.htm"
+  },
+  {
+   "region": "china",
+   "how": "kept: date on page",
+   "url": "https://www.jiemian.com/article/15413973.html"
+  },
+  {
+   "region": "china",
+   "how": "kept: date in link",
+   "url": "https://news.qq.com/rain/a/20261207A0440400?id=20261207A0440400&path=a&app=news&suid=&redirect_pc=1"
+  },
+  {
+   "region": "china",
+   "how": "kept: page date",
+   "url": "https://ec.ltn.com.tw/article/paper/1781311"
+  },
+  {
+   "region": "china",
+   "how": "kept: date in link",
+   "url": "https://news.rthk.hk/rthk/ch/component/k2/1880518-20261207.htm"
+  },
+  {
+   "region": "china",
+   "how": "kept: date on page",
+   "url": "https://grand-freight.com/Article/s2542.html"
+  },
+  {
+   "region": "east_asia",
+   "how": "kept: date in link",
+   "url": "https://www.yna.co.kr/view/AKR20261207103200017"
+  },
+  {
+   "region": "east_asia",
+   "how": "kept: date in link",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87702"
+  },
+  {
+   "region": "east_asia",
+   "how": "kept: page date",
+   "url": "https://news.tv-asahi.co.jp/news_politics/articles/900206083.html"
+  },
+  {
+   "region": "east_asia",
+   "how": "kept: date in link",
+   "url": "https://m-en.yna.co.kr/view/AEN20261207006000315"
+  },
+  {
+   "region": "east_asia",
+   "how": "kept: date in link",
+   "url": "https://www.yna.co.kr/view/AKR20261207017751001?section=politics/all"
+  },
+  {
+   "region": "east_asia",
+   "how": "kept: date in link",
+   "url": "https://www.yna.co.kr/view/AKR20261207106300001"
+  },
+  {
+   "region": "east_asia",
+   "how": "kept: date in link",
+   "url": "https://www.yna.co.kr/view/AKR20261207119351008?input=1195m"
+  },
+  {
+   "region": "east_asia",
+   "how": "kept: date in link",
+   "url": "https://www.yomiuri.co.jp/economy/20261207-GYT1T00218/"
+  },
+  {
+   "region": "east_asia",
+   "how": "kept: page date",
+   "url": "https://www.nikkei.com/article/DGXZQOFL0751B0X01C26A2000000/"
+  },
+  {
+   "region": "east_asia",
+   "how": "kept: date in link",
+   "url": "https://tenki.jp/forecaster/y_nakagawa/2026/12/07/41559.html"
+  },
+  {
+   "region": "east_asia",
+   "how": "kept: page date",
+   "url": "https://montsame.mn/en/article/HjGjK6lblZSRrDkwoElcZ"
+  },
+  {
+   "region": "east_asia",
+   "how": "kept: page date",
+   "url": "https://www.sxcoal.com/news/detail/2129831255212199938"
+  },
+  {
+   "region": "east_asia",
+   "how": "kept: date in link",
+   "url": "https://www.yna.co.kr/view/MYH20261207006100038?section=nk/video/index"
+  },
+  {
+   "region": "east_asia",
+   "how": "kept: date in link",
+   "url": "https://www.newsis.com/view/NISI20261207_0002312125"
+  },
+  {
+   "region": "east_asia",
+   "how": "kept: date in link",
+   "url": "https://www.newsis.com/view/NISX20261207_0003898030"
+  },
+  {
+   "region": "east_asia",
+   "how": "kept: page date",
+   "url": "https://www.tokyo-np.co.jp/article/533110"
+  },
+  {
+   "region": "east_asia",
+   "how": "kept: date in link",
+   "url": "https://www.news.cn/20261207/aecebd2ca63047bfa7d039b3bc574151/c.html"
+  },
+  {
+   "region": "south_se_oceania",
+   "how": "kept: page date",
+   "url": "https://www.antaranews.com/berita/5902823/indodax-soroti-kesiapan-industri-kripto-pada-dampak-komputasi-kuantum"
+  },
+  {
+   "region": "south_se_oceania",
+   "how": "kept: date in link",
+   "url": "https://profit.pakistantoday.com.pk/2026/12/07/psx-tumbles-as-reko-diq-attack-banking-sector-concerns-fuel-widespread-sell-off"
+  },
+  {
+   "region": "south_se_oceania",
+   "how": "kept: page date",
+   "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-7-december-2026/article71783458.ece"
+  },
+  {
+   "region": "south_se_oceania",
+   "how": "kept: page date",
+   "url": "https://reneweconomy.com.au/we-need-more-grid-global-energy-giant-with-a-new-name-targets-australias-transmission-bottleneck/amp/"
+  },
+  {
+   "region": "south_se_oceania",
+   "how": "kept: page date",
+   "url": "https://www.sohu.com/a/1111222819_267106?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.28.1796597762554hs60Ovs_7746"
+  },
+  {
+   "region": "south_se_oceania",
+   "how": "kept: page date",
+   "url": "https://hdfcsky.com/news/stocks-to-watch-today-monday-december-7-2026-adani-ports-saatvik-green-energy-indian-oil-corporation-zydus-lifesciences-neuland-laboratories"
+  },
+  {
+   "region": "south_se_oceania",
+   "how": "kept: page date",
+   "url": "https://theedgemalaysia.com/node/828586"
+  },
+  {
+   "region": "south_se_oceania",
+   "how": "kept: date in link",
+   "url": "https://english.news.cn/asiapacific/20261207/190ff9ec2baf459380602fe4d4883039/c.html"
+  },
+  {
+   "region": "south_se_oceania",
+   "how": "kept: date in link",
+   "url": "https://www.yna.co.kr/view/AKR20261207060100009?section=international/all"
+  },
+  {
+   "region": "south_se_oceania",
+   "how": "kept: date in link",
+   "url": "https://english.news.cn/asiapacific/20261205/b3826c8c15b946b2976c0ed6d4e42591/c.html"
+  },
+  {
+   "region": "south_se_oceania",
+   "how": "kept: blocked page, date in link",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-06/standard-chartered-suffers-widespread-digital-banking-outage?_bhlid=8dc9b4b6c5dc70c5d79a47edba8ac95580ab348a"
+  },
+  {
+   "region": "mideast_russia",
+   "how": "kept: page date",
+   "url": "https://www.unlock-bc.com/en/ofza-7tx-ownership-change"
+  },
+  {
+   "region": "mideast_russia",
+   "how": "kept: date in link",
+   "url": "https://www.masrawy.com/news/news_economy/details/2026/12/6/3089837/%D9%87%D9%84-%D8%AA%D8%AD%D8%AA%D8%A7%D8%AC-%D9%85%D8%B5%D8%B1-%D8%A5%D9%84%D9%89-%D9%82%D8%B1%D8%B6-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%85%D9%86-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7%D9%84%D9%86%D9%82%D8%AF-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D9%8A-"
+  },
+  {
+   "region": "mideast_russia",
+   "how": "kept: page date",
+   "url": "https://www.albayan.ae/economy/business/uae-economy/1569964"
+  },
+  {
+   "region": "mideast_russia",
+   "how": "kept: page date",
+   "url": "https://www.argaam.com/en/article/articledetail/id/1958932"
+  },
+  {
+   "region": "mideast_russia",
+   "how": "kept: date in link",
+   "url": "https://energynews.oedigital.com/oil-gas/2026/12/07/oil-rises-as-tanker-attacks-and-supply-swings-keep-traders-on-edge"
+  },
+  {
+   "region": "mideast_russia",
+   "how": "kept: date in link",
+   "url": "https://english.news.cn/20261207/54bb38125dcd41fd8dd5282bcc4b46e2/c.html"
+  },
+  {
+   "region": "mideast_russia",
+   "how": "kept: page date",
+   "url": "https://mobil.aa.com.tr/en/middle-east/iran-says-oil-tanker-exploded-after-hitting-naval-mine-east-of-strait-of-hormuz/4149943"
+  },
+  {
+   "region": "mideast_russia",
+   "how": "kept: page date",
+   "url": "https://www.n-tv.de/politik/08-41-EU-Verbuendete-einigen-sich-auf-Rahmen-fuer-Russland-Verhandlungen-id30859357.html"
+  },
+  {
+   "region": "mideast_russia",
+   "how": "kept: page date",
+   "url": "https://www.zawya.com/en/business/oil-gas/adnocs-xrg-midocean-explore-joint-bid-for-australias-santos-bloomberg-news-reports-2825951"
+  },
+  {
+   "region": "mideast_russia",
+   "how": "kept: page date",
+   "url": "https://60arabia.com/en/news/a4far8pM0CMr0FvgVdTQ/saudi-pif-scales-back-neom-projects-while-boosting-ai-investments"
+  },
+  {
+   "region": "mideast_russia",
+   "how": "kept: page date",
+   "url": "https://www.arabnews.jp/middle-east/%e3%82%b7%e3%83%aa%e3%82%a2%e3%82%a4%e3%83%89%e3%83%aa%e3%83%96%e3%81%ab%e3%81%8a%e3%81%91%e3%82%8b%e9%81%bf%e9%9b%a3%e6%b0%91%e3%81%ae%e5%b8%b0%e9%82%84%e3%81%a7%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%97%e9%96%89%e9%8e%96%e3%82%92%e5%8a%a0%e9%80%9f-3001783"
+  },
+  {
+   "region": "mideast_russia",
+   "how": "kept: date in link",
+   "url": "https://big5.cri.cn/gate/big5/news.cri.cn/20261206/8d13e4e1-c4b2-470c-8c27-2a90ee7408cb.html"
+  },
+  {
+   "region": "mideast_russia",
+   "how": "kept: page date",
+   "url": "https://news-ajel.com/en/sports/al-hazm-hit-al-riyadh-with-historic-six-goal-haul"
+  },
+  {
+   "region": "mideast_russia",
+   "how": "kept: page date",
+   "url": "https://www.jns.org/news/israel-news/eisenkot-tells-president-herzog-he-has-formed-government-hours-before-midnight-deadline"
+  },
+  {
+   "region": "mideast_russia",
+   "how": "kept: page date",
+   "url": "https://www.kurdistan24.net/en/story/958262/iraq-delays-2027-budget-vote-as-kurdistan-delegations-baghdad-visit-is-called-off"
+  },
+  {
+   "region": "mideast_russia",
+   "how": "kept: page date",
+   "url": "https://ikisahil.az/post/671184-elverishsiz-hava-sheraiti-sebebinden-bu-gun-turkiyenin-bir-sira-vilayetlerinde-dersler-dayandirilib"
+  },
+  {
+   "region": "mideast_russia",
+   "how": "kept: page date",
+   "url": "https://nabd.com/s/181841219-cdb7c9/%d8%a7%d9%84%d9%81%d9%8a%d9%84%d9%85-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a-%d8%a7%d9%84%d8%b9%d9%8a%d9%88%d9%86-%d8%a7%d9%84%d8%b3%d8%a7%d9%87%d8%b1%d8%a9-%d9%8a%d8%ad%d9%82%d9%82-%d8%a5%d9%8a%d8%b1%d8%a7%d8%af%d8%a7%d8%aa-8.39-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%b1%d9%8a%d8%a7%d9%84%d8%8c-%d9%85%d9%86-%d8%a8%d9%8a%d8%b9-173.9-%d8%a3%d9%84%d9%81-%d8%aa%d8%b0%d9%83%d8%b1%d8%a9-%d9%81%d9%8a-%d8%af%d9%88%d8%b1-%d8%a7%d9%84%d8%b3%d9%8a%d9%86%d9%85%d8%a7-%d8%a8%d8%b9%d8%af-4-%d8%a3%d9%8a%d8%a7%d9%85-%d9%85%d9%86-%d8%b9%d8%b1%d8%b6%d9%87%d8%8c-%d8%a8%d8%ad%d8%b3%d8%a8-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%a8%d9%88%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%a3%d9%81%d9%84%d8%a7%d9%85-%d8%a7%d9%84%d8%aa%d8%a7%d8%a8%d8%b9%d8%a9-%d9%84%d9%87%d9%8a%d8%a6%d8%a9-%d8%a7%d9%84%d8%a3%d9%81%d9%84%d8%a7%d9%85-%d8%a7%d8%ad%d8%aa%d9%84-%d8%a7%d9%84%d9%85%d8%b1%d8%aa%d8%a8%d8%a9-%d8%a7%d9%84%d9%80-13-%d9%81%d9%8a-%d9%82%d8%a7%d8%a6%d9%85%d8%a9"
+  },
+  {
+   "region": "africa_calendars",
+   "how": "kept: date on page",
+   "url": "https://www.fbcnews.com.fj/world/gambias-barrow-holds-off-six-challengers-to-win-third-term/"
+  },
+  {
+   "region": "africa_calendars",
+   "how": "kept: date on page",
+   "url": "https://www.transnet.net/getFile.ashx?id=36220"
+  },
+  {
+   "region": "africa_calendars",
+   "how": "kept: date in link",
+   "url": "https://english.news.cn/africa/20261206/9eda7007279b427e87e032d7c3fef90f/c.html"
+  },
+  {
+   "region": "africa_calendars",
+   "how": "kept: date on page",
+   "url": "https://newsonair.gov.in/one-killed-28-injured-in-clashes-over-control-of-somalias-south-west-state/"
+  },
+  {
+   "region": "africa_calendars",
+   "how": "kept: page date",
+   "url": "https://africannewsagency.com/drc-violence-risks-making-halting-ebola-spread-nearly-impossible-who/"
+  },
+  {
+   "region": "africa_calendars",
+   "how": "kept: date in link",
+   "url": "https://english.news.cn/africa/20261207/31730b10597e4e70afa05d9443498835/c.html"
+  },
+  {
+   "region": "africa_calendars",
+   "how": "kept: page date",
+   "url": "https://africannewsagency.com/112-bodies-at-parow-funeral-parlour-new-task-team-steps-in-as-police-speed-up-identification/"
+  },
+  {
+   "region": "africa_calendars",
+   "how": "kept: page date",
+   "url": "https://guardian.ng/business-services/naira-weakens-to-n1385-57-external-reserves-fall-to-53-31b/"
+  },
+  {
+   "region": "africa_calendars",
+   "how": "kept: date in link",
+   "url": "https://dailypost.ng/2026/12/05/dangote-refinery-shares-gain-14-5-in-first-week-on-ngx-as-egypt-refinery-plan-emerges/"
+  },
+  {
+   "region": "africa_calendars",
+   "how": "kept: page date",
+   "url": "https://www.ewn.co.za/eskom-says-load-reduction-dropped-94-across-the-country/"
+  },
+  {
+   "region": "africa_calendars",
+   "how": "kept: page date",
+   "url": "https://thebay.mo/beyond-the-bay/lusophone-countries/mozambique-cfm-rail-crrc/"
+  },
+  {
+   "region": "africa_calendars",
+   "how": "kept: page date",
+   "url": "https://senego.com/la-matinale-senego-diomaye-felicite-les-lions-barrow-reelu_2032198.html"
+  },
+  {
+   "region": "africa_calendars",
+   "how": "kept: date in link",
+   "url": "https://allafrica.com/stories/202612070113.html"
+  },
+  {
+   "region": "africa_calendars",
+   "how": "kept: page date",
+   "url": "https://streamlinefeed.co.ke/news/kenya-inflation-breaches-target-band-ahead-of-key-rate-decision"
+  },
+  {
+   "region": "africa_calendars",
+   "how": "kept: page date",
+   "url": "https://expert.ru/news/aleksandr-novak-soobschil-o-sokhranenii-kvot-opek-v-nachale-2027-goda"
+  }
+ ],
+ "dropped_items": [
+  {
+   "region": "china",
+   "why": "not from its own search",
+   "url": "https://www.news.cn/politics/leaders/20261207/23bb94c77d7d4d9ab041722328efad32/c.html"
+  },
+  {
+   "region": "china",
+   "why": "not from its own search",
+   "url": "https://longbridge.com/zh-CN/news/307879661?channel=n15348"
+  },
+  {
+   "region": "south_se_oceania",
+   "why": "not from its own search",
+   "url": "https://cdn-3.timesofman.com/article/179977-cash-strapped-spicejet-halts-all-flights-from-december-5-to-10"
+  },
+  {
+   "region": "south_se_oceania",
+   "why": "not from its own search",
+   "url": "https://www.thepost.co.nz/sport/361130130/black-ferns-sevens-thrash-australia-claim-50th-world-series-crown-cape-town"
+  },
+  {
+   "region": "china",
+   "why": "no date found",
+   "url": "https://www.aastocks.com/sc/stocks/news/aafn-con/NOW.1558253/latest-news/AAFN"
+  },
+  {
+   "region": "east_asia",
+   "why": "blocked, no date in link (Remote end closed connection without response)",
+   "url": "https://www.imsilkroad.com/news/p/819947.html"
+  },
+  {
+   "region": "south_se_oceania",
+   "why": "no date found",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346047&reg=48&lang=2"
+  },
+  {
+   "region": "south_se_oceania",
+   "why": "blocked, no date in link (HTTP 403)",
+   "url": "https://www.bssnews.net/international/454140"
+  },
+  {
+   "region": "south_se_oceania",
+   "why": "dead (no such site)",
+   "url": "https://www.anadolu.agency/en/asia-pacific/malaysia-repatriates-1-450-myanmar-immigration-detainees-in-2nd-phase/4150049"
+  },
+  {
+   "region": "south_se_oceania",
+   "why": "blocked, no date in link (HTTP 403)",
+   "url": "https://apnews.com/article/thailand-parliament-pm-anutin-no-confidence-vote-4813c9d58ec149f0cf94934b5e0dc6ef"
+  },
+  {
+   "region": "south_se_oceania",
+   "why": "blocked, no date in link (HTTP 403)",
+   "url": "https://www.wionews.com/entertainment/bollywood/maatrubhumi-vs-eetha-box-office-collection-day-3-shraddha-kapoor-beats-salman-khan-takes-opening-weekend-lead-1796612510120"
+  },
+  {
+   "region": "mideast_russia",
+   "why": "blocked, no date in link (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn)",
+   "url": "https://www.xn--anadoluajans-d5b.gov.tr/en/middle-east/roadblocks-clashes-mark-6th-day-of-pro-hezbollah-protests-in-lebanon/4149981"
+  },
+  {
+   "region": "africa_calendars",
+   "why": "dead (HTTP 404)",
+   "url": "https://lexpress.mu/s/us-africa-business-summit-2026-demarrage-officiel-a-pailles-565495"
+  },
+  {
+   "region": "africa_calendars",
+   "why": "blocked, no date in link (<urlopen error [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1010)>)",
+   "url": "https://lawhauz.com/senate-fixes-december-29-for-tinubus-2027-budget-presentation/"
+  },
+  {
+   "region": "africa_calendars",
+   "why": "blocked, no date in link (HTTP 403)",
+   "url": "https://www.ndtvprofit.com/economy/budget-2027-will-focus-on-growth-and-reforms-says-sitharaman-but-inflation-is-still-on-her-mind-12422158"
+  }
+ ]
+}
