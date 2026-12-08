@@ -3,6 +3,22 @@ Stories moved out of stories/LEDGER.md: closed after 21 quiet days, or moved at 
 Same labels and shape as the ledger. If one of these comes back in the news, the updater moves it back to LEDGER.md with its history.
 Newest moves at the top.
 
+<!-- moved 12/8/2026 by update_ledger.py -->
+
+## [ant-ipo] Anthropic's IPO and its shares, ticker ANT (since 10/27; last seen 12/4)
+- Now: ANT has traded on Nasdaq since 11/19, below its $83 offer since 11/24. It joins the Nasdaq-100 before the 12/21 open.
+- Confirmed: Priced 11/18 at $83, about $81B raised. Opened 11/19 at $111.50. Nasdaq-100 entry announced 12/3; results due 12/11.
+- Claims still open: Q3 revenue about $16.96B with an operating loss (filing not opened). About $1.5T valuation (press).
+- Settled since: Doubts the listing would happen (11/6, 11/10) ended with the 11/19 listing.
+- Watch for: 12/11; 12/21; first public results.
+
+## [sarov] Sarov nuclear research centre incident (since 12/4; last seen 12/6)
+- Now: Five died in a blast at Sarov. The centre says a powder charge went off in a conventional munitions shop; no radiation. Zelensky says it was not Ukraine.
+- Confirmed: Nothing primary opened. 12/4 official statements via press: Russia's emergency ministry says a non-nuclear industrial research site, five dead; the centre's commission says a powder charge spontaneously detonated at a conventional-ammunition facility, fire contained; Germany's environment ministry sees no sign of a radioactive release; IAEA contacting Russia [Guardian/AP].
+- Claims still open: Zelensky: "The Russians blew up their own thing" (no evidence). No independent cause or radiation reading.
+- Settled since: Early "fire" became a powder-charge blast; no prior fact reversed.
+- Watch for: an official cause; IAEA statement.
+
 <!-- moved 12/7/2026 by update_ledger.py -->
 
 ## [iran-chem] Iran chemical-weapons and dirty-bomb allegations (since 11/16; last seen 12/4)

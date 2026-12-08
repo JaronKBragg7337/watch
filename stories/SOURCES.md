@@ -5,6 +5,56 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/8/2026 (claude-sonnet-5-5)
+- [iran-war] Iran says direct US contacts ceased, open to Vance's team; Eslami: no nuclear talks authorized -> perplexity/2026-12-08.md, kimi/2026-12-08.md
+- [iran-war] US removed 8-9 Iran-linked tankers from sanctions list (single outlet) -> perplexity/2026-12-08.md
+- [iran-war] Navy: 14 suicides among carrier-deployed sailors (CNBC) -> claude/2026-12-08.md
+- [hormuz] IRGC says three tankers hit mines; Iran navy says one; AP could not verify -> codex/2026-12-08.md, kimi/2026-12-08.md
+- [hormuz] Greece and Bahrain announce UN group of friends on navigation -> claude/2026-12-08.md
+- [funding] Axios: Trump says shutdown would pull troops and halt aid; Polymarket 26% -> codex/2026-12-08.md
+- [israel-gov] AP: vote due by 12/14; BBC: coalition talks; Netanyahu vows to fight -> codex/2026-12-08.md, kimi/2026-12-08.md
+- [ukraine-strikes] 114 drones, 88 down, 19 hits; gas worker killed -> grok/2026-12-08.md
+- [ukraine-strikes] Burnham: Storm Shadow package, no count; Dutch EUR 350M to PURL -> grok/2026-12-08.md
+- [ukraine-strikes] WNN says plant reconnected 12/5 20:22; IAEA wording has no time -> grok/2026-12-08.md
+- [peace-talks] Zelensky to Telegraph on Trump -> grok/2026-12-08-gaps.md
+- [peace-talks] Kyiv Independent: Kushner and Witkoff raised the transcript -> claude/2026-12-08.md
+- [rates] RBA held 4.85%, unanimous; Japan Q3 GDP -0.8% -> kimi/2026-12-08.md
+- [huang] Teter testimony differs from Huang's; Supermicro deals blocked; DOJ probe of Alice Huang -> claude/2026-12-08.md
+- [markets] Monday S&P, Dow, Nasdaq closes -> codex/2026-12-08.md
+- [markets] Tesla-SpaceX talks ended per 12/7 SEC filings -> codex/2026-12-08.md
+- [markets] Nikkei 60,012.33; KOSPI 5,328.41 -> kimi/2026-12-08.md
+- [crypto-ai] Bitcoin above $47,000 Monday; Friday low near $40,000 -> grok/2026-12-08.md
+- [gaza] 100,000+ tents damaged; woman died in wall collapse -> perplexity/2026-12-08.md, claude/2026-12-08.md
+- [lebanon-syria] Salam: 115+ hurt; Syria-Saudi pact per SANA -> kimi/2026-12-08.md
+- [cyber-wave] LG 13 of 15 plants resumed; Transnet phased restart; Broadway Circuit breach -> codex/2026-12-08.md, kimi/2026-12-08.md
+- [saxony-anhalt] Parties unite to block AfD; election result unclear -> claude/2026-12-08.md
+- [plateau] Amnesty 72; 98 per Berom leader; Tinubu deployment -> kimi/2026-12-08.md, grok/2026-12-08.md
+- [gambia] Standard: IEC totals; Darboe says 33,555 margin (Standard's own totals differ by 37,552) -> grok/2026-12-08.md
+- [south-asia] Naqvi repeats India claim; Nimroz strikes; Bangladesh drones; AMCA bid -> kimi/2026-12-08.md, grok/2026-12-08-gaps.md
+- [outbreaks] Nigeria Ebola-free 12/7; CSTE 17 vs 12 measles deaths -> kimi/2026-12-08.md, codex/2026-12-08.md
+- [taiwan-japan] Taiwan chip export review; Australian arrested -> kimi/2026-12-08.md, claude/2026-12-08.md
+- [ai-labs] MiniMax M4 on Ascend; NYT suit headline -> kimi/2026-12-08.md, deepseek/2026-12-08.md
+- [deaths] Banksy tribute to Caine -> claude/2026-12-08.md
+
+Changes:
+- New story [saxony-anhalt]: Germany's AfD bid for the premiership, result conflicting.
+- New story [plateau]: Nigeria's Plateau killings, tolls 72, 80 and 98.
+- Archived [ant-ipo] (oldest last seen, 12/4) and [sarov] (quiet since 12/6) to stay at 25 stories.
+- [hormuz] Added the IRGC three-tanker mine claim, the Iran navy claim, and the UN navigation group.
+- [iran-war] Added Iran's "contacts ceased" line, Eslami, the tanker delisting claim and the Navy figures.
+- [funding] Added Trump and Pentagon shutdown threat (claims) and the Polymarket price.
+- [israel-gov] Added the 12/14 vote deadline, coalition talks, and Netanyahu's vow.
+- [ukraine-strikes] Added the 12/7-8 strike, Storm Shadow, PURL, and the plant time conflict; kept earlier confirmed facts.
+- [rates] RBA hold moved from expectation to Settled since; added Japan GDP and Politburo.
+- [markets] Added Monday closes, Asia 12/8, and the Tesla-SpaceX end.
+- [huang] Added Teter testimony conflict and the Supermicro claim; restored full earlier confirmed facts and quotes.
+- [gambia] Added IEC totals and flagged that Darboe's 33,555 does not match the Standard's totals (37,552); restored earlier partial counts.
+- [cyber-wave] LG restart date answered: 13 of 15 plants back.
+- [outbreaks] Nigeria's Ebola-free declaration moved to Settled since; measles 17 vs 12 added.
+- [deaths] Banksy tribute added; still no family statement on Caine.
+- Restored Confirmed facts that an earlier draft had dropped in [israel-gov], [ukraine-strikes], [huang], [russia-europe], [gambia], [cyber-wave], [sudan], [outbreaks], [north-korea].
+
+
 ## Update 12/7/2026 (claude-sonnet-5-5)
 - [hormuz] US command says F-16 hit by another US jet, "incorrect targeting" (press; statement unread) -> claude/2026-12-07.md
 - [hormuz] CENTCOM disabled tanker in Gulf of Oman; IRGC Navy mine claim, army says second tanker -> claude/2026-12-07.md
