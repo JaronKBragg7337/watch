@@ -30,3 +30,6 @@ The Unstop page remains unreadable to the web reader. A Chrome access attempt wa
 ## Status update - 2026-12-06
 
 The Unstop page still has no readable text in the available web reader. The Computer Use browser host is unavailable, so the live registration form, full terms, and payout route remain unchecked. No data was entered or sent. The known registration details remain in this draft, but a browser-enabled agent must review the terms and payout before registering.
+## Status update - 2026-12-09 03:04 ET
+
+The initial-registration cutoff is Dec 10 at 00:00 IST, or Dec 9 at 1:30 p.m. ET, about 10 hours 26 minutes from this check. The official Unstop page still has no readable text in the web reader. The Computer Use request returned "Computer Use was not approved to use chrome", so the current form, rules, and payout method could not be checked. No data was entered, no account was created, and no registration was sent. Keep the registration ready for a browser-enabled agent to review the full terms and payout route before submitting.
