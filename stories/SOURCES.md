@@ -5,6 +5,45 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/9/2026 (claude-sonnet-5-5)
+- [iran-war] Treasury sanctioned a shipping network and two vessels, says Iran has no oil at sea -> codex/2026-12-09.md
+- [iran-war] Atomic chief says nuclear issues not part of talks; Iran one-day energy shutdown -> perplexity/2026-12-09.md
+- [hormuz] Iran navy: two tankers hit mines; Qatar: LNG tanker attacked; unconfirmed -> codex/2026-12-09.md
+- [hormuz] QatarEnergy LNG expansion delayed by Hormuz -> kimi/2026-12-09.md
+- [funding] House short-term bill to 3/19; Senate separate path -> perplexity/2026-12-09.md
+- [rates] Fed decision 2 pm; Trump emailed governors; China Nov CPI +0.6%, PPI +5.3% -> codex/2026-12-09.md
+- [israel-gov] Netanyahu rally call; Eisenkot inquiry plan; Tropper quit -> claude/2026-12-09.md
+- [houthis] Kingdom Tower hit, 13 hurt; two missiles intercepted -> kimi/2026-12-09.md
+- [houthis] Senate rejected resolution blocking Saudi nuclear deal -> claude/2026-12-09.md
+- [ukraine-strikes] 129 drones, 96 down, hits at 15; Kherson, Poltava, Vinnytsia casualties; Chernihiv outage -> grok/2026-12-09.md
+- [ukraine-strikes] Moldova drones and defence minister resignation -> grok/2026-12-09.md
+- [megaspeed] DOJ superseding indictment, three defendants -> codex/2026-12-09.md
+- [markets] S&P 7,257.08, Dow 50,738.80, Nasdaq 24,026.10; Asia down 12/9; TAIEX 38,633.29 -> codex/2026-12-09.md
+- [markets] Samsung to buy Modexus for about $14.5B -> kimi/2026-12-09.md
+- [gaza] NPR one killed; storm counts 56,700 families, 31,000 tents, 144,000 people -> codex/2026-12-09.md
+- [lebanon-syria] Aoun Decree 4492 to Judicial Council; Hezbollah strike -> kimi/2026-12-09.md
+- [cyber-wave] Woolworths second day, Apple outages, Transnet 70%, JAL/ANA outages -> perplexity/2026-12-09.md
+- [crypto-ai] Brad Smith blog; Anthropic restriction (headlines only) -> codex/2026-12-09.md
+- [south-asia] Afghan claimed strikes; Pakistan strike killed 3 -> perplexity/2026-12-09.md
+- [north-korea] Unidentified projectile toward East Sea, first in 39 days -> kimi/2026-12-09.md
+- [saxony-anhalt] Siegmund elected, 44 votes in round two, sworn in -> grok/2026-12-09.md
+
+Changes:
+- UNARCHIVED [megaspeed]: DOJ indictment 12/8; "no charges" is out of date.
+- ARCHIVED for size (ledger was too big, limit 22 stories): sudan, deaths, gambia, ai-labs, taiwan-japan, plateau, outbreaks. Entries moved whole. Plateau and outbreaks had small updates today that were not added.
+- [iran-war] Added 12/9 Treasury sanctions; tanker delisting claim now conflicts with them.
+- [hormuz] Added Iran and Qatar tanker claims, all unconfirmed.
+- [funding] House bill to 3/19 added as reported, not confirmed.
+- [rates] Added China CPI and PPI facts; Fed decision still a forecast.
+- [israel-gov] Added Netanyahu rally call, Eisenkot inquiry plan, Tropper exit.
+- [houthis] Added Kingdom Tower hit; Saudi nuclear Senate vote settled (resolution failed 12/8).
+- [ukraine-strikes] Added 12/7-8 night counts, Moldova items. Settled: the "114 drones" night was 12/6-7.
+- [saxony-anhalt] Settled: Siegmund elected 12/8 (parliament page); conflicting reports resolved. Kept the earlier Confirmed text and added the Landtag result.
+- [gaza] Storm counts now differ by source; noted not to add them.
+- [north-korea] Added 12/9 unidentified projectile.
+- [lebanon-syria], [cyber-wave], [crypto-ai], [south-asia], [markets], [peace-talks], [huang], [russia-europe]: updated with today's items.
+
+
 ## Update 12/8/2026 (claude-sonnet-5-5)
 - [iran-war] Iran says direct US contacts ceased, open to Vance's team; Eslami: no nuclear talks authorized -> perplexity/2026-12-08.md, kimi/2026-12-08.md
 - [iran-war] US removed 8-9 Iran-linked tankers from sanctions list (single outlet) -> perplexity/2026-12-08.md
