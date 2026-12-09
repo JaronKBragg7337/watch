@@ -49,6 +49,7 @@ WATCH = str(ROOT)
 STORIES = os.path.join(WATCH, "stories")
 LEDGER = os.path.join(STORIES, "LEDGER.md")
 ARCHIVE = os.path.join(STORIES, "ARCHIVE.md")
+RECHECK = os.path.join(STORIES, "RECHECK.md")
 SOURCES = os.path.join(STORIES, "SOURCES.md")
 LOG = os.path.join(WATCH, "collectors", "ledger_runs.log")
 SITE = r"C:\Users\lilli\Projects\heartbeat-observatory"
@@ -233,7 +234,40 @@ def gather(day):
 
 
 # ---------- the prompt ----------
-def build_prompt(day, ledger_text, archive_text, desks, episode, must_archive):
+def fresh_recheck(today):
+    report = read(RECHECK)
+    stamp = re.match(r"# Archive re-check — (\d{4}-\d{2}-\d{2})\n", report)
+    if not stamp:
+        return ""
+    try:
+        age = (today - dt.date.fromisoformat(stamp[1])).days
+    except ValueError:
+        return ""
+    if not 0 <= age <= 2:
+        return ""
+    sections = re.search(r"(?ms)^## Likely back\n.*?^## Maybe\n.*?(?=^## Checked, quiet\n)", report)
+    if not sections:
+        return ""
+    eligible = {entry["tag"] for entry in archive_entries(read(ARCHIVE))}
+    eligible.difference_update(entry["tag"] for entry in archive_entries(read(LEDGER)))
+    items = re.finditer(r"(?m)^- \[([a-z0-9-]+)\][^\n]*(?:\n[^\S\n]+[^\n]+)*", sections[0])
+    return "\n".join(item[0] for item in items if item[1] in eligible)
+
+
+def build_prompt(day, ledger_text, archive_text, desks, episode, must_archive, recheck="", full=True):
+    # full = the ledger is at the story cap or over the size target (main() uses check()'s own early-archive test).
+    # Only then may a return be paired with archiving another story; otherwise check() rejects the early archive.
+    swap = (f"The ledger is at its limits (at most {MAX_STORIES} stories, about {SOFT_BYTES:,} characters), "
+            "so if you bring one back you MUST archive the least-live other story in the same answer. "
+            if full else
+            "The ledger has room, so bring it back without archiving any other story for it. ")
+    recheck_block = (
+        "\n\n===== WEEKLY ARCHIVE RE-CHECK (stories/RECHECK.md) =====\n"
+        "Weak keyword hints from the weekly archive re-check, not proof. Bring back AT MOST ONE of these stories, "
+        "and only if today's desks or the lines below show a NEW development after it was archived "
+        "(a new event or a new confirmed fact, not a repeat mention). " + swap +
+        "If nothing below is clearly new, leave the === UNARCHIVED === section as the single word: none.\n\n" + recheck
+    ) if recheck else ""
     return f"""You keep the STORY LEDGER for Heartbeat News, a daily news show. The ledger is the show's long memory: the writer
 reads only today's desk files, so the ledger tells it which stories are ongoing, what is already CONFIRMED, what is still a
 CLAIM, and what was settled since. Jaron's rule: nothing already established may be treated as new, or called a claim or
@@ -306,7 +340,7 @@ ANSWER FORMAT - exactly these markers, in this order, nothing before the first m
 {ledger_text}
 
 ===== ARCHIVE (stories/ARCHIVE.md; closed stories, for bringing one back) =====
-{archive_text[-30000:]}
+{archive_text[-30000:]}{recheck_block}
 
 ===== TODAY'S AIRED EPISODE ({day}, spoken lines) =====
 {episode[:60000]}
@@ -569,7 +603,11 @@ def main():
             pass
     desks, seen = gather(DAY)
     episode = episode_text(DAY)
-    prompt = build_prompt(DAY, ledger_text, archive_text, desks or "(no desk files for today)", episode, must_archive)
+    recheck = fresh_recheck(TODAY)
+    old_size = len("\n\n".join(e["text"] for e in old).encode("utf-8"))   # same test as check()'s early-archive rule
+    full = len(old) >= MAX_STORIES or old_size > SOFT_BYTES
+    prompt = build_prompt(DAY, ledger_text, archive_text, desks or "(no desk files for today)", episode, must_archive,
+                          recheck, full)
     if CHECK:
         size = len("\n\n".join(e["text"] for e in old).encode("utf-8"))
         say(f"ledger: {len(old)} stories, {size:,} bytes of entries ({len(ledger_text.encode('utf-8')):,} with header), "
@@ -578,6 +616,7 @@ def main():
         say(f"to archive today (quiet {QUIET_DAYS}+ days): {', '.join(must_archive) or 'none'}")
         say(f"inputs for {DAY}: {', '.join(seen) or 'no desk files'}; episode: "
             f"{'yes' if not episode.startswith('(') else episode}; prompt {len(prompt):,} characters")
+        say(f"fresh RECHECK.md: {'yes' if recheck else 'no'}")
         return
     if not seen:
         log(f"{DAY} skipped: no desk files for today")
