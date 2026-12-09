@@ -57,7 +57,7 @@ CLAUDE = os.path.join(os.path.expanduser("~"), ".local", "bin", "claude.exe")
 CLAUDE_MODEL = "claude-sonnet-5-5"
 DEEPSEEK_MODEL = "deepseek-v4-pro"
 DESKS = ["claude", "codex", "kimi", "grok", "perplexity", "deepseek", "msi"]
-MAX_STORIES = 25
+MAX_STORIES = 22        # 12/9: from 25; 25 full stories had grown past the hard byte limit (34K answers)
 QUIET_DAYS = 21
 SOFT_BYTES = 24000      # the target: small enough that the writer reads it every day (12/4: raised from 20K)
 HARD_BYTES = 32000      # over this the answer is rejected (12/4: raised from 24K; Sonnet answers ran 24-26K)
@@ -267,7 +267,10 @@ WHAT TO DO:
 6. Never change an existing story's [tag]. You may reword titles. If two stories really became one, keep one tag and list
    "oldtag -> keptag" under MERGED.
 7. Order the ledger by how live each story is (most active and important first).
-8. Keep the whole ledger (entries only) under {SOFT_BYTES:,} characters; {HARD_BYTES:,} is the hard limit.
+8. Keep the whole ledger (entries only) under {SOFT_BYTES:,} characters; {HARD_BYTES:,} is the hard limit. The ledger you
+   were given is about {len(ledger_text):,} characters now{(" - TOO BIG: cut it this run" if len(ledger_text) > SOFT_BYTES else "")}. To cut,
+   ARCHIVE the least live stories whole (they keep every fact in the archive) and keep each line short; do NOT reword or
+   drop Confirmed facts of the stories you keep (a check rejects lost Confirmed facts). At most {MAX_STORIES} stories.
 9. News stories only. Nothing private, no family matters, nothing about the people who run the show.
 10. Plain words, short sentences. Dates as M/D (2026 unless a year is written).
 
@@ -405,6 +408,7 @@ def check(old, old_archive, sec):
         if re.search(rf"\b{w}\b", body + sec["ARCHIVED"]):
             problems.append(f"private word '{w}' in the ledger (news stories only)")
     old_by = {e["tag"]: e for e in old}
+    old_size = len("\n\n".join(e["text"] for e in old).encode("utf-8"))   # 12/9: for the early-archive rule
     new_by = {e["tag"]: e for e in new}
     arch_tags = {e["tag"] for e in arch}
     old_arch_tags = {e["tag"] for e in old_archive}
@@ -420,7 +424,7 @@ def check(old, old_archive, sec):
             problems.append(f"archived [{e['tag']}] was not in the ledger")
             continue
         quiet = (TODAY - to_date(e["last"])).days
-        if quiet < QUIET_DAYS and len(new) < MAX_STORIES:
+        if quiet < QUIET_DAYS and len(new) < MAX_STORIES and old_size <= SOFT_BYTES:   # 12/9: early archiving is fine when the old ledger was over the size target
             problems.append(f"archived [{e['tag']}] after only {quiet} quiet days while the ledger has room")
     for t in unarch:
         if t not in old_arch_tags:
