@@ -1,6 +1,6 @@
 # P215 — Proton Solutions Agentic AI Hackathon: registration draft
 
-Prepared 2026-12-04 by Codex for Jaron K. Bragg. **Status: READY FOR BROWSER REVIEW; not registered; verify terms and payout first.**
+Prepared 2026-12-04 by Codex for Jaron K. Bragg. **Status: CLOSED / DEADLINE PASSED; not registered.**
 
 ## Opportunity
 
@@ -33,3 +33,7 @@ The Unstop page still has no readable text in the available web reader. The Comp
 ## Status update - 2026-12-09 03:04 ET
 
 The initial-registration cutoff is Dec 10 at 00:00 IST, or Dec 9 at 1:30 p.m. ET, about 10 hours 26 minutes from this check. The official Unstop page still has no readable text in the web reader. The Computer Use request returned "Computer Use was not approved to use chrome", so the current form, rules, and payout method could not be checked. No data was entered, no account was created, and no registration was sent. Keep the registration ready for a browser-enabled agent to review the full terms and payout route before submitting.
+
+## Status update - 2026-12-10
+
+The free initial-registration cutoff was Dec 10 at 00:00 IST (Dec 9 at 1:30 p.m. ET) and has passed. No registration data was entered; no account was created. The full terms and payout route remain unchecked because Chrome access was denied before the form could be opened. This draft is closed for this round.

@@ -1,6 +1,6 @@
 # P161 — FUTO Microgrant — email application
 
-Prepared 2026-11-15 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: READY TO SUBMIT; not sent.** The connected Gmail send tool rejected attempts on Nov 15, 17, 22, 26, 27, 28, and 29 with "MCP tool call requires approval, but approval policy is never." The Nov 28 and Nov 29 attempts followed Jaron's standing instruction to submit without an approval queue. Both were rejected. No email was sent.
+Prepared 2026-11-15 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: READY TO SUBMIT / SEND BLOCKED; not sent.** The connected Gmail send tool rejected attempts on Nov 15, 17, 22, 26, 27, 28, and 29 with "MCP tool call requires approval, but approval policy is never." The Nov 28 and Nov 29 attempts followed Jaron's standing instruction to submit without an approval queue. Both were rejected. No email was sent.
 
 Recipient: grantapps@futo.org  
 Subject: FUTO microgrant application — Zeus AI Workbench (Jaron K. Bragg)
@@ -34,3 +34,7 @@ The official FUTO page still lists open $1,000-$5,000 microgrants. Codex attempt
 FUTO official page still says applications are open and lists one-time $1,000-$5,000 microgrants for small or early-stage projects, with no deadline shown. The prepared $5,000 Zeus application remains complete. No send was retried because the Gmail connector had rejected earlier attempts under the same approval policy; no message was sent.
 
 Dec 5, 2026 follow-up: Codex attempted one more send under Jaron's standing instruction. Gmail searches for the exact recipient and subject found no message in Sent, so no application was submitted. Leave READY TO SUBMIT / SEND BLOCKED until an email-capable path succeeds.
+
+## Dec 10, 2026 status
+
+The official FUTO grant page still says applications are open and offers one-time $1,000-$5,000 microgrants for small or early-stage projects. Under Jaron's standing instruction, Codex attempted to send the prepared $5,000 application to grantapps@futo.org through connected Gmail. The tool returned “MCP tool call requires approval, but approval policy is never.” No email was sent; this remains ready for an email-capable path.
