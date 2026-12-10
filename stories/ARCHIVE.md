@@ -3,6 +3,43 @@ Stories moved out of stories/LEDGER.md: closed after 21 quiet days, or moved at 
 Same labels and shape as the ledger. If one of these comes back in the news, the updater moves it back to LEDGER.md with its history.
 Newest moves at the top.
 
+<!-- moved 12/10/2026 by update_ledger.py -->
+
+## [saxony-anhalt] Germany: AfD's Siegmund becomes Saxony-Anhalt premier (since 12/8; last seen 12/10)
+- Now: Siegmund (AfD) named an eight-minister cabinet, all male (Guardian, tagesschau). Peter Kurth (finance and economy, independent, ex-CDU) is the only one who has sat in a state government. CDU started an exclusion proceeding against Mike Mohring, now a finance state secretary. Siegmund joined the state governors' meeting (BBC).
+- Confirmed: Nothing primary opened. AfD would be the first far-right state government since the Nazi era (Guardian). AfD also wants to end church asylum. Update 12/9: State parliament's own page: Siegmund elected in the second round with 44 votes, 42 needed; first round 41; all 83 deputies voted [Landtag]. Parliament president Rausch swore him in. 12/9 cabinet named (tagesschau).
+- Claims still open: SWP: second round Siegmund 44, Zieschang 25, von Angern 9, five abstentions; secret ballot, so extra votes cannot be assigned to a party. Faction size not read.
+- Settled since: The 12/8 result conflict is settled: BBC's "elected" was right; the Guardian's "no decision" was the first round.
+- Watch for: ministers' oath; legal or party reactions; first acts.
+
+## [crypto-ai] AI and encryption: lab warnings, NSA, bitcoin slide (since 11/12; last seen 12/10)
+- Now: Encryption is not cracked. Axios: cybersecurity stocks rose on a NYT account of AI models finding a possible weakness in widely used cryptography; severity unclear. BBC, Guardian, CNBC, The Verge say Anthropic is blocking Claude from work that could crack encryption; Anthropic's own statement not read. Microsoft's Brad Smith (12/8 blog) urges safety laws. Bitcoin steadied above $47,000 12/7 after a Friday low near $40,000.
+- Confirmed: Anthropic (11/30, own words): its models found a theoretical attack on the lattice math behind ML-KEM and ML-DSA that does not affect deployed security. White House cyber office, NSA, CISA (12/2-3): no immediate, widespread threat. 12/5 joint OpenAI-Anthropic statement: weaknesses found, no immediate threat, NIST standards untouched; own migration target moved to first half of 2027. Binance committed $10M+ to post-quantum research. 12/8 Microsoft blog by Brad Smith [Microsoft].
+- Claims still open: Axios pause request and NSA limits (no official text). Whether the lattice finding holds. RSA-2048 "cracked" (11/30; BSI examining; no proof). Chosun: AI-aided hack of FBI/CIA/USDA (unconfirmed). One report: AI models found a flaw in an elliptic-curve implementation (single source; now the NYT account via Axios).
+- Settled since: "AI broke encryption" (11/30): labs and government say no (12/2-3, 12/5). The bitcoin fall rests on warnings, not a break. Bitcoin's $41,400 and $47,000 are different days.
+- Watch for: Anthropic's own statement; an NSA or White House statement on a pause; BSI.
+
+## [russia-europe] Russia and Europe: spillover, borders, summonses (since 11/20; last seen 12/10)
+- Now: Putin at his 12/10 news conference warned Europe of wider-war risks, flaunted nuclear arms and pledged to strengthen Kaliningrad (Al Jazeera, Guardian, NPR). Row over the Macron-Burnham transcript continues: Russia's Duma asks European parliaments to investigate the "fake" (Meduza). Two drones crossed northern Moldova 12/9. Kallas: possible war crimes, new sanctions. Estonia border shut. Brussels: EU deal to speed troop movements (headline only).
+- Confirmed: Russian Kh-101 missile hit a field 50 km inside Poland, no one hurt (11/20-21). Estonia closed four road crossings 12/1 (police). Lavrov ruled out talks with Macron or Burnham (12/3). Danish PM's office: no nuclear weapons moved (12/3). 12/4 Russia summoned the UK and French ambassadors over the transcript; UK ambassador called it fake; Paris said it would summon Russia's charge [AFP]. 12/4 France/UK-led statement: tougher sanctions, shadow-fleet boardings; no vessel named. 12/5 Poland scrambled jets; Lublin and Rzeszów airports paused flights. 12/6 Romania scrambled F-16s near Sulina, no violation.
+- Claims still open: The transcript (Russia says real; UK/France say forged; no proof). Streeting could back shooting down Russian missiles over Ukraine; Rutte: no NATO consensus. Zelensky: Russia wants to hurt Britain's markets. A US radiation-detection aircraft reached the UK after the Sarov blast (one outlet). Reuters exclusive (one outlet): the Sarov blast killed scientists behind an experimental military project (documents).
+- Settled since: Estonia's closure went from announced (11/20) to in force (12/1).
+- Watch for: UK or French replies; NATO shootdown view; Kaliningrad moves.
+
+## [lebanon-syria] Lebanon and Syria (since 10/31; last seen 12/10)
+- Now: Beirut roads reopened after the ninth and largest day of Hezbollah protests (Al Jazeera, Reuters). Hezbollah had called a nationwide strike over the explosives case; Aoun says he will press the case. PM Salam: 115+ army and security personnel hurt.
+- Confirmed: Trump made Syria eligible for US military aid (11/20; Federal Register 12/2); no aid announced. 12/4 Hezbollah "day of rage." 12/5-6 29 security personnel hurt by a grenade (Anadolu). 12/8 Aoun signed Decree 4492 sending the Dahr al-Baidar explosives case (seized 10/5) to the Judicial Council, whose rulings cannot be appealed [Lebanon NNA].
+- Claims still open: UN report: Israel may have committed crimes against humanity in Lebanon (12/1). A Lebanese soldier killed in protests (12/1). Who threw the grenade is not established. Syria-Saudi military pact (SANA, Syria's own account). Israeli strikes in the south (Anadolu).
+- Settled since: The Syrian ex-general arrested in Beirut (11/30) is Bassam al-Hassan, wanted over the 2013 chemical attacks; extradited to France 12/2. The 111+ hurt count (12/7) rose to 115+.
+- Watch for: Judicial Council step; cabinet decision on Hezbollah's arms; first US aid to Syria.
+
+## [south-asia] Pakistan, Afghanistan and India threads (since 11/3; last seen 12/10)
+- Now: Taliban government says its forces struck a Pakistani intelligence-linked site in Balochistan, killing or wounding 24 (its claim; Pakistan's reply unseen). Pakistan struck an Afghan security post in Nimroz: an official says 3 killed, 4 hurt (DW ties it to the Reko Diq attack). Xinhua: militants abducted 10 of 13 police at a Khyber Pakhtunkhwa checkpost; Dawn: four attackers killed at an Orakzai police post. Naqvi says India was "clearly involved" in Reko Diq; India rejects it, no evidence shown.
+- Confirmed: Pakistan, Saudi Arabia and Turkey reaffirmed the Mecca defence pact (11/27). India's Lok Sabha passed the expansion package 363-166 (12/1), the Rajya Sabha 177-65 (12/3); it reserves 33% of seats for women. 12/4 Pakistan PM office: Reko Diq camp attack, hostages incl. 2 Australians, 1 South African; Barrick confirmed a security incident; Baloch Liberation Front claimed it. 12/5 Balochistan CM: one security member, four civilians, three attackers killed (Xinhua). Naqvi: 1,693 of 1,702 rescued (Xinhua).
+- Claims still open: Reko Diq tolls differ: earlier 8 dead (3 foreign); Xinhua 12/8: 3 foreign and 6 locals plus 7 attackers. Do not merge. Bangladesh military says it met nine suspected Indian drones (no proof). The "24 personnel" is the Taliban's number.
+- Settled since: India's expansion failed in April, passed in December.
+- Watch for: Pakistan's reply to Kabul; final toll; IMF board 12/11 on $1.21bn.
+
 <!-- moved 12/9/2026 by update_ledger.py -->
 
 ## [sudan] Sudan's war (since 11/1; last seen 12/7)

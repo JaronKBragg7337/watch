@@ -5,6 +5,40 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/10/2026 (claude-sonnet-5-5)
+- [rates] Fed raised rate 25bp to 4.00-4.25%, 12-0; median 4.6% end-2027 -> codex/2026-12-10.md (Fed press release), grok/2026-12-10.md
+- [rates] Dollar toward 21-month high, Brent near $90, Japan wholesale inflation up -> perplexity/2026-12-10.md
+- [funding] House passed stopgap to 3/19, 344-74 (NBC); Senate failed to advance own bill (Reuters) -> perplexity/2026-12-10.md
+- [israel-gov] Eisenkot deal with United Torah Judaism; vote 12/10; judicial law repealed -> claude/2026-12-10.md, perplexity/2026-12-10.md
+- [houthis] 13 hurt in Riyadh tower, 1:27 am, SPA; Yemen gov: 133 air attacks on Sanaa -> kimi/2026-12-10.md, codex/2026-12-10.md
+- [hormuz] IRGC two-tanker explosions claim; Qatar letters name Umm Slal -> kimi/2026-12-10.md
+- [iran-war] Trump: troops cannot leave; Pickaxe Mountain tease; UK minister on Iran cyberattack -> claude/2026-12-10.md, codex/2026-12-10.md
+- [ukraine-strikes] Two drone nights, Synelnykove death, Taganrog toll, Kallas, Putin conference -> grok/2026-12-10.md, perplexity/2026-12-10.md
+- [peace-talks] Rubio "ungrateful"; Zelensky Politico words; Umerov positions; Patel report (Axios) -> grok/2026-12-10.md, claude/2026-12-10.md
+- [huang] $189M forfeited, $1 salary; Nvidia filing on Taiwan deliveries -> claude/2026-12-10.md, codex/2026-12-10.md
+- [megaspeed] Megaspeed denial; Supermicro suit -> claude/2026-12-10.md
+- [markets] 12/9 closes, Kospi, Broadcom, Axios crypto-stock item -> codex/2026-12-10.md, kimi/2026-12-10.md, perplexity/2026-12-10.md
+- [north-korea] JCS: short-range ballistic missiles 800+ km; US-ROK Pentagon statement -> kimi/2026-12-10.md, perplexity/2026-12-10.md
+- [gaza] Girl killed, ministry shelter count -> claude/2026-12-10.md, codex/2026-12-10.md
+- [cyber-wave] 17-state unemployment attacks (AP source), NAB DDoS, NHN PAYCO 5.7M -> perplexity/2026-12-10.md, kimi/2026-12-10.md
+- [saxony-anhalt] Eight-minister cabinet named -> grok/2026-12-10.md
+- [lebanon-syria] Beirut roads reopened -> claude/2026-12-10.md
+- [south-asia] Taliban strike claim; 10 police abducted -> kimi/2026-12-10.md
+
+Changes:
+- Archived to cut size (30.1k to under 24k): saxony-anhalt, crypto-ai, russia-europe, lebanon-syria, south-asia (each updated with 12/10 facts, last seen 12/10).
+- [markets] Restored the original Samsung/Modexus Confirmed line unchanged (source note and name-spelling caveat kept).
+- [rates] Fed hike settled from forecast to CONFIRMED (12/9, 12-0).
+- [funding] House passage added; "bill released" moved to Settled.
+- [huang] Late 10-Q now filed; $1 salary and Taiwan-review filing added.
+- [north-korea] Unidentified projectile identified as short-range ballistic missiles.
+- [hormuz] Qatar's letters name the Umm Slal; IRGC's 12/10 tanker claim added.
+- [peace-talks] Patel Moscow report (Axios) added as a claim; Rubio, Zelensky, Umerov items added.
+- [ukraine-strikes] Two new drone-night counts, Taganrog toll, Kallas and Putin's news conference added.
+- [cyber-wave] 17-state attacks, NAB DDoS, NHN PAYCO 5.7M added; 6.06M figure settled.
+- No new stories opened (Colombia drone attack and Patel are one-day items or folded into [peace-talks]).
+
+
 ## Update 12/9/2026 (claude-sonnet-5-5)
 - [iran-war] Treasury sanctioned a shipping network and two vessels, says Iran has no oil at sea -> codex/2026-12-09.md
 - [iran-war] Atomic chief says nuclear issues not part of talks; Iran one-day energy shutdown -> perplexity/2026-12-09.md
