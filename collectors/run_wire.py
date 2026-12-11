@@ -93,6 +93,11 @@ FEEDS = [
     ("USGS significant earthquakes (past week)", "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.atom", "official"),
     ("USGS M4.5+ earthquakes (past day)", "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.atom", "official"),
     ("NWS flood warnings", "https://api.weather.gov/alerts/active.atom?event=Flood%20Warning", "official"),
+    # 12/11: NASA's own feeds. The wire had none, so it missed NASA's 12/10 "Voyager 1 Sending Data to Earth Again" (we made
+    # a Science episode on Voyager 1's 11/14 data stop; Polymarket's post on the fix got 333K views before we knew).
+    # (www.nasa.gov/feed/ was tried and left out: it serves classroom pages like "Free Fall without Air Resistance".)
+    ("NASA Science", "https://science.nasa.gov/feed/", "official"),
+    ("NASA Voyager blog", "https://science.nasa.gov/blogs/voyager/feed/", "official"),
 ]
 USGS_CAPS = {"USGS M4.5+ earthquakes (past day)": 6, "NWS flood warnings": 6, "NWS extreme alerts": 6}   # per-run caps, below PER_FEED_CAP
 
@@ -363,7 +368,9 @@ def cap_title(title, kids):
 
 
 def read_feed(name, url, cls, timeout=20, naive_tz=timezone.utc):
-    root = ET.fromstring(fetch(url, timeout=timeout))
+    # 12/11: science.nasa.gov feeds ship '...apod/"xmlns:media=...' (no space between two attributes), which a strict XML parser
+    # rejects. A space after a closing quote is always valid, so put one back before any glued-on xmlns.
+    root = ET.fromstring(re.sub(rb'"(xmlns:)', rb'" \1', fetch(url, timeout=timeout)))
     out = []
     for node in root.iter():
         tag = node.tag.split("}")[-1]
@@ -379,6 +386,8 @@ def read_feed(name, url, cls, timeout=20, naive_tz=timezone.utc):
         if not link and "guid" in kids and (kids["guid"].text or "").startswith("http"):
             link = kids["guid"].text.strip()
         if not title or not link.startswith("http"):
+            continue
+        if re.search(r"nasa\.gov/.*(?:-stem|learning-resources)/", link):   # 12/11: NASA classroom pages re-dated as new, not news
             continue
         d = None
         for k in ("pubDate", "published", "updated", "date"):
