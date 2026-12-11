@@ -3,6 +3,36 @@ Stories moved out of stories/LEDGER.md: closed after 21 quiet days, or moved at 
 Same labels and shape as the ledger. If one of these comes back in the news, the updater moves it back to LEDGER.md with its history.
 Newest moves at the top.
 
+<!-- moved 12/11/2026 by update_ledger.py -->
+
+## [houthis] Houthi attacks on Saudi Arabia, Yemen war, Saudi nuclear deal (since 10/18; last seen 12/11)
+- Now: Saudi Civil Defense (via SPA): a projectile hit a Riyadh tower 12/9; 13 hurt; blames the Houthis, who claimed it. Houthis claim a strike on the Saudi 11th Brigade base in Samtah, Jazan (Xinhua); the coalition did not confirm. AP, Africanews: the Saudi crown prince will skip the G20 in Florida as attacks escalate. Yemen's government says 133 air attacks on Houthi targets in Sanaa in 24 hours (its number). Houthi health officials say Saudi strikes killed 15 in 48 hours (their claim).
+- Confirmed: Riyadh Aramco building hit by debris (11/8); PIF Tower damaged 11/19 and 11/24 (11 hurt); 12/3 office tower, four hurt (Saudi Civil Defense). Pakistan sent troops to Saudi Arabia (11/29). 12/4-5 coalition: missile hit Farasan pier, no injuries. 12/6 Faisaliah Tower hit by a Houthi drone; coalition's first assessment: no injuries; spokesman Saree called it retaliation for strikes on Sanaa. 12/9 Riyadh tower hit, 13 hurt [Saudi Civil Defense via SPA].
+- Claims still open: Houthi figures (15 dead, 128 Saudi strikes in 24 hours). Samtah base strike. Jazan refinery hit, Nepalese worker killed (single source). Syrian officers' deaths (Houthis claimed). Farasan power plant hit (outlets, unconfirmed). Yemeni armed forces: 25 fighters killed in Taiz.
+- Settled since: "Houthis strike central Riyadh for the first time" (12/3) is wrong: Riyadh was hit 11/8, 11/19, 11/24. The Senate voted down a resolution to block Trump's Saudi nuclear deal (12/8; Guardian, Times of Israel); no link to the strikes is shown. The 12/9 casualty count (13) is now official (SPA). 12/11 reports of a Houthi claim on Riyadh's Kingdom Tower repeat the 12/9 strike, not a new one.
+- Watch for: damage and casualty reports; Sanaa raids; Saudi nuclear deal steps; Saudi reply; the G20.
+
+## [megaspeed] Megaspeed, Lutnick and AI chips reaching China (since 11/6; last seen 12/10)
+- Now: DOJ's superseding indictment (12/8) against three defendants alleges a conspiracy to divert US servers using Nvidia technology to China [DOJ release]. An allegation, not a finding. NBC: Megaspeed denies working with the Chinese national charged. CNBC: a former Supermicro sales director is suing, alleging firing after flagging a China deal involving Nvidia chips (a lawsuit's allegation). Megaspeed has been on the US trade blacklist since 11/23. Lutnick faces a Senate Banking interview 12/17.
+- Confirmed: Bessent: other agencies wanted Megaspeed blacklisted "for months" but "Commerce has the pen" (11/13). Singapore: police investigating Megaspeed and six people (11/15). Commerce and Justice: probe began in 2024; Justice leads criminal probe (11/16). 12/8 DOJ superseding indictment against three defendants (justice.gov): conspiracy to divert US technology to China.
+- Claims still open: Megaspeed bought $4.8B+ of Nvidia chips and diverted some to China (Reuters, 11/12). Commerce's probe was halted after an email from Nvidia's lawyer (NYT, 11/16). DOJ subpoenaed Nvidia (NBC, Reuters, 12/2). CNBC: Megaspeed executives linked to a Chinese spy agency (unproven). BBC: a Chinese CEO working for Megaspeed is among those accused.
+- Settled since: The probe (reported 11/12) was confirmed 11/16; the diversion is now formally ALLEGED (12/8), not proven. The blacklisting was reported by 7+ outlets; the Commerce notice itself was not opened. Lutnick's hearing was dropped (12/1), then set as the 12/17 interview (12/2). "No charges" (12/3) is out of date after 12/8.
+- Watch for: names and pleas; Megaspeed's reply; Singapore charges; 12/17.
+
+## [north-korea] North Korea: Kim's China visit, nuclear push, Russia ties (since 11/16; last seen 12/11)
+- Now: South Korea's JCS: multiple short-range ballistic missiles from the Pyongyang area, 800+ km toward the East Sea (12/9; Yonhap says also 12/10). KCNA and Rodong had not mentioned the launches by 12/11 (Yonhap). Kim Yo Jong blasted US-ROK nuclear-submarine talks and restated the North is a nuclear state (NK News; her words). Seoul and Washington agreed to resume talks on nuclear-powered submarines and fuel enrichment (Al Jazeera, Seoul official). CBS: launches come ahead of a Trump-Xi summit in Florida. No nuclear or long-range test.
+- Confirmed: Kim called for tactical nuclear weapons "across multiple domains" (KCNA, 11/26). China announced the visit 11/30; Kim met Xi 12/2; readouts named agreements on exchanges and cooperation, no text. 12/4 KCNA via AFP: Kim returned home by private train after "historic" state visit. No missile or nuclear test during the visit. 12/9 Joint Chiefs: unidentified projectile toward the East Sea [via Yonhap]. 12/9 JCS: multiple short-range ballistic missiles, 800+ km [Yonhap]. 12/10 South Korea and the US reaffirmed the goal of denuclearization at Pentagon talks after two days of nuclear consultative talks [Reuters; an official statement of intent].
+- Claims still open: NIS: millions of shells and hundreds of missiles sent to Russia (12/5). First nuclear-powered submarine near done (Seoul). Missile shipments halted (Ukraine, 11/26).
+- Settled since: Trump's "might meet Kim in China" (11/16-17) did not happen. The 12/9 "unidentified projectile" was identified as short-range ballistic missiles. The Japan Coast Guard's possible 12/10 projectile matches Yonhap's 12/9-10 launches.
+- Watch for: KCNA statement; Trump-Xi summit; Kim-Putin contact; sub-talks date.
+
+## [gaza] Gaza: ceasefire, strikes and the international force (since 11/1; last seen 12/11)
+- Now: Al Jazeera: at least four killed when rain brought down buildings; Haaretz: a baby died of cold in the same storm. Medics: an Israeli airstrike killed at least two, incl. an 8-year-old girl. Israel launched deadly attacks in Gaza and the West Bank as Eisenkot took power (Al Jazeera). Israel says it killed Hamas military chief Nafez Sabih (12/6); Hamas has not answered. 12/10 Pillay accepted the Nobel Peace Prize in Oslo, condemned attacks on the ICC and urged Israel's new government to heed the world court; Israel snubbed it (France 24). ISF still due early 2027.
+- Confirmed: Israel's cabinet approved a pilot ISF entry to disarm Hamas (11/29). ISF commander Jeffers: first 500 troops early 2027, hub near Kerem Shalom; Morocco, Kosovo, Albania pledged troops (12/3). 12/6 IDF, Netanyahu and Katz say Israel struck Sabih (BBC, France 24, Haaretz). 12/10 Pillay's Nobel speech (Al Jazeera, France 24). Social Development Ministry: nearly 56,700 families affected, 1,033 shelters damaged (Anadolu).
+- Claims still open: Sabih's death is an Israeli claim; Haaretz says four killed. Storm counts are Gaza authorities' and use different measures (12/8: 100,000+ tents, 220,000+; 12/9: 31,000 tents, 144,000; ministry 56,700 families); do not add. Two MSF staff killed 11/27 were watchmen (MSF) or Hamas (IDF, no evidence). Meningitis warning (12/3) is not an outbreak. Rep. Nadler called Gaza actions genocide, then walked it back. The 8-year-old's and the baby's deaths are medics' and Haaretz's accounts. OCHA: water repairs need motor oil, parts, machinery.
+- Settled since: "500 troops within 60 days" and "early 2027" are the same ISF plan. The 12/5 "103,000 tents" and 12/8 "100,000+" are the same count, not new damage. Pillay led the UN inquiry that called the war genocide; Israel rejects it; both are on record.
+- Watch for: Hamas's answer; first ISF troops; disarmament; Eisenkot's Gaza policy.
+
 <!-- moved 12/10/2026 by update_ledger.py -->
 
 ## [saxony-anhalt] Germany: AfD's Siegmund becomes Saxony-Anhalt premier (since 12/8; last seen 12/10)
@@ -83,13 +113,6 @@ Newest moves at the top.
 - Claims still open: The 98 toll and "2,000+ homes destroyed" are one community leader's figures. Do not add 72, 80 and 98.
 - Settled since: Nothing yet.
 - Watch for: an official toll; arrests; who attacked; the 1/16/2027 elections.
-
-## [outbreaks] Outbreaks: Ebola in Congo, measles, flu (since 11/1; last seen 12/8)
-- Now: Nigeria was declared Ebola-free 12/7 (Africa CDC): 42 days with no new case, all 62 contacts cleared. Congo deaths passed 6,000; violence blocks the response. The measles council CSTE advises using state counts: 17 deaths vs 12 federal (AP); formal statement due this week. Two suspected Nipah cases in Telangana (reports).
-- Confirmed: CDC (as of 12/2): 12,581 cases, 6,213 deaths; Congo 12,550 and 6,209 (WHO), active in 44-45 of 69 zones. Kenya 9 and 2; Uganda 20; France 1. CDC bars entry for non-citizens recently in Congo, Uganda or South Sudan (11/10). PAHO: US lost measles elimination status (11/17). Africa CDC: Kenya earliest 12/23; CFR 49.3%. CDC flu estimate: 6.4m illnesses, 4,800 deaths.
-- Claims still open: Measles death count (12 federal vs 17 state). Allen County, Indiana, could reach 250-300 cases. Nipah cases unconfirmed.
-- Settled since: Nigeria "could be declared free 12/7" is done (12/7). WSJ's revoked-status report (11/13) was confirmed by PAHO (11/17). Case totals differ by agency and date; not rival outbreaks.
-- Watch for: CSTE statement; Kenya 12/23; Indiana measles.
 
 <!-- moved 12/8/2026 by update_ledger.py -->
 

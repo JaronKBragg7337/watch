@@ -5,6 +5,48 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/11/2026 (claude-sonnet-5-5)
+- [israel-gov] Knesset confidence vote 58-50, Eisenkot sworn in, Netanyahu out -> codex/2026-12-11.md; kimi/2026-12-11.md
+- [israel-gov] Barkat urges Netanyahu to quit; UAE invites Lapid -> claude/2026-12-11.md
+- [funding] Senate final votes expected today, none held; hemp THC cap starts -> codex/2026-12-11.md
+- [iran-war] House 213-208 fourth war-powers resolution, four Republicans -> claude/2026-12-11.md; perplexity/2026-12-11.md
+- [iran-war] IRGC says third US submersible captured; Akraminia warns of attack -> claude/2026-12-11.md; kimi/2026-12-11.md
+- [hormuz] Qatar LNG at about two-thirds of prewar; Brent about $88 -> kimi/2026-12-11.md; perplexity/2026-12-11.md
+- [rates] November CPI 3.7% y/y, -0.1% m/m (BLS); mortgage 7.23%; claims 193,000 -> codex/2026-12-11.md
+- [rates] Turkey holds 36%; China CEWC moderately loose money -> kimi/2026-12-11.md
+- [markets] Thursday S&P -2.9%, Dow -3.1%, Nasdaq -3% -> codex/2026-12-11.md
+- [markets] Kospi -5.36%; Korea Dec 1-10 exports +83.4%; Upbit cold-wallet move -> kimi/2026-12-11.md
+- [markets] FTSE 100 and Stoxx 600 closes -> grok/2026-12-11.md
+- [ukraine-strikes] 16 ballistic missiles at Kyiv and Dnipro; Southern Bridge hit -> grok/2026-12-11.md
+- [ukraine-strikes] Taganrog toll 14; Bryansk five hurt -> claude/2026-12-11.md; perplexity/2026-12-11.md
+- [ukraine-strikes] IAEA Update 379: 29th outage, 20:22 reconnect Saturday -> grok/2026-12-11.md
+- [ukraine-strikes] Ukraine budget passed, 254 votes -> grok/2026-12-11.md
+- [peace-talks] Putin year-end conference statements; Zelensky reply -> claude/2026-12-11.md; grok/2026-12-11.md
+- [huang] Second closed-door House intelligence session; safeguards pledge -> claude/2026-12-11.md; msi/2026-12-11.md
+- [huang] 10-Q Taiwan customer fines warning, $30.3B Taiwan revenue -> kimi/2026-12-11.md
+- [cyber-wave] Suntory shipments halted; Australia breaches and Burke warning -> kimi/2026-12-11.md
+- [cyber-wave] FBI portal 100,000 claim; Raskin; Cyber Command hack; Zveare passport flaws -> claude/2026-12-11.md; grok/2026-12-11-gaps.md
+- [outbreaks] ECDC 12,956 cases, 6,445 deaths as of 12/9; CDC 30-day entry order -> grok/2026-12-11.md; codex/2026-12-11.md
+- [houthis] Samtah base claim; crown prince skips G20 -> kimi/2026-12-11.md; claude/2026-12-11.md
+- [north-korea] KCNA silent on 12/9-10 launches; Kim Yo Jong; sub talks resume -> kimi/2026-12-11.md; claude/2026-12-11.md
+- [gaza] Storm collapses kill four; Pillay Nobel speech -> claude/2026-12-11.md
+
+Changes:
+- [israel-gov] Eisenkot won the 58-50 vote and was sworn in 12/10; Netanyahu is out; vote claim settled; Barkat, Lapid, handover added.
+- [funding] Senate votes expected today; hemp cap noted; last seen 12/11.
+- [iran-war] Added the 12/10 House 213-208 war-powers vote, IRGC third-submersible claim, Akraminia warning.
+- [ukraine-strikes] Added the 16-missile strike, Taganrog 14, IAEA 379 (plant reconnect time settled), Rada budget; Now compressed.
+- [peace-talks] Added Putin's 12/10 news-conference words and Zelensky's reply; no ceasefire, text or date.
+- [rates] Added November CPI 3.7% (BLS), Turkey hold, China CEWC; CPI forecast settled.
+- [markets] Added Thursday's roughly 3% US fall, Kospi -5.36%, Upbit move; Wednesday's levels replaced.
+- [hormuz] Added third submersible claim, Qatar LNG at two-thirds of prewar; Brent about $88.
+- [huang] Added the 12/10 closed-door session and safeguards pledge; the Guardian's "will testify" is settled.
+- [cyber-wave] Added Suntory, Australia breaches, FBI portal claim, passport-data flaws; Now compressed.
+- [outbreaks] Brought back from archive: ECDC 12,956 cases, 6,445 deaths and the CDC 30-day entry order.
+- Archived to cut size: [houthis], [megaspeed], [north-korea], [gaza] (the first, third and fourth updated with 12/11 facts first). Ledger is now 12 stories.
+- [mlb-lockout], [socal-storm] left archived: nothing new today.
+
+
 ## Update 12/10/2026 (claude-sonnet-5-5)
 - [rates] Fed raised rate 25bp to 4.00-4.25%, 12-0; median 4.6% end-2027 -> codex/2026-12-10.md (Fed press release), grok/2026-12-10.md
 - [rates] Dollar toward 21-month high, Brent near $90, Japan wholesale inflation up -> perplexity/2026-12-10.md
