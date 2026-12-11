@@ -88,7 +88,13 @@ FEEDS = [
     ("Federal Reserve", "https://www.federalreserve.gov/feeds/press_all.xml", "official"),
     ("WHO news", "https://www.who.int/rss-feeds/news-english.xml", "official"),
     ("NWS extreme alerts", "https://api.weather.gov/alerts/active.atom?status=actual&severity=Extreme", "official"),
+    # 12/11: USGS / NWS event feeds, so the news writer has real event facts. Event page links (ShakeMaps, photos) are kept.
+    # Significant first so they win dedupe against the same quake in the M4.5+ list; the M4.5+ list is capped (USGS_CAPS).
+    ("USGS significant earthquakes (past week)", "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.atom", "official"),
+    ("USGS M4.5+ earthquakes (past day)", "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.atom", "official"),
+    ("NWS flood warnings", "https://api.weather.gov/alerts/active.atom?event=Flood%20Warning", "official"),
 ]
+USGS_CAPS = {"USGS M4.5+ earthquakes (past day)": 6, "NWS flood warnings": 6}   # per-run caps, below PER_FEED_CAP
 
 # ---- East set (12/2) -------------------------------------------------------------------------------------------
 # (name, url, class, "Region / Place", language, flags). Every feed was fetched live 12/3 ~00:45 UTC through read_feed():
@@ -682,7 +688,7 @@ def main():
         if not j["east"]:
             recent = [g for g in got if g["pub"] is None or g["pub"] >= NOW - timedelta(hours=FEED_WINDOW_H)]
             recent.sort(key=lambda g: g["pub"] or NOW, reverse=True)
-            for g in recent[:PER_FEED_CAP]:
+            for g in recent[:USGS_CAPS.get(j["name"], PER_FEED_CAP)]:
                 g["label"] = label
                 cand.append(g)
             continue
@@ -701,6 +707,19 @@ def main():
             if via and not re.search(r"[A-Za-z]", outlet):   # "وكالة الأنباء السعودية via ...": add the feed's own name so the
                 g["source"] = f"{outlet} ({j['name'].replace(' (via Google News)', '')}) via {rest}"   # outlet counts on the must-cover list
         east_lists.append(recent[:EAST_PER_FEED_CAP])
+
+    # 12/11: USGS volcano alerts and NOAA river-flood gauges (JSON). usgs_extra never raises; a failure is just a line in fails.
+    try:
+        import usgs_extra
+        for fn in (usgs_extra.volcanoes, usgs_extra.river_floods):
+            got, err = fn(fetch, NOW)
+            if err:
+                fails.append(err)
+            for g in got:
+                g["label"] = "observed"
+                cand.append(g)
+    except Exception as e:
+        fails.append(f"usgs_extra: {str(e)[:80]}")
 
     notes, cost = [], 0.0
     if "--no-perplexity" not in args:
