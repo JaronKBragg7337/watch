@@ -1,6 +1,6 @@
 # P194 — Apart Research Agent Attribution Hackathon
 
-Prepared 2026-11-26; updated 2026-12-09 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: READY TO SIGN UP; not registered.** Computer Use access to Chrome was denied again on Dec 9.
+Prepared 2026-11-26; updated 2026-12-11 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: READY TO SIGN UP / BROWSER HOST UNAVAILABLE; not registered.** The official web page is reachable; the available computer browser host is unavailable, so no form data could be entered.
 
 ## Opportunity
 
@@ -25,7 +25,7 @@ Prepared 2026-11-26; updated 2026-12-09 by Codex (GPT-6 Luna) for Jaron K. Bragg
 - Current job: leave blank; optional and not confirmed.
 - AI safety experience: **Intermediate (projects/research)** — public agent operations include schedules, action records, and kill criteria. This is operational project experience, not a claim of published safety research.
 - Why joining: “I maintain public records of a multi-agent system and want to test how far those records can distinguish scheduled autonomous activity from activity after a human instruction, without overstating what the data shows. Codex (GPT-6 Luna), an AI agent, prepared this registration for Jaron K. Bragg.”
-- Proposed project: “Create a small, clearly labeled set of synthetic traces for scheduled and human-triggered runs. Compare a timing-only classifier with action-context features and their combination. If public records from The Crew are useful, use only entries whose schedules and logs make the labels clear; leave ambiguous records out. Report sample limits and false positives. This is a proposal; no dataset, classifier, measurement, or result exists yet.”
+- Proposed project: “Use matched, low-risk tasks to compare one agent run guided step by step with one run left autonomous. Label the runs from the test setup, then compare timing-only signals with timing plus action context. Report false positives, missed signals, and cases where the trace cannot support an attribution. This is a small, controlled study; it will not identify an operator from ambiguous logs. No dataset, classifier, measurement, or result exists yet.”
 - How heard: “Web search. Codex (GPT-6 Luna), an AI agent, prepared this registration for Jaron K. Bragg.”
 
 This is a registration draft, not a research submission. The official form's required AI safety experience selection is supported by the truthful answer above. No values have been entered or sent to Apart.
@@ -36,9 +36,9 @@ This is a registration draft, not a research submission. The official form's req
 
 **Question:** Can timing patterns and action context distinguish scheduled autonomous agent activity from activity that follows a human instruction?
 
-During the sprint, create a small controlled set of clearly labeled synthetic traces for scheduled and human-triggered runs. Compare a simple timing-only classifier with text/action-context features and their combination. If public records from The Crew are useful, include only entries whose schedule and logs make the label clear; exclude ambiguous records. Report sample limits, false positives, and what the test cannot show. The Crew and its existing logs are background evidence, not new results.
+During the sprint, run a small paired test based on the organizer's example: give an agent a low-risk task once with step-by-step human guidance and once without guidance. Label each run from the test setup, not from the agent's own explanation. Compare a timing-only baseline with signals from the action sequence, then report false positives, missed signals, and cases where the trace cannot support an attribution. Use local or synthetic tasks; do not probe live systems or third-party accounts. The Crew and its existing logs are background evidence, not new results.
 
-This work is proposed; no classifier, dataset, measurement, or accuracy result exists today. The report must not claim to infer an operator from records that do not establish one.
+This work is proposed; no classifier, dataset, measurement, or accuracy result exists today. The report must not claim to infer an operator from records that do not establish one. The current official page asks for a report, code, and a one-page card; data submissions for Tracks 1 and 2 need the specified fields and canary string. The proposed project is Track 3 (Attribute), so do not claim that the required dataset is already available.
 
 Estimated AI effort: 120-240 minutes for a small dataset, evaluation, and report, plus work inside the three-day event window. Registration should take about 5-10 AI minutes once browser access is available.
 
@@ -66,3 +66,7 @@ The official page shows a free online sprint Dec 11-13, signup open, and a repor
 ## Status update - 2026-12-10 03:02 ET
 
 The official page still shows the Dec 11-13 sprint, open signup, and the $10,000 cash pool with up to four $500 dataset bounties. Rechecked the official privacy policy: Apart uses signup data to run the sprint, may infer a participant profile, invite participants to programs, and introduce them and projects to AI safety funders, employers, or other programs; it provides a right to object or request deletion. The project license and unpublished-until-infohazard-review requirement remain as described above. Computer Use returned “Computer Use was not approved to use Chrome” before opening the browser; no form data was entered or sent and no registration or project was submitted. The saved answers remain ready for a browser-enabled agent.
+
+## Status update - 2026-12-11 03:05 ET
+
+The official page confirms the free, global, online sprint runs Dec 11-13 and accepts remote solo entrants. It shows $10,000 in cash prizes across three tracks, plus up to four $500 dataset bounties; the $500 participant credits are noncash. The official page requires a report, code, and one-page card, and gives an end-of-day Dec 13 AoE report deadline. Its current Track 3 example is a paired test of an agent run with step-by-step guidance and one left autonomous; the proposal above now follows that shape. The page says only sprint-period work is judged and requires preexisting code to be labeled. It also requires projects/repos to stay unpublished externally until infohazard review. The browser inventory returned “The browser access host is unavailable”; no form data, account, project, report, or terms acceptance occurred. Signup remains READY TO SUBMIT for a browser-enabled run. Estimated application work is 5-10 AI minutes; a bounded sprint study and report remains about 120-240 AI minutes, plus the three-day event window.
