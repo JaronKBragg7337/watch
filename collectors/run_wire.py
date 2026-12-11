@@ -211,6 +211,7 @@ DOMAINS = [
     "17 outages and cyber", "18 disclosure and anomalies", "19 science and space", "20 entertainment and culture markets", "21 uncategorised",
 ]
 DOMAIN_RULES = [  # same order and patterns as Get-Domain in run_msi.ps1, plus election/politics
+    (14, r"^M \d+\.\d+ - |^volcano alert:"),  # USGS quake / volcano wire titles: disasters, before any country-name rule
     (5, r"iran|israel|ukrain|russia|\bwar\b|missile|gaza|venezuela|greenland|border|ceasefire|\bnato\b|military|attack|troops|diplomat|hezbollah|houthi|strike"),
     (1, r"bitcoin|crypto|ethereum|stablecoin|blockchain|coinbase|token"),
     (2, r"\bstocks?\b|\bmarkets?\b|\bfed\b|federal reserve|inflation|jobs report|treasury|interest rate|economy|payroll|dow |nasdaq|central bank"),
@@ -219,7 +220,7 @@ DOMAIN_RULES = [  # same order and patterns as Get-Domain in run_msi.ps1, plus e
     (6, r"company|business|earnings|merger|layoff|\bceo\b|launches|revenue|acquisition"),
     (13, r"election|midterm|congress|senate|white house|trump|democrat|republican|poll"),
     (17, r"hack|cyber|outage|breach|ransomware|internet down|cloudflare"),
-    (14, r"weather|storm|hurricane|flood|wildfire|earthquake|climate|tornado|tsunami"),
+    (14, r"weather|storm|hurricane|flood|wildfire|earthquake|volcano|climate|tornado|tsunami"),
     (15, r"health|virus|outbreak|\bfda\b|vaccine|hospital|drug approval|\bwho\b|ebola|measles"),
     (16, r"court|judge|lawsuit|ruling|regulation|\bsec\b|\bfcc\b|bill signed"),
     (19, r"nasa|\bspace\b|rocket|satellite|astronom|planet"),
