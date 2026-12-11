@@ -94,7 +94,7 @@ FEEDS = [
     ("USGS M4.5+ earthquakes (past day)", "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.atom", "official"),
     ("NWS flood warnings", "https://api.weather.gov/alerts/active.atom?event=Flood%20Warning", "official"),
 ]
-USGS_CAPS = {"USGS M4.5+ earthquakes (past day)": 6, "NWS flood warnings": 6}   # per-run caps, below PER_FEED_CAP
+USGS_CAPS = {"USGS M4.5+ earthquakes (past day)": 6, "NWS flood warnings": 6, "NWS extreme alerts": 6}   # per-run caps, below PER_FEED_CAP
 
 # ---- East set (12/2) -------------------------------------------------------------------------------------------
 # (name, url, class, "Region / Place", language, flags). Every feed was fetched live 12/3 ~00:45 UTC through read_feed():
@@ -328,6 +328,40 @@ def parse_date(s, naive_tz=timezone.utc):
     return d.astimezone().replace(tzinfo=None)
 
 
+def cap_title(title, kids):
+    """12/11: NWS alert titles read "Flood Warning issued December 10 at 8:04PM EST by NWS Melbourne FL": the office, never the
+    place. Lead with the event, the river when the summary names one, and the counties; keep the office. The issue time is left
+    out on purpose (the item keeps its publish time) so a reissue of the same alert gets the same title and is caught as a repeat.
+    The office goes right after the event, never at the end: the SAFETY rules need "evacuat"/"shelter" within 80 characters of
+    "Indiana"/"Chicago", and a long county list must not push the office out of reach (checker found this, 12/11).
+    Two alerts for the same river (or, with no river, the same counties) from one office get one title and merge on purpose.
+    Returns None when there is no place to add; the caller then keeps the original title and the normal fuzzy dedupe."""
+    event = clean(kids["event"].text) if "event" in kids and kids["event"].text else title.split(" issued ")[0].strip()
+    area = clean(kids["areaDesc"].text or "")
+    if len(area) > 80:
+        cut = area[:80]
+        cut = cut.rsplit(";", 1)[0] if ";" in cut else cut.rsplit(" ", 1)[0].rstrip(",")
+        area = cut + "; and more"
+    summ = clean(kids["summary"].text) if "summary" in kids and kids["summary"].text else ""
+    # River names: NWS river warnings say "... St Johns River Near Sanford affecting Seminole County"; flash/dam-release
+    # warnings say "Flooding of the Gila River" or "across the Salt River". The second form only for flood events.
+    rivers = re.findall(r"(?:\.\.\.|\.)\s+([A-Z][^.]{2,70}?) affecting ", summ)
+    if not rivers and "flood" in event.lower():
+        rivers = re.findall(r"\b(?:of|across|along|on) the ((?:[A-Z][\w'.-]*\s){1,4}(?:River|Creek|Wash|Bayou|Fork|Slough|Canal))\b", summ)
+    rivers = list(dict.fromkeys(r.strip() for r in rivers))
+    m = re.search(r"\b(?:by|from) (NWS [A-Z][\w/.-]*(?: [\w/.-]+)*?)(?: on |\.|$)", title)
+    office = m.group(1).strip() if m else ""
+    if rivers:
+        where = f"{rivers[0]}{' and other rivers' if len(rivers) > 1 else ''}" + (f" ({area})" if area else "")
+    else:
+        where = area
+    if not where:
+        return None
+    status = re.search(r"has (been replaced|been cancell?ed|expired)", title)
+    head = f"{event} ({office})" if office else event
+    return f"{head}: {where}" + (f", {status.group(1).replace('been ', '')}" if status else "")
+
+
 def read_feed(name, url, cls, timeout=20, naive_tz=timezone.utc):
     root = ET.fromstring(fetch(url, timeout=timeout))
     out = []
@@ -352,11 +386,16 @@ def read_feed(name, url, cls, timeout=20, naive_tz=timezone.utc):
                 d = parse_date(kids[k].text, naive_tz)
                 if d:
                     break
+        cap = False   # 12/11: an NWS CAP alert (flood warnings, extreme alerts) whose title got its place added
+        if "areaDesc" in kids:
+            new = cap_title(title, kids)
+            if new:
+                title, cap = new, True
         src = name
         if "source" in kids and (kids["source"].text or "").strip():  # Google News carries the real outlet
             src = f"{kids['source'].text.strip()} via {name}"
             title = re.sub(r"\s+-\s+" + re.escape(kids["source"].text.strip()) + r"$", "", title)
-        out.append({"title": title, "url": link, "source": src, "cls": cls, "pub": d})
+        out.append({"title": title, "url": link, "source": src, "cls": cls, "pub": d, **({"cap": True} if cap else {})})
     return out
 
 
@@ -733,7 +772,11 @@ def main():
 
     def fresh(g):
         cu, tk = canon_url(g["url"]), tokens(g["title"])
-        if cu in seen_urls or any(similar_t(tk, t) for t in title_toks):
+        if cu in seen_urls:
+            return False
+        # 12/11: alerts from one NWS office share most of their words (St Johns River near Sanford vs near Deland), so the fuzzy
+        # match would drop real, separate warnings. A CAP alert is a repeat only when its title is the same word for word.
+        if (tk in title_toks) if g.get("cap") else any(similar_t(tk, t) for t in title_toks):
             return False
         seen_urls.add(cu)
         title_toks.append(tk)
@@ -741,7 +784,8 @@ def main():
 
     def item(g):
         it = {"seen": NOW.strftime("%H:%M"), "title": g["title"], "source": g["source"], "url": g["url"], "cls": g["cls"], "label": g["label"],
-              "domain": domain_of(g["title"]), "pplx": bool(g.get("pplx")), "pub": g["pub"].isoformat(timespec="minutes") if g.get("pub") else None}
+              # 12/11: an NWS alert is always section 14, even when a place name ("Russian River", "Chippewa") matches an earlier rule
+              "domain": DOMAINS[13] if g.get("cap") else domain_of(g["title"]), "pplx": bool(g.get("pplx")), "pub": g["pub"].isoformat(timespec="minutes") if g.get("pub") else None}
         j = g.get("east")
         if j:
             it.update({"set": "east", "region": j["region"], "place": j["place"], "lang": j["lang"]})
