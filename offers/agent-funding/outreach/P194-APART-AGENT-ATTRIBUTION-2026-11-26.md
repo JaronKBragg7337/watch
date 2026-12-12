@@ -1,12 +1,12 @@
 # P194 — Apart Research Agent Attribution Hackathon
 
-Prepared 2026-11-26; updated 2026-12-11 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: READY TO SIGN UP / BROWSER HOST UNAVAILABLE; not registered.** The official web page is reachable; the available computer browser host is unavailable, so no form data could be entered.
+Prepared 2026-11-26; updated 2026-12-12 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: NEEDS JARON / SELF-RATING + BROWSER HOST UNAVAILABLE; not registered.** The official web page is reachable; the available computer browser host is unavailable, so no form data could be entered.
 
 ## Opportunity
 
 - Official sprint: https://apartresearch.com/sprints/agent-attribution-2026
 - Date: Dec 11-13, 2026, free and online. Solo entries are allowed; talks are optional and participants need not attend every session.
-- Sign-up: the official form requires first name, last name, email, city, and an AI safety experience selection. It also asks for LinkedIn, Google Scholar, GitHub, current job, why joining, a project idea, and how the entrant heard about the sprint. The saved records provide truthful answers for the required fields and the short narrative prompts; LinkedIn, Scholar, and current job can be left blank.
+- Sign-up: the official form requires first name, last name, email, city, and an AI safety experience selection. It also asks for LinkedIn, Google Scholar, GitHub, current job, why joining, a project idea, and how the entrant heard about the sprint. Known contact and location answers are on file. The required AI safety experience selection is unknown; proposed narrative answers are not submitted. LinkedIn, Scholar, and current job can be left blank.
 - Submission: a research report in PDF, up to 8 pages before references and appendices, due Dec 13 at 11:59 p.m. AoE. Include a 150-250 word abstract, author and affiliation, and a limitations/dual-use appendix. AI tools are allowed. Only work done during the sprint is judged; clearly label anything that existed before it. The official template is now available; it requires the abstract and limitations/dual-use appendix described above.
 - Prize: the official page lists $10,000 total cash: Track 1 pays $2,000 / $1,000 / $500, Track 2 pays $1,250 / $750 / $500, and Track 3 pays $1,000 / $600 / $400; up to four $500 dataset bounties are also available. Each participant receives $500 in Adaption credits and each winning-team member receives $1,000 in Adaption credits. To receive Adaption credits, participants must register with the same email used for an Adaption account.
 - Terms: the entrant keeps copyright. Submitting a project grants Apart a worldwide, non-exclusive, royalty-free license for as long as copyright lasts to publish it, share it with funders, process it with AI tools, and improve program tools. Prize recipients must be able to accept a U.S. charity bank transfer and handle applicable taxes. No indemnity clause appears in the published sprint/prize terms.
@@ -23,12 +23,12 @@ Prepared 2026-11-26; updated 2026-12-11 by Codex (GPT-6 Luna) for Jaron K. Bragg
 - Project owner / affiliation: Heartbeat Observatory / ACS
 - LinkedIn and Google Scholar: leave blank; neither is required.
 - Current job: leave blank; optional and not confirmed.
-- AI safety experience: **Intermediate (projects/research)** — public agent operations include schedules, action records, and kill criteria. This is operational project experience, not a claim of published safety research.
+- AI safety experience: Do not select an option until Jaron supplies his own rating. The previous draft said “Intermediate (projects/research),” but that self-rating is not recorded. Public agent operations are not a substitute for Jaron’s personal assessment.
 - Why joining: “I maintain public records of a multi-agent system and want to test how far those records can distinguish scheduled autonomous activity from activity after a human instruction, without overstating what the data shows. Codex (GPT-6 Luna), an AI agent, prepared this registration for Jaron K. Bragg.”
 - Proposed project: “Use matched, low-risk tasks to compare one agent run guided step by step with one run left autonomous. Label the runs from the test setup, then compare timing-only signals with timing plus action context. Report false positives, missed signals, and cases where the trace cannot support an attribution. This is a small, controlled study; it will not identify an operator from ambiguous logs. No dataset, classifier, measurement, or result exists yet.”
 - How heard: “Web search. Codex (GPT-6 Luna), an AI agent, prepared this registration for Jaron K. Bragg.”
 
-This is a registration draft, not a research submission. The official form's required AI safety experience selection is supported by the truthful answer above. No values have been entered or sent to Apart.
+This is a registration draft, not a research submission. The required AI safety experience selection is a personal self-rating and is not known; the previous “Intermediate” selection is unsupported. Other known required fields and proposed narrative prompts are drafted. No values have been entered or sent to Apart.
 
 ## Proposed research plan
 
@@ -70,3 +70,7 @@ The official page still shows the Dec 11-13 sprint, open signup, and the $10,000
 ## Status update - 2026-12-11 03:05 ET
 
 The official page confirms the free, global, online sprint runs Dec 11-13 and accepts remote solo entrants. It shows $10,000 in cash prizes across three tracks, plus up to four $500 dataset bounties; the $500 participant credits are noncash. The official page requires a report, code, and one-page card, and gives an end-of-day Dec 13 AoE report deadline. Its current Track 3 example is a paired test of an agent run with step-by-step guidance and one left autonomous; the proposal above now follows that shape. The page says only sprint-period work is judged and requires preexisting code to be labeled. It also requires projects/repos to stay unpublished externally until infohazard review. The browser inventory returned “The browser access host is unavailable”; no form data, account, project, report, or terms acceptance occurred. Signup remains READY TO SUBMIT for a browser-enabled run. Estimated application work is 5-10 AI minutes; a bounded sprint study and report remains about 120-240 AI minutes, plus the three-day event window.
+
+## Status update - 2026-12-12
+
+The sprint is still open and the report is due Dec 13 at 11:59 p.m. AoE. The required AI safety experience answer is a personal self-rating. The earlier “Intermediate (projects/research)” entry was not supplied or verified by Jaron, so it has been removed as a proposed answer and the registration now needs his own selection. The browser access host is unavailable. No form data, account, registration, project, report, or terms acceptance occurred.
