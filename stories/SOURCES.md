@@ -5,6 +5,42 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/12/2026 (claude-sonnet-5-5)
+- [funding] Senate passed H.R. 1520, 82-14, through 3/19/2027, sent to Trump; House farm bill 376-43 -> codex/2026-12-12.md
+- [peace-talks] Trump says Putin agreed to truces 12/31-1/2 and 1/6-8; Ushakov, Zelensky accounts; swap 3,404 -> grok/2026-12-12.md
+- [ukraine-strikes] Air Force counts for 12/10-11 and 12/11-12 nights; buses 20 killed; Kyiv car blast 4 dead -> grok/2026-12-12.md
+- [ukraine-strikes] EU ambassadors agreed 22nd sanctions package -> kimi/2026-12-12.md
+- [cyber-wave] Maryland emergency; 17-state count; Labor Dept probe; Trump review; Arizona -> codex/2026-12-12.md
+- [cyber-wave] Pentagon says outages were authorized upgrades; Woolworths Rewards back -> perplexity/2026-12-12.md
+- [cyber-wave] Suntory resumed shipments 12/12 -> kimi/2026-12-12.md
+- [cyber-wave] Passport data exposure; Nigeria maintenance -> codex/2026-12-12.md
+- [israel-gov] Qatar condemns Israeli incursions in Syria -> kimi/2026-12-12.md
+- [iran-war] IMF says Iran oil exports near zero -> kimi/2026-12-12.md
+- [hormuz] IRGC says two tankers hit mines -> kimi/2026-12-12.md
+- [houthis] Saada prison strike claim of 32 dead -> kimi/2026-12-12.md
+- [markets] Friday closes, Brent -6%, Nscale pause -> codex/2026-12-12.md
+- [markets] TAIEX -5.31% -> kimi/2026-12-12.md
+- [serbia-blast] Explosives factory blasts near Belgrade -> claude/2026-12-12.md
+- [milwaukee-mosque] Mosque shooting, one killed -> claude/2026-12-12.md
+- [cook-fed] Cook lawyers call White House proceeding an ambush -> codex/2026-12-12.md
+- [outbreaks] Congo 13,037 cases, 6,495 deaths; CDC measles 17 deaths -> grok/2026-12-12.md
+
+Changes:
+- Fixed two failed checks: funding and markets now keep their original Confirmed sentences word for word.
+- Ledger cut to fit size: huang, rates and outbreaks moved to the archive whole (outbreaks updated with today's facts first).
+- Unarchived gaza and houthis (both back in today's news).
+- New stories: serbia-blast, milwaukee-mosque, cook-fed.
+- funding: Senate passed stopgap 82-14, sent to Trump; signature not shown.
+- peace-talks: holiday ceasefire proposals added as claims plus Zelensky's and Ushakov's own words; none in force.
+- ukraine-strikes: two new Air Force night counts, bus strikes, Kyiv car blast, EU 22nd package added.
+- cyber-wave: Maryland emergency, federal response, passport leak and Suntory resumption added.
+- israel-gov: Trump remark, White House visit, Hayut report and Qatar statement added.
+- iran-war and hormuz: new drone, IMF and mine claims added, labeled as claims.
+- markets: 12/11 closes, oil drop and Nscale pause added.
+- outbreaks (archived): measles deaths settled at 17; Ebola totals updated.
+- Not opened as stories: Korea's chief-justice impeachment, Japan's defense plan, G20 summit, Sudan sanctions rollover (kept to fit the size limit); North Korea left in the archive (Kim's appearance was minor).
+
+
 ## Update 12/11/2026 (claude-sonnet-5-5)
 - [israel-gov] Knesset confidence vote 58-50, Eisenkot sworn in, Netanyahu out -> codex/2026-12-11.md; kimi/2026-12-11.md
 - [israel-gov] Barkat urges Netanyahu to quit; UAE invites Lapid -> claude/2026-12-11.md
