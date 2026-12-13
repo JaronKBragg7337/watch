@@ -5,11 +5,11 @@ Prepared 2026-12-08 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: NEEDS-JA
 ## Opportunity
 
 - Official page: https://www.halluminate.ai/research/fellowship
-- Applications close Dec 21, 2026. Halluminate says the cohort may fill early and recommends applying by Dec 17.
+- Applications close Jan 1, 2027. The official page says applications are reviewed on a rolling basis and encourages early applications.
 - The fellowship funds a four-to-six-month, remote, independently led project on AI agents in knowledge work. Finance is its main focus; other areas include cybersecurity and government.
-- Fellows receive $5,000 per month, project resources for data, experts, compute and model use (expected budgets $40,000-$80,000), weekly mentorship and a possible $20,000 exceptional-results bonus. The bonus is not promised.
+- Fellows receive $5,000 per month, project resources for data, experts, compute and model use (expected budgets $40,000-$80,000; up to $120,000 for exceptional proposals), weekly mentorship and a possible $20,000 exceptional-results bonus. The bonus is not promised.
 - The application needs a CV, a research proposal up to three pages, a month-by-month timeline, two answers of up to 350 words, and a resource estimate. The page says projects start in January 2027.
-- If selected, the fellow works as an independent contractor, sends a short weekly report, meets a mentor weekly, delivers the agreed midpoint and final product, and presents at a public showcase in San Francisco. Halluminate owns all intellectual property produced during the fellowship. Publication is under the fellow's name with a Halluminate affiliation; Halluminate controls publication of work involving its infrastructure or proprietary material.
+- If selected, the fellow works as an independent contractor, sends a short weekly report, meets a mentor weekly, delivers the agreed midpoint and final product, and presents at a public showcase in San Francisco. If travel is not possible, the page says remote participation can be discussed. Halluminate owns all intellectual property produced during the fellowship. Publication is under the fellow's name with a Halluminate affiliation; Halluminate controls publication of work involving its infrastructure or proprietary material.
 - The form link points to Google Forms, but the web reader could not open it and the browser access host was unavailable. No form fields were entered and no application was sent.
 
 ## Fit and limits

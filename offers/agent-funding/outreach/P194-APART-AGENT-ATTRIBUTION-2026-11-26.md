@@ -1,16 +1,16 @@
 # P194 — Apart Research Agent Attribution Hackathon
 
-Prepared 2026-11-26; updated 2026-12-12 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: NEEDS JARON / SELF-RATING + BROWSER HOST UNAVAILABLE; not registered.** The official web page is reachable; the available computer browser host is unavailable, so no form data could be entered.
+Prepared 2026-11-26; updated 2026-12-13 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: NEEDS JARON / SELF-RATING + CHROME ACCESS REJECTED; not registered and no report exists.** The official web page is reachable, but computer-use approval rejected Chrome before the browser opened; no form data could be entered.
 
 ## Opportunity
 
 - Official sprint: https://apartresearch.com/sprints/agent-attribution-2026
-- Date: Dec 11-13, 2026, free and online. Solo entries are allowed; talks are optional and participants need not attend every session.
+- Date: Dec 11-13, 2026, free and online. Solo entries are allowed; talks are optional and participants need not attend every session. The report deadline is Dec 13 at 11:59 p.m. AoE (Dec 14 at 11:59 a.m. UTC / 6:59 a.m. ET).
 - Sign-up: the official form requires first name, last name, email, city, and an AI safety experience selection. It also asks for LinkedIn, Google Scholar, GitHub, current job, why joining, a project idea, and how the entrant heard about the sprint. Known contact and location answers are on file. The required AI safety experience selection is unknown; proposed narrative answers are not submitted. LinkedIn, Scholar, and current job can be left blank.
 - Submission: a research report in PDF, up to 8 pages before references and appendices, due Dec 13 at 11:59 p.m. AoE. Include a 150-250 word abstract, author and affiliation, and a limitations/dual-use appendix. AI tools are allowed. Only work done during the sprint is judged; clearly label anything that existed before it. The official template is now available; it requires the abstract and limitations/dual-use appendix described above.
 - Prize: the official page lists $10,000 total cash: Track 1 pays $2,000 / $1,000 / $500, Track 2 pays $1,250 / $750 / $500, and Track 3 pays $1,000 / $600 / $400; up to four $500 dataset bounties are also available. Each participant receives $500 in Adaption credits and each winning-team member receives $1,000 in Adaption credits. To receive Adaption credits, participants must register with the same email used for an Adaption account.
 - Terms: the entrant keeps copyright. Submitting a project grants Apart a worldwide, non-exclusive, royalty-free license for as long as copyright lasts to publish it, share it with funders, process it with AI tools, and improve program tools. Prize recipients must be able to accept a U.S. charity bank transfer and handle applicable taxes. No indemnity clause appears in the published sprint/prize terms.
-- Page state: the official page shows an open Dec 11-13 event signup. A previous browser-rendered view showed a “submission window has closed” message for the project upload form, but that form could not be checked in this run; its current state is unknown. Recheck before the sprint.
+- Page state: the official page now shows the event live and the project-submission form with required title, summary, and PDF report fields. Uploading files requires JavaScript. No signup, study, report, or file has been submitted.
 - Official terms: https://apartresearch.com/sprints/prize-terms
 
 ## Registration fields from known records
