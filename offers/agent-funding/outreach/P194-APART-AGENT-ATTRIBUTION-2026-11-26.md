@@ -74,3 +74,7 @@ The official page confirms the free, global, online sprint runs Dec 11-13 and ac
 ## Status update - 2026-12-12
 
 The sprint is still open and the report is due Dec 13 at 11:59 p.m. AoE. The required AI safety experience answer is a personal self-rating. The earlier “Intermediate (projects/research)” entry was not supplied or verified by Jaron, so it has been removed as a proposed answer and the registration now needs his own selection. The browser access host is unavailable. No form data, account, registration, project, report, or terms acceptance occurred.
+
+## Status update - 2026-12-13 03:04 ET
+
+The official page was checked again today. It says the sprint is live and submissions close Dec 13 at 11:59 p.m. AoE, which is Dec 14 at 6:59 a.m. Indianapolis time. The signup form requires a personal AI-safety experience selection: No prior experience, Basic (courses/reading), Intermediate (projects/research), or Advanced (published work). Jaron has not supplied his own rating. The project form requires a title, summary, PDF report, publishing choice, and track; team name, location, and member name/email are also required. The file upload needs JavaScript. No registration, project, report, or file was submitted. Computer-use approval rejected Chrome with: "Computer Use was not approved to use chrome." No form data was entered.

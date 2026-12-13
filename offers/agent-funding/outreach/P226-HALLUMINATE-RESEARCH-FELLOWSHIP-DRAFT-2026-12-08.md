@@ -94,3 +94,7 @@ These are planning estimates, not verified market rates. Confirm availability, r
 - Jaron's review of the proposed question, the first-person answers, and the budget before any form is filled.
 
 No application, account, email, or agreement was created or submitted. No money or credits were awarded.
+
+## Status update - 2026-12-13
+
+Rechecked the official page on Dec 13. The deadline is Jan 1, 2027 with rolling review; the earlier Dec 21 date in the old draft was incorrect. Expected project budgets are $40,000-$80,000, with up to $120,000 for exceptional proposals. The public San Francisco showcase may be remote if travel is not possible. The fellowship still requires a CV, an independently led project, weekly updates and meetings, a midpoint and final product, and acceptance that Halluminate owns IP produced during the fellowship. No CV or verified personal work history was found, and Jaron has not confirmed availability or accepted the IP term. No form or application was submitted.
