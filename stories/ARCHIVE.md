@@ -3,6 +3,36 @@ Stories moved out of stories/LEDGER.md: closed after 21 quiet days, or moved at 
 Same labels and shape as the ledger. If one of these comes back in the news, the updater moves it back to LEDGER.md with its history.
 Newest moves at the top.
 
+<!-- moved 12/13/2026 by update_ledger.py -->
+
+## [funding] Federal funding deadline, midnight Fri 12/11 (since 11/9; last seen 12/13)
+- Now: Done. Trump signed H.R. 1520 on 12/12 (White House); the shutdown threat is over. It funds the Legislative Branch and military construction and veterans programs for the full fiscal year and keeps most other agencies funded through 3/19/2027. Senate had passed it 82-14 on 12/11. House passed a five-year farm bill, 376-43 (The Hill). A federal hemp THC cap started 12/11 with no delay in the bill (AP, BBC).
+- Confirmed: 12/11 Senate passed H.R. 1520, 82-14, funding most agencies through 3/19/2027 [Senate daily press]. The House passed the stopgap 344-74 (NBC's count). 12/12 White House records H.R. 1520 signed into law [whitehouse.gov release]. The Friday deadline was widely reported.
+- Claims still open: Trump: a shutdown would force troop withdrawals from Asia, Europe (incl. NATO) and Africa and halt foreign aid incl. Ukraine (Axios; 12/8-9). BBC, Guardian: Pentagon reportedly preparing it; no Pentagon statement seen. Zelensky asked Washington not to carry out the threats (12/8). Hemp industry says the cap would wipe out most products (its number).
+- Settled since: 12/9 "House Republicans released a bill" became a House passage (12/9). 12/11 "Senate final votes expected" became Senate passage, 82-14 (12/11). 12/12 "signing not yet shown" became a signature (12/12). The troop threat was never carried out and is moot for now. The Iran-war limits Democrats sought are separate from the House's 12/10 war-powers vote (see [iran-war]).
+- Watch for: the next deadline, 3/19/2027; farm bill in the Senate.
+
+## [houthis] Houthi attacks on Saudi Arabia, Yemen war, Saudi nuclear deal (since 10/18; last seen 12/13)
+- Now: Houthis claim strikes on key Saudi oil sites after the bombing of a Yemeni prison (France 24, Times of Israel). A Houthi-run agency says Saudi-led strikes in Yemen killed 55. The coalition says it intercepted a Houthi drone aimed at Riyadh (Anadolu) and, earlier, two ballistic missiles (Xinhua). Yemen's army says Houthi drones hit the Coast Guard HQ in Aden; authorities say four killed. Fighting escalates in Taiz. Saudi crown prince will skip the G20 (AP, Africanews).
+- Confirmed: Riyadh Aramco building hit by debris (11/8); PIF Tower damaged 11/19 and 11/24 (11 hurt); 12/3 office tower, four hurt (Saudi Civil Defense). Pakistan sent troops to Saudi Arabia (11/29). 12/4-5 coalition: missile hit Farasan pier, no injuries. 12/6 Faisaliah Tower hit by a Houthi drone; coalition's first assessment: no injuries; spokesman Saree called it retaliation for strikes on Sanaa. 12/9 Riyadh tower hit, 13 hurt [Saudi Civil Defense via SPA].
+- Claims still open: Houthi tolls (55 killed per Houthi agency; Sanaa 8; Saada prison 32; earlier 15 dead); not reconciled. Oil-site strikes (Houthi claim; no Saudi damage report). Aden toll of four (Yemeni authorities). Samtah base strike. Jazan refinery hit, Nepalese worker killed (single source). Farasan power plant hit. Yemeni forces: 25 fighters killed in Taiz.
+- Settled since: "Houthis strike central Riyadh for the first time" (12/3) is wrong: Riyadh was hit 11/8, 11/19, 11/24. The Senate voted down a resolution to block Trump's Saudi nuclear deal (12/8); no link to the strikes is shown. The 12/9 casualty count (13) is official (SPA). 12/11 reports of a Houthi claim on Kingdom Tower repeat 12/9, not a new strike.
+- Watch for: Saudi statement on damage and the oil-site claims; Sanaa raids; Saudi nuclear deal steps; the G20.
+
+## [gaza] Gaza: ceasefire, strikes and the international force (since 11/1; last seen 12/13)
+- Now: Al Jazeera's live blog: Israeli strikes killed nine in Gaza (12/12-13), after ten on 12/11-12. A baby was delivered alive by emergency caesarean after a strike killed the mother; one outlet says both parents died; the infant is critical (BBC, Guardian). ISF still due early 2027.
+- Confirmed: Israel's cabinet approved a pilot ISF entry to disarm Hamas (11/29). ISF commander Jeffers: first 500 troops early 2027, hub near Kerem Shalom; Morocco, Kosovo, Albania pledged troops (12/3). 12/6 IDF, Netanyahu and Katz say Israel struck Sabih (BBC, France 24, Haaretz). 12/10 Pillay's Nobel speech (Al Jazeera, France 24). Social Development Ministry: nearly 56,700 families affected, 1,033 shelters damaged (Anadolu).
+- Claims still open: The nine and ten dead are press and medics' accounts. Parents' fate in the caesarean case differs by outlet. Sabih's death is an Israeli claim; Hamas has not answered. Storm counts are Gaza authorities' and use different measures; do not add. Two MSF staff killed 11/27 were watchmen (MSF) or Hamas (IDF, no evidence). Meningitis warning (12/3) is not an outbreak. Nadler called Gaza actions genocide, then walked it back. Four killed when rain brought down buildings (Al Jazeera); a baby died of cold (Haaretz).
+- Settled since: "500 troops within 60 days" and "early 2027" are the same ISF plan. The 12/5 "103,000 tents" and 12/8 "100,000+" are the same count. Pillay led the UN inquiry that called the war genocide; Israel rejects it; both are on record.
+- Watch for: Hamas's answer; first ISF troops; disarmament; Eisenkot's Gaza policy; Lapid's Egypt talks on the Gaza plan.
+
+## [hormuz] Strait of Hormuz: tanker blasts, mine claims, US blockade (since 3/1; last seen 12/13)
+- Now: IRGC says a "violating" supertanker carrying over 2M barrels exploded after hitting naval mines south of the strait; engine room damaged, vessel abandoned (Xinhua, 12/12). No ship named, no outside confirmation of a mine. Earlier IRGC claims: two tankers on mines 12/11. Qatar's UN letters name the Umm Slal and blame Iran; Iran disputes. Brent $84.77, lowest close since August.
+- Confirmed: JMIC: 203 incidents since 3/1 (11/30). UKMTO notices say "unknown projectile," never "mine," never a ship name (11/3-11/25). CENTCOM: main lanes clear of mines (11/29). 12/4 F-16 down, pilot rescued by drone boat [AP citing US official; Trump]. 12/5 Indian tanker MT Desh Viraat hit by an unknown projectile at Fujairah; 33 crew safe (India's ports minister). Reuters via Energy News 12/7: six tanker attacks off the UAE in about 48 hours; Hormuz departures about half of prewar. 12/9 Qatar sent identical letters to the UN Secretary-General and Security Council president blaming Iran for the attack on the Umm Slal, calling it a "hostile act" [Anadolu].
+- Claims still open: US friendly-fire cause for the F-16 (press, statement unseen); Iran mocks it (12/7). IRGC: five "illegal" tankers burned (12/5-6), three more after mines (12/8), two more (12/10), two more mine hits (12/11), a supertanker (12/12); no ship named, no outside confirmation of any mine. Iran's responsibility for the Umm Slal (Qatar yes; Iran disputes). Qatar LNG at about two-thirds of prewar (Kpler via Bloomberg).
+- Settled since: Iran's 12/5 "air defenses" story changed to friendly fire 12/6; both are Iranian claims. "Hormuz is closed" (11/9-10) is not literally true: escorts restored flow near prewar (NPR, 11/18). Al Jazeera's "about 150 attacks" and JMIC's 203 are different counts. "Qatar says an LNG tanker was attacked, no ship named" (12/9) now has a ship name from Qatar's own letters (12/9).
+- Watch for: a named ship or insurer confirming a blast or mine; a UKMTO notice saying "mine"; US statement on the F-16; Security Council reaction to Qatar.
+
 <!-- moved 12/12/2026 by update_ledger.py -->
 
 ## [huang] Jensen Huang and Nvidia: affair, resignation, return, hearings (since 11/6; last seen 12/11)
@@ -18,13 +48,6 @@ Newest moves at the top.
 - Claims still open: Reuters (four sources): BOJ plans 1.5% on 12/17-18 (not announced; Reuters poll agrees, then 2% by end-2027). BoE: UBS forecasts a hike to 4.25%; Pill said rates must rise. Reuters poll: ECB to 2.75% on 12/17 (poll teaser only). Trump's emails to Fed governors (AP report).
 - Settled since: RBA "expected to hold" (12/7) became a decision (12/8). The December Fed hike was a forecast until the statement; CONFIRMED 12/9 (12-0). November CPI, a forecast, printed 3.7% (12/10).
 - Watch for: BoE and ECB 12/17; BOJ 12/17-18; Trump's reaction; December CPI.
-
-## [outbreaks] Outbreaks: Ebola in Congo, measles, flu (since 11/1; last seen 12/12)
-- Now: Congo government data published 12/10 (UN News): 13,037 confirmed, 6,495 deaths; 80+ new cases in 24 hours; not declared over. CDC revised measles to 7,800+ cases and 17 deaths after adopting the state epidemiologists' definition (AP). A 30-day CDC order suspends entry for covered travelers recently in Congo, Uganda or South Sudan. Nigeria declared Ebola-free 12/7. Two suspected Nipah cases in Telangana (reports).
-- Confirmed: CDC (as of 12/2): 12,581 cases, 6,213 deaths; Congo 12,550 and 6,209 (WHO), active in 44-45 of 69 zones. Kenya 9 and 2; Uganda 20; France 1. CDC bars entry for non-citizens recently in Congo, Uganda or South Sudan (11/10). PAHO: US lost measles elimination status (11/17). Africa CDC: Kenya earliest 12/23; CFR 49.3%. CDC flu estimate: 6.4m illnesses, 4,800 deaths. 12/10 ECDC: 12,956 confirmed, 6,445 deaths, 69 of 178 health zones hit. Congo ministry via Xinhua: 12,888 and 6,416 as of 12/7. 12/10 Congo data via UN News: 13,037 and 6,495. 12/11 CDC measles revision to 17 deaths (AP).
-- Claims still open: Allen County, Indiana, could reach 250-300 cases. Nipah cases unconfirmed.
-- Settled since: Nigeria "could be declared free 12/7" is done (12/7). WSJ's revoked-status report (11/13) was confirmed by PAHO (11/17). Case totals differ by agency and date (CDC 12/2, ministry 12/7, ECDC 12/9, Congo 12/10); not rival outbreaks. The measles death count "12 federal vs 17 state" settled 12/11: CDC adopted the state definition, 17 deaths.
-- Watch for: Kenya 12/23; Indiana measles; the 30-day order's end.
 
 <!-- moved 12/11/2026 by update_ledger.py -->
 

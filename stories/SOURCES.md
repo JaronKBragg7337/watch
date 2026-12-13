@@ -5,6 +5,49 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/13/2026 (claude-sonnet-5-5)
+- [g20] Xi left Beijing for Miami; in US 12/13-16 -> kimi/2026-12-13.md
+- [g20] Summit 12/14-15 at Trump National Doral; Putin by Zoom, Lavrov attends; Vance "era of globalism is over" -> claude/2026-12-13.md
+- [g20] Trump expected to sign Vietnam deal and meet Xi (expected only) -> claude/2026-12-13.md
+- [ukraine-strikes] 12/12-13 night: 105 drones, 80 down, hits at 18 -> grok/2026-12-13.md
+- [ukraine-strikes] Bus strikes toll 27 dead, 50 hurt (State Emergency Service via Pravda) -> grok/2026-12-13.md
+- [ukraine-strikes] Russia says it hit three cargo ships (claim) -> deepseek/2026-12-13.md
+- [peace-talks] Trump: Putin "will stop"; urged Zelensky to go to Moscow; swap 3,404 still not shown carried out -> claude/2026-12-13.md
+- [serbia-blast] 11 dead, about 1,700 injured, 3 days mourning, 41 children hospitalised, Gašić no sabotage ruled out -> grok/2026-12-13.md
+- [cyber-wave] UKAEA cyber incident; Time: 17 state systems; Wizz Air and LOT breaches -> codex/2026-12-13.md
+- [cyber-wave] Texas site offline, Woolworths still down, Albanese seeks AI-firm assurances -> perplexity/2026-12-13.md
+- [iran-war] IRGC supertanker mine claim; 59th MQ-9 claim; air defences rebuilt -> kimi/2026-12-13.md
+- [iran-war] Iran closed offices second Saturday; Iraq denies S-400 plan -> codex/2026-12-13.md
+- [israel-gov] Highway blockade, 30 arrested, Netanyahu "just getting started"; Prosor named -> claude/2026-12-13.md
+- [markets] Brent $84.77, WTI $77.20, Broadcom +8.7%, S&P -3.2% on week -> perplexity/2026-12-13.md
+- [markets] TAIEX -10.13% on week to 36,814.39 -> kimi/2026-12-13.md
+- [milwaukee-mosque] Victim David Alston, volunteer guard; Jake Lang among six detained -> codex/2026-12-13.md
+- [outbreaks] 13,105 confirmed, 6,545 deaths per tracker summary of 12/10 bulletin -> grok/2026-12-13.md
+- [liang] Marches for Liang Jie Cai; 15-year-old held -> claude/2026-12-13.md
+- [belgium] De Wever resigned; king accepted; caretaker -> grok/2026-12-13.md
+- [funding] Trump signed H.R. 1520 12/12 -> codex/2026-12-13.md
+- [houthis] 55 killed claim; oil-site strike claims; Aden Coast Guard HQ hit -> claude/2026-12-13.md
+- [gaza] Nine killed; caesarean baby -> perplexity/2026-12-13.md
+- [hormuz] Supertanker with 2M+ barrels exploded on mines (IRGC claim) -> kimi/2026-12-13.md
+
+Changes:
+- New story [g20]: Miami summit 12/14-15, Xi arriving, Putin by Zoom.
+- New story [liang]: Brooklyn subway beating death, marches, teen in custody.
+- New story [belgium]: government collapse, caretaker status.
+- Unarchived [outbreaks] with full history; added 13,105/6,545 tracker figures as a claim.
+- [funding] settled: Trump signed H.R. 1520 on 12/12. Archived (done; also to cut size).
+- Archived [houthis], [gaza] and [hormuz] whole (least live, to get under the size limit); each updated with 12/13 facts first. The IRGC supertanker claim is now also in [iran-war].
+- [rates] stays in the archive. ECB, BoE and BOJ hike expectations and the UK 3.7% inflation are in [markets] instead, because there was no room for a full unarchive.
+- [ukraine-strikes] night count 12/12-13 added; bus toll settled at 27 dead, 50 hurt as one combined toll.
+- [serbia-blast] toll set at 11 dead and about 1,700 injured; mourning and sabotage statement added.
+- [milwaukee-mosque] victim named (David Alston); activist detentions added.
+- [cyber-wave] UKAEA incident, Wizz Air and LOT breaches, 17 vs nine states added.
+- [israel-gov] highway protests, Netanyahu's words and the Prosor pick added.
+- [markets] Friday closes, Taiwan's weekly drop and next week's rate expectations added.
+- [peace-talks] Trump's "will stop" claim and the unchanged truce and swap status added.
+- Ledger cut to 13 stories to fit the size limit. Confirmed lines of kept stories are unchanged except for additions.
+
+
 ## Update 12/12/2026 (claude-sonnet-5-5)
 - [funding] Senate passed H.R. 1520, 82-14, through 3/19/2027, sent to Trump; House farm bill 376-43 -> codex/2026-12-12.md
 - [peace-talks] Trump says Putin agreed to truces 12/31-1/2 and 1/6-8; Ushakov, Zelensky accounts; swap 3,404 -> grok/2026-12-12.md
