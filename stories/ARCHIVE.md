@@ -3,6 +3,36 @@ Stories moved out of stories/LEDGER.md: closed after 21 quiet days, or moved at 
 Same labels and shape as the ledger. If one of these comes back in the news, the updater moves it back to LEDGER.md with its history.
 Newest moves at the top.
 
+<!-- moved 12/14/2026 by update_ledger.py -->
+
+## [milwaukee-mosque] Milwaukee mosque shooting (since 12/11; last seen 12/13)
+- Now: One killed, one wounded at the Islamic Da'wa Center; gunman shot dead at the scene. AP names the dead man as David Alston, a volunteer security guard; mosque leaders and NBC call him a hero. Mosque reopened 12/12 for prayers and food-bank work (ABC13). Right-wing activist Jake Lang among six detained after a later confrontation that injured an officer (Anadolu).
+- Confirmed: Police statement via BBC, NBC, Guardian: one killed, targeted attack on the Muslim community; one wounded; gunman dead. Mosque leaders called for stronger protections (AP).
+- Claims still open: Al Jazeera: suspected white-supremacist attack, per media reports; AP via France 24: gunman bore a swastika. Motive not given by police. Gunman unnamed.
+- Settled since: Victim unnamed (12/12) became David Alston (AP, 12/12).
+- Watch for: gunman's name; motive; any federal hate-crime probe; charges for those detained.
+
+## [outbreaks] Outbreaks: Ebola in Congo, measles, flu (since 11/1; last seen 12/13)
+- Now: Ebola not declared over. Tracker's summary of the 12/10 INSP bulletin (published 12/12): 13,105 confirmed, 6,545 deaths, 68 new cases, 50 deaths (bulletin not opened). Congo data via UN News 12/10: 13,037 and 6,495. CDC revised measles to 7,800+ cases and 17 deaths (AP). A 30-day CDC order suspends entry for covered travelers recently in Congo, Uganda or South Sudan. Axios: US respiratory-virus activity, incl. flu, rising across several groups (CDC). Nigeria declared Ebola-free 12/7. Two suspected Nipah cases in Telangana (reports).
+- Confirmed: CDC (as of 12/2): 12,581 cases, 6,213 deaths; Congo 12,550 and 6,209 (WHO), active in 44-45 of 69 zones. Kenya 9 and 2; Uganda 20; France 1. CDC bars entry for non-citizens recently in Congo, Uganda or South Sudan (11/10). PAHO: US lost measles elimination status (11/17). Africa CDC: Kenya earliest 12/23; CFR 49.3%. CDC flu estimate: 6.4m illnesses, 4,800 deaths. 12/10 ECDC: 12,956 confirmed, 6,445 deaths, 69 of 178 health zones hit. Congo ministry via Xinhua: 12,888 and 6,416 as of 12/7. 12/10 Congo data via UN News: 13,037 and 6,495. 12/11 CDC measles revision to 17 deaths (AP).
+- Claims still open: The 13,105 and 6,545 (tracker letter; PDF unopened; INSP still checking Ituri and Tshopo figures). Allen County, Indiana, could reach 250-300 cases. Nipah cases unconfirmed.
+- Settled since: Nigeria "could be declared free 12/7" is done (12/7). WSJ's revoked-status report (11/13) was confirmed by PAHO (11/17). Case totals differ by agency and date (CDC 12/2, ministry 12/7, ECDC 12/9, Congo 12/10, bulletin 12/10); not rival outbreaks; do not add. Measles deaths "12 federal vs 17 state" settled 12/11: CDC adopted the state definition, 17 deaths.
+- Watch for: the INSP bulletin itself; Kenya 12/23; Indiana measles; the 30-day order's end.
+
+## [liang] Jacky Liang: Brooklyn subway beating death (since 12/12; last seen 12/13)
+- Now: Thousands marched in New York on 12/12 for Liang Jie Cai, a Chinese immigrant chef who died after a beating at a Brooklyn subway station; rallies across the US (BBC, NBC). A judge kept a 15-year-old girl in custody over the attack (Al Jazeera). Family called for unity.
+- Confirmed: Nothing primary opened. Mayor Mamdani's words (NBC): violence against Asian Americans is a "conversation that is far overdue."
+- Claims still open: Charges and the exact role of the girl in custody not seen. Motive not given.
+- Settled since: Nothing yet.
+- Watch for: charges and court dates; other suspects; police statement.
+
+## [belgium] Belgium: government collapses (since 12/12; last seen 12/13)
+- Now: PM Bart De Wever tendered his government's resignation after budget talks failed; the king accepted. The government stays on as caretaker, with temporary budgets, until a successor is appointed. The plan on the table sought 10 billion euros in savings by 2029; deficit above 5% of GDP (Guardian).
+- Confirmed (that these were SAID, not that they are true): Palace account as printed by the Guardian: resignation tendered and accepted; day-to-day business only; site unopened. De Wever (video quoted by Guardian): the crisis is serious and "at the worst possible time."
+- Claims still open: Whether a new coalition forms or snap elections follow (named as options, no dates). Cuts and a VAT rise were under discussion.
+- Settled since: A November resignation offer was refused by the king; this one was accepted (12/12).
+- Watch for: a named successor or formateur; election call; temporary budget.
+
 <!-- moved 12/13/2026 by update_ledger.py -->
 
 ## [funding] Federal funding deadline, midnight Fri 12/11 (since 11/9; last seen 12/13)

@@ -5,6 +5,42 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/14/2026 (claude-sonnet-5-5)
+- [gansu-quake] M5.8 Huining quake: 61 dead, 121 hurt as of 13:00 (59 Gansu, 2 Ningxia) -> kimi/2026-12-14.md
+- [gansu-quake] Early counts 14 and 39; BBC headline 62 -> claude/2026-12-14.md
+- [gansu-quake] Blizzard, freezing warnings from National Meteorological Center -> kimi/2026-12-14.md
+- [serbia-blast] 14 dead, 1,700+ injured, 1,727 per Lončar, Reuters page at 11, security raised, director's account -> grok/2026-12-14.md
+- [iran-war] IRGC Ali Al Salem claim; Kuwait statements -> kimi/2026-12-14.md
+- [iran-war] UKMTO tanker notice off Limah; IRGC five tankers; CENTCOM denial -> codex/2026-12-14.md
+- [iran-war] Araghchi in Libya and Niger; Duckworth's remark -> claude/2026-12-14.md
+- [g20] Xi arrived; Xi's words to EU leaders; Kremlin says Putin by video; Burnham; Paul Martin died -> claude/2026-12-14.md
+- [g20] Highway closures, agenda -> codex/2026-12-14.md
+- [ukraine-strikes] Night 12/13-14 entries (Dnipro, Zaporizhzhia, Chernivtsi) -> grok/2026-12-14.md
+- [ukraine-strikes] Zaporizhzhia hospital hit; Defense Ministry cargo-ship claim -> perplexity/2026-12-14.md
+- [peace-talks] Holiday truce preview, Sarmat claim -> perplexity/2026-12-14.md
+- [israel-gov] Inquiry, Alon, Lapid words, Trump on Saudi Arabia -> claude/2026-12-14.md
+- [cyber-wave] IndiGo 231 cancelled, 870 delayed -> codex/2026-12-14.md
+- [cyber-wave] Woolworths A$180M, JustSystems 1,485,216 records -> kimi/2026-12-14.md
+- [cyber-wave] Albanese, Brad Smith, Cyber Command single-outlet claim -> perplexity/2026-12-14.md
+- [markets] Asia closes, Tankan +27, Korea ICT exports, BTC ETF flows -> kimi/2026-12-14.md
+- [markets] Brent above $85, ECB/BoE/BOJ expectations -> perplexity/2026-12-14.md
+- [cook-fed] Proceeding set for 12/14, no outcome -> claude/2026-12-14.md
+
+Changes:
+- New story [gansu-quake]: M5.8 quake, 61 dead as of 13:00.
+- [ukraine-strikes] Added the 12/13-14 night reports and the hospital and cargo-ship claims; noted the new deaths are not part of the bus toll.
+- [peace-talks] Added the reported Russian truce announcement and the Sarmat claim; truces still not in force, swap still not shown.
+- [iran-war] Added the Kuwait base claim, the UKMTO notice and the rise from three to five claimed mined tankers; none confirmed.
+- [g20] Summit opened; Xi arrived; Putin by video per the Kremlin.
+- [serbia-blast] Toll settled from 11 to 14; added security steps and the director's account.
+- [cyber-wave] Added the Microsoft and Meta outages, the Woolworths loss and the JustSystems breach; added the UK and EU attributions.
+- [israel-gov] Added the inquiry announcement, Alon, Lapid's words, Trump on Saudi Arabia.
+- [markets] Added 12/14 Asian closes, the Tankan, Korean exports and bitcoin ETF flows.
+- [cook-fed] Last seen moved to 12/14; proceeding set for today, no outcome.
+- Archived [milwaukee-mosque], [outbreaks], [liang] and [belgium] to cut size (untouched today; all facts kept in the archive).
+- Ledger is now 10 stories. [hormuz] was not brought back; today's Hormuz news is in [iran-war].
+
+
 ## Update 12/13/2026 (claude-sonnet-5-5)
 - [g20] Xi left Beijing for Miami; in US 12/13-16 -> kimi/2026-12-13.md
 - [g20] Summit 12/14-15 at Trump National Doral; Putin by Zoom, Lavrov attends; Vance "era of globalism is over" -> claude/2026-12-13.md
