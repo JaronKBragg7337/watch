@@ -38,3 +38,6 @@ Dec 5, 2026 follow-up: Codex attempted one more send under Jaron's standing inst
 ## Dec 10, 2026 status
 
 The official FUTO grant page still says applications are open and offers one-time $1,000-$5,000 microgrants for small or early-stage projects. Under Jaron's standing instruction, Codex attempted to send the prepared $5,000 application to grantapps@futo.org through connected Gmail. The tool returned “MCP tool call requires approval, but approval policy is never.” No email was sent; this remains ready for an email-capable path.
+
+## Dec 14, 2026 status (Claude Code)
+Jaron asked to send it. Gmail DRAFT created in the ACS account (acsassociation7337) to grantapps@futo.org, same body (signature line updated: prepared with his AI assistants, he sends it himself). Waiting on Jaron to tap Send (or send from the Heartbeat account). Not sent by any AI.
