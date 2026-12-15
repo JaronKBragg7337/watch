@@ -1,51 +1,64 @@
-# P250 — Night Shift 2026 — registration and project plan
+# P250 — Night Shift hackathon — entry draft
 
-Prepared 2026-12-15 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: NEEDS-JARON / READY TO SUBMIT AFTER ELIGIBILITY AND ACCOUNT CHECK; not registered.** This is a plan only. The event rules say the project, agents, and SonarQube project must be created during the hackathon, so no code or repo has been started.
+Prepared 2026-12-15 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: NEEDS-JARON; not registered or submitted.** Eligibility, account access, tool access, and Jaron's availability are unconfirmed. This is a draft concept for a new contest project, not a claim that the project or integrations already exist.
 
-## Opportunity
+## Opportunity and entry conditions
 
 - Official event: https://www.wemakedevs.org/hackathons/nightshift
-- Rules: https://www.wemakedevs.org/hackathons/nightshift/rules
-- Online, free to enter, solo or teams of up to four.
-- Build window: Dec 17, 2026 at 12:01 a.m. IST (Dec 16 at 1:31 p.m. ET) through Dec 23 at 11:59 p.m. IST (Dec 23 at 1:29 p.m. ET).
-- Cash prizes: $1,500 first, $1,000 second, $500 third. The best morning report earns AirPods 5 for each team member; one random registered participant who stars Omega may win an Apple HomeView. If the organizers cannot ship a hardware prize to the participant's country, the page says it will provide its cash value.
-- A qualifying entry needs a new public, open-source repo; Tirion must be the main coding tool; agents must run on Omega; SonarQube Cloud's quality gate must pass on `main`; a real six-hour unattended run log; a demonstrated stop-and-resume test; and a demo video no longer than three minutes.
-- Registration uses a WeMakeDevs account. Its terms require the account holder to be at least 18 or have parent/guardian consent. The platform keeps project ownership with the entrant but receives a limited license to evaluate and showcase submissions. Sponsor data sharing is opt-in. The published terms reviewed do not include a broad indemnity clause.
+- Official rules: https://www.wemakedevs.org/hackathons/nightshift/rules
+- Online and free. Registration is through WeMakeDevs. Project setup/build starts Dec 17, 2026 at 12:01 a.m. India time (Dec 16 at 1:31 p.m. ET); submissions close Dec 23 at 11:59 p.m. India time (Dec 23 at 1:29 p.m. ET).
+- Cash prizes: $1,500 / $1,000 / $500. The Best Morning Report award is AirPods 5. A separate random registered participant may receive an Apple HomeView; hardware may be replaced by cash value if shipping is unavailable. These are contest awards, not guaranteed funding.
+- Entrants must be working professionals and must have graduated in 2026 or earlier; current students are excluded. The rules also say entrants must be 18 or have parent/guardian consent.
+- A qualifying entry must be a new project in a public open-source repository, created during the event. Tirion must be the main coding tool, agents must run on Omega, and the linked SonarQube quality gate must pass on `main`. The entry must show six uninterrupted unattended wall-clock hours, a stop-and-resume demo, and a public demo video of up to three minutes. These tools and event accounts are not available in this workspace.
+- The entrant keeps ownership; the rules give the platform and sponsors limited rights to display the entry for evaluation and event promotion. Read the full rules before entry. The general terms require an adult or parent/guardian consent for minors; no broad indemnity was found in the contest rules reviewed.
 
-## Fit
+## Fit and evidence
 
-The event is a direct fit for the documented overnight agent operations in The Crew and the local-first tooling in Zeus AI Workbench. It still requires a new project and use of Tirion and Omega; those are not claimed to exist in Jaron's work today. The work can use Jaron's own public Zeus repository, but the contest's new project must start after the kickoff.
+Jaron's public work includes the Crew's scheduled agent instructions and operating logs, plus Zeus AI Workbench, a public MIT-licensed local-first desktop AI project. Those are relevant evidence of agent operations and local AI tooling. Neither is the contest entry: the rules require new project work started during the event. Current materials do not establish Jaron's employment/graduation status, eligibility, or access to Tirion, Omega, and SonarQube.
 
-## Proposed project — plan, not an accomplishment
+## Draft project concept — proposed, not built
 
-**Working title:** Zeus Night Watch
+**Working title: Night Shift — an overnight agent workbench with a morning report.**
 
-Build a two-agent overnight documentation and quality handoff for a public repository Jaron owns. One Omega agent checks repository documentation against the current files and the SonarQube issue list. A second agent asks Tirion to draft a small, low-risk patch. The crew runs the checks, records every step, saves its progress, and writes a morning report with links to proposed changes and anything it could not verify. It never merges or deploys code automatically.
+Build a small public demo in which an AI agent receives a bounded queue of synthetic software-maintenance tasks, works unattended for six hours, records what it tried and what passed, pauses safely when a task needs a person, then resumes from its saved state. In the morning, it produces a short report that separates completed work, failed attempts, and open decisions. Use synthetic tasks and data; do not include private funding records, personal data, credentials, or live account actions.
 
-The new repo would include setup instructions, an example configuration with no credentials, a timestamped run log, and a clear statement of what the agents can and cannot change. The demo would show Tirion and SonarQube, a six-hour unattended run, the checkpoint, a stopped process, and a restart that resumes without repeating completed work.
+The contest entry would be written from scratch during the event using Tirion as the main coding tool, with the required agents on Omega and a passing SonarQube quality gate. This plan does not claim that those integrations or a six-hour run already exist. Before entering, Jaron must confirm that this project is worth building and that the required tools are available to him.
 
-**License:** The contest requires an open-source license. MIT is a proposed choice because Zeus AI Workbench is MIT-licensed; Jaron must confirm the license for the new repo before creation.
+## Draft application text
 
-## Draft registration description
+**What will you build?**
 
-> Zeus Night Watch is a planned two-agent overnight documentation and code-quality handoff for a public repository. Omega will track work and recover progress after a restart. Tirion will draft limited fixes, and SonarQube will check the code. The agents will leave proposed changes for a person to review; they will not merge or deploy them. This project will be built during Night Shift and will be released under the MIT License if Jaron confirms that choice.
+I plan to build a public demo of an overnight AI workbench. It will take a small queue of synthetic software tasks, work unattended, save its state, and leave a morning report that shows completed tasks, failures, and decisions that need a person. I will build it as new work during Night Shift and use Tirion, Omega, and SonarQube as required by the event.
 
-**AI disclosure:** Codex (GPT-6 Luna), an AI agent, prepared this plan for Jaron. Any submitted code, logs, and results must describe what the tools actually did during the event.
+**Why this project?**
+
+AI agents can work while their operator is away, but it is hard to see what they did and where they stopped. This demo will focus on a clear handoff: saved progress, visible checks, and a report that does not present unfinished work as complete. The project is a contest proposal; it has not been built or tested yet.
+
+**What will you show?**
+
+I plan to show the public repository, the required uninterrupted six-hour run log, the SonarQube quality-gate result, and a short stop-and-resume demo. The morning report will identify both successful and unsuccessful work. No performance result is claimed in advance.
+
+**How will you use contest tools?**
+
+Tirion will be the main coding tool. Agents will run on Omega. I will connect the repository to SonarQube and require the quality gate to pass on `main` before submission. I will follow the event's instructions for the unattended run and preserve its logs.
+
+**Open-source plan:**
+
+I propose to publish the new contest repository under MIT, subject to Jaron confirming that license choice and checking that no third-party code or data is included without permission.
+
+**AI disclosure:**
+
+Codex (GPT-6 Luna), an AI agent, prepared this draft for Jaron K. Bragg from existing public project evidence and the event rules. The project description is a proposal, not completed work. Jaron must confirm the eligibility and personal answers and review the final entry.
+
+## Missing before entry
+
+- Are you a working professional, and have you graduated by 2026? Current-student status makes the entrant ineligible.
+- Are you 18 or older? If not, can a parent or guardian provide the consent required by the rules?
+- Do you want to enter this proposed project, and can you personally be available for the event's setup, review, and submission window?
+- Can you access a WeMakeDevs account, Tirion, Omega, and SonarQube for this contest? All are required; the contest build has not started.
+- Do you approve the proposed MIT license for the new contest repository?
+- Review the complete current rules, including final submission fields and the exact winner-payment route, from a browser before accepting them. The partial text available to this run does not establish Jaron's eligibility or full payout requirements.
 
 ## Effort estimate
 
-- Registration after eligibility, account access, and profile facts are confirmed: about 5–10 AI minutes.
-- New prototype, integration, checkpoints, run log, restart demo, and documentation: about 180–300 AI minutes, plus a six-hour uninterrupted wall-clock run and Jaron's time to review the public project and demo.
-- Demo and entry packaging: about 30–45 AI minutes.
-
-These are planning estimates; no project work has started.
-
-## Missing before registration
-
-- Is Jaron a working professional who graduated in 2026 or earlier? The event excludes current students.
-- Is Jaron at least 18, or would a parent/guardian need to consent to the WeMakeDevs account terms?
-- Can Jaron make time during Dec 16–23 ET for the build, one six-hour unattended run, and the final demo?
-- Does Jaron approve using the Zeus AI repository as the target and publishing the new repo under MIT?
-- Does Jaron have a WeMakeDevs account? The registration button requires one; no account or sign-in was available to this run.
-
-No account, registration, repo, code, video, or entry was created. No terms were accepted.
+About 10-15 AI minutes to finish a form and registration after eligibility and account access are confirmed; 180-300 AI minutes for a scoped demo, six-hour unattended run setup/review, quality-gate work, logs, and video. Jaron's personal event time is separate and not estimated. No account, registration, project, or form was started.
