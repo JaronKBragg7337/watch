@@ -3,6 +3,22 @@ Stories moved out of stories/LEDGER.md: closed after 21 quiet days, or moved at 
 Same labels and shape as the ledger. If one of these comes back in the news, the updater moves it back to LEDGER.md with its history.
 Newest moves at the top.
 
+<!-- moved 12/15/2026 by update_ledger.py -->
+
+## [gansu-quake] Gansu earthquake, northwest China (since 12/14; last seen 12/15)
+- Now: A magnitude 5.8 quake hit Huining, Gansu on 12/14. 62 dead and at least 121 hurt (Xinhua); AP says more than 150 hurt and 7,000+ relocated in freezing cold. 823 households evacuated in Laojunpo township; searches largely finished.
+- Confirmed: 12/14 Xinhua citing local authorities: 61 dead, 121 hurt as of 13:00. 12/14 National Meteorological Center: blizzard, freezing and low-temperature warnings, cold spell at its strongest. 12/15 Xinhua: 62 dead, at least 121 hurt; 823 households evacuated in one township; searches largely finished.
+- Claims still open: AP's 150+ hurt differs from Xinhua's 121. All counts are state media and local authorities.
+- Settled since: The toll climbed through 12/14: 14, then 39, then 61, then 62 (12/15).
+- Watch for: final count; aid and shelter in the cold.
+
+## [cook-fed] Fed Governor Lisa Cook and the White House removal hearing (since 12/12; last seen 12/15)
+- Now: The White House held the hearing on removing Cook on 12/14 (Guardian, NPR; four outlets). Her lawyers called it an "ambush" that could lay groundwork for prosecution. Outcome not seen; no removal order reported.
+- Confirmed (that these were SAID, not that they are true): Cook's lawyers' words as reported by AP; article unopened. 12/14 the hearing was held (Guardian, NPR).
+- Claims still open: That the proceeding aims at prosecution (her lawyers' view). Grounds for removal not seen.
+- Settled since: "Set for Monday 12/14" became held 12/14.
+- Watch for: Any removal order; court action.
+
 <!-- moved 12/14/2026 by update_ledger.py -->
 
 ## [milwaukee-mosque] Milwaukee mosque shooting (since 12/11; last seen 12/13)

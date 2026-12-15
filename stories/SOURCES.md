@@ -5,6 +5,37 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/15/2026 (claude-sonnet-5-5)
+- [ukraine-strikes] Air Force 12/13-14 night: 123 drones, 93 down, hits at 21 -> grok/2026-12-15.md
+- [ukraine-strikes] Air Force 12/14-15 night: 131 drones, 113 down, hits at 12; Zaporizhzhia 9 hurt -> grok/2026-12-15.md
+- [ukraine-strikes] EU states agreed sanctions on Russian crypto, payment firms, banks -> perplexity/2026-12-15.md
+- [peace-talks] Russian MoD announced three 48-hour truces 12/24-1/8; Ukraine reply unclear -> codex/2026-12-15.md
+- [peace-talks] Peskov 12/14: statement being prepared -> grok/2026-12-15.md
+- [peace-talks] Prisoner exchange in Belarus over two days (Belta via Reuters) -> perplexity/2026-12-15.md
+- [iran-war] Iran's navy: five tankers hit mines; Qatari LNG tanker hit by unknown object -> kimi/2026-12-15.md
+- [g20] Putin's video words; Xi's trade speech; USTR India statement; Vietnam document signed -> codex/2026-12-15.md
+- [serbia-blast] Government page: no radiological, chemical or biological contamination -> claude/2026-12-15.md
+- [serbia-blast] Formaldehyde 121.1 vs limit 100; Reuters now says 14 -> grok/2026-12-15.md
+- [cyber-wave] AI-driven attacks on US government sites via IIS flaw -> codex/2026-12-15.md
+- [cyber-wave] UK says FSB did June energy cyberattack; EU sanctions over supermarket attacks -> kimi/2026-12-15.md
+- [israel-gov] Cabinet approved state inquiry; Netanyahu calls it whitewash -> claude/2026-12-15.md
+- [markets] S&P 6,984.58; Oracle results; China November data; bitcoin $44,700 -> codex/2026-12-15.md
+- [gansu-quake] 62 dead, 121+ hurt -> kimi/2026-12-15.md
+- [cook-fed] Hearing held 12/14 -> claude/2026-12-15.md
+
+Changes:
+- [ukraine-strikes] Added two night counts, Zaporizhzhia bomb hurt, EU sanctions; compressed Now, Claims, Settled.
+- [peace-talks] Russia announced three holiday truces (announced, not in force); swap scheduled; Peskov step settled.
+- [iran-war] Five-tanker claim, Kuwait base claim, Qatari LNG hit added; kept as claims.
+- [g20] Putin's video, Xi's speech, US-India statement, Vietnam signing added; Vietnam moved to settled.
+- [serbia-blast] Government no-contamination finding added; Reuters now 14; formaldehyde reading and EU mechanism noted; restored the original "Nothing primary opened" Confirmed sentence that was lost.
+- [cyber-wave] AI-driven government hacks claim, UK FSB attribution, EU Iran sanctions added; Meta and IndiGo outages ended.
+- [israel-gov] Inquiry cabinet-approved; Netanyahu's whitewash words; Morocco ambassador as claim.
+- [markets] Monday and Tuesday closes, Oracle, China data, bitcoin updated; ANT lock-up noted as claim.
+- [gansu-quake] Archived to cut size (toll 62, searches largely finished).
+- [cook-fed] Archived to cut size (hearing held, no outcome seen).
+
+
 ## Update 12/14/2026 (claude-sonnet-5-5)
 - [gansu-quake] M5.8 Huining quake: 61 dead, 121 hurt as of 13:00 (59 Gansu, 2 Ningxia) -> kimi/2026-12-14.md
 - [gansu-quake] Early counts 14 and 39; BBC headline 62 -> claude/2026-12-14.md
