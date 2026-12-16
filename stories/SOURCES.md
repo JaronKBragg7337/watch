@@ -5,6 +5,42 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/16/2026 (claude-sonnet-5-5)
+- [ukraine-strikes] 12/15 Kyiv missile strike: 7 killed, 10 hurt incl. 4 children (Klitschko via Meduza); NV body at least 5 dead, 12 hurt -> grok/2026-12-16.md
+- [ukraine-strikes] 12/16 Kropyvnytskyi: 2 dead per State Emergency Service via NV -> grok/2026-12-16.md
+- [ukraine-strikes] Kyiv strike 7 dead, 12 hurt incl. 4 children (France 24, Al Jazeera) -> claude/2026-12-16.md
+- [peace-talks] Swap stage one, 500 each, done in Belarus (AP) -> codex/2026-12-16.md
+- [peace-talks] Final swap number due Wednesday; more than 3,400 expected; Trump's 1,702 each; Putin questioned Zelensky's legitimacy (Guardian) -> grok/2026-12-16.md
+- [peace-talks] Zelensky ready to step aside if Russia ends war; Trump "gut"; Bloomberg Donbas claim; UK memo inquiry -> claude/2026-12-16.md
+- [iran-war] IRGC two more tankers on mines; US denies; Iran security chief blockade order -> claude/2026-12-16.md
+- [iran-war] Nakilat: LNG carrier Al Kharsaah struck by unidentified object 12/14, crew safe (QNA) -> codex/2026-12-16.md
+- [iran-war] Trump: Iran will not get a nuclear weapon (Anadolu) -> perplexity/2026-12-16.md
+- [markets] 12/15 closes S&P -1.3%, Dow -1.6%, Nasdaq about -0.9% (AP); PPI -0.1% m/m, +5.7% y/y (BLS) -> codex/2026-12-16.md
+- [markets] FTSE 100 -1.4% to 10,604.86; Brent 82.87 late Tuesday; BoE 5-4 expectation -> grok/2026-12-16.md
+- [markets] Hang Seng year low 21,714; Shanghai 3,622.14; Bank Indonesia 6.25% -> kimi/2026-12-16.md
+- [markets] Williams: more tightening probably appropriate; UK CPI 3.6%; Chile hike -> perplexity/2026-12-16.md
+- [markets] Japan November trade deficit ¥1.22T (Japan Customs) -> codex/2026-12-16.md
+- [huang] Trump says he spoke to Xi about Huang; Huang admitted more affairs (sources); Nvidia China pause (Reuters sources) -> claude/2026-12-16.md
+- [huang] Fontana police recovered over $200M of Nvidia chips from two stolen trucks -> grok/2026-12-16-gaps.md
+- [israel-gov] Trump calls Eisenkot "great warrior"; Kallas on reset; Jerusalem arrests; Netanyahu mobilising -> claude/2026-12-16.md
+- [serbia-blast] Guardian: at least 15 dead (14 civilians plus firefighter), 1,700+ seriously hurt, 2.8 seismic, 0.9-1.5 kt estimate; EU president to visit -> grok/2026-12-16.md
+- [g20] Declaration omits Ukraine; Brazil objects; White House "blockbuster" release; Lavrov dinner report -> claude/2026-12-16.md
+- [cyber-wave] Allstate says November outage was an AI-driven cyberattack -> perplexity/2026-12-16.md
+
+Changes:
+- [ukraine-strikes] Added 12/15 Kyiv strike, 12/16 Kropyvnytskyi deaths and today's counts caveats; moved 12/12-13 night figures into Confirmed; trimmed Now.
+- [peace-talks] Swap now stage one done (500 each); added Zelensky step-aside words, Trump gut, Bloomberg and UK memo claims; settled "scheduled" swap.
+- [iran-war] Added two more IRGC mine claims (US denies), Iran's blockade order, Nakilat LNG carrier named, Trump's nuclear line.
+- [markets] Added 12/15 closes, PPI, FTSE, Asia lows, Bank Indonesia, UK CPI, Williams; moved earlier closes from Now into Confirmed.
+- [huang] UNARCHIVED: new admissions report, Trump-Xi remark, Nvidia China pause claim, Fontana chip recovery.
+- [israel-gov] Added Trump on Eisenkot, Kallas, Jerusalem arrests, Netanyahu mobilising.
+- [serbia-blast] Added Guardian's 15 dead incl. firefighter (unreconciled with 14), blast details, EU president visit.
+- [g20] Archived: summit over; updated first with declaration without Ukraine and Brazil's objection (last seen 12/16).
+- [cyber-wave] Archived to make room (size limit); added Allstate statement and weak headline claims.
+- [north-korea] Not brought back: only one archive return allowed; KCNA plenum statement and projectile noted for later.
+- Ledger now 7 stories, under the size limit.
+
+
 ## Update 12/15/2026 (claude-sonnet-5-5)
 - [ukraine-strikes] Air Force 12/13-14 night: 123 drones, 93 down, hits at 21 -> grok/2026-12-15.md
 - [ukraine-strikes] Air Force 12/14-15 night: 131 drones, 113 down, hits at 12; Zaporizhzhia 9 hurt -> grok/2026-12-15.md
