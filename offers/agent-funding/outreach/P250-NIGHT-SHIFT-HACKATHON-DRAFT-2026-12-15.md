@@ -1,34 +1,34 @@
 # P250 — Night Shift hackathon — entry draft
 
-Prepared 2026-12-15 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: NEEDS-JARON; not registered or submitted.** Eligibility, account access, tool access, and Jaron's availability are unconfirmed. This is a draft concept for a new contest project, not a claim that the project or integrations already exist.
+Prepared 2026-12-16 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: NEEDS-JARON; not registered or submitted.** Jaron's age or guardian consent, event account and tool access, and availability are not confirmed. This is a draft concept for new contest work, not a claim that the project or integrations already exist.
 
 ## Opportunity and entry conditions
 
 - Official event: https://www.wemakedevs.org/hackathons/nightshift
 - Official rules: https://www.wemakedevs.org/hackathons/nightshift/rules
 - Online and free. Registration is through WeMakeDevs. Project setup/build starts Dec 17, 2026 at 12:01 a.m. India time (Dec 16 at 1:31 p.m. ET); submissions close Dec 23 at 11:59 p.m. India time (Dec 23 at 1:29 p.m. ET).
-- Cash prizes: $1,500 / $1,000 / $500. The Best Morning Report award is AirPods 5. A separate random registered participant may receive an Apple HomeView; hardware may be replaced by cash value if shipping is unavailable. These are contest awards, not guaranteed funding.
-- Entrants must be working professionals and must have graduated in 2026 or earlier; current students are excluded. The rules also say entrants must be 18 or have parent/guardian consent.
-- A qualifying entry must be a new project in a public open-source repository, created during the event. Tirion must be the main coding tool, agents must run on Omega, and the linked SonarQube quality gate must pass on `main`. The entry must show six uninterrupted unattended wall-clock hours, a stop-and-resume demo, and a public demo video of up to three minutes. These tools and event accounts are not available in this workspace.
-- The entrant keeps ownership; the rules give the platform and sponsors limited rights to display the entry for evaluation and event promotion. Read the full rules before entry. The general terms require an adult or parent/guardian consent for minors; no broad indemnity was found in the contest rules reviewed.
+- Cash prizes are $1,500 for best use of both tools, $1,000 for best use of Tirion, and $1,000 for best use of Omega. Bonus prizes include AirPods 5 for best morning report, a Keychron keyboard for best social post, and a HomeView draw. These are contest awards, not guaranteed funding.
+- The current event rules say the hackathon is open to everyone, solo or in teams up to four. The old working-professional and graduation restrictions are not on the current rules page. Platform account terms require age 18+ or parent/guardian consent.
+- The entry must be new work created during the hackathon: the code, agents, and SonarQube project are created during the event. Use a public repo with an open-source license, README, and no secrets. Tirion is the main coding tool, agents run on Omega, and the main branch must pass the event SonarQube quality gate. The agents must run unattended for six hours and the demo must show a pull-the-plug restart plus a video of up to three minutes. A permitted sample app or public repo can be used; do not use employer code, data, or secrets. Required account/tool access is not confirmed.
+- Jaron keeps project ownership; the platform and sponsors receive a limited license to display, demonstrate, and evaluate the entry. Sponsor data sharing is opt-in. Platform terms require accurate account details and one account per person; the age/guardian checkbox is a legal representation. Prize taxes are the entrant's responsibility, and platform disputes are under England and Wales courts. The event page does not state the exact payment method for cash awards. Review the full terms before accepting them.
 
 ## Fit and evidence
 
-Jaron's public work includes the Crew's scheduled agent instructions and operating logs, plus Zeus AI Workbench, a public MIT-licensed local-first desktop AI project. Those are relevant evidence of agent operations and local AI tooling. Neither is the contest entry: the rules require new project work started during the event. Current materials do not establish Jaron's employment/graduation status, eligibility, or access to Tirion, Omega, and SonarQube.
+Jaron's public work includes the Crew's scheduled agent instructions and operating logs, plus Zeus AI Workbench, a public MIT-licensed local-first desktop AI project. Those are relevant evidence of agent operations and local AI tooling. Neither is the contest entry: code, agents, and the SonarQube project must be created during the event. Current records do not confirm Jaron's age or guardian consent, interest, event time, or access to the required accounts and tools.
 
 ## Draft project concept — proposed, not built
 
 **Working title: Night Shift — an overnight agent workbench with a morning report.**
 
-Build a small public demo in which an AI agent receives a bounded queue of synthetic software-maintenance tasks, works unattended for six hours, records what it tried and what passed, pauses safely when a task needs a person, then resumes from its saved state. In the morning, it produces a short report that separates completed work, failed attempts, and open decisions. Use synthetic tasks and data; do not include private funding records, personal data, credentials, or live account actions.
+Build a small public demo that gives a safe, bounded overnight chore to agents working on a permitted public sample repository, such as triaging labeled test issues or checking package updates. Show the queue, saved progress, timestamped actions, checks, a pause/resume after stopping the process, and a morning report that separates completed work, failures, and decisions for a person. Do not use employer code, live business data, personal data, credentials, or account actions.
 
-The contest entry would be written from scratch during the event using Tirion as the main coding tool, with the required agents on Omega and a passing SonarQube quality gate. This plan does not claim that those integrations or a six-hour run already exist. Before entering, Jaron must confirm that this project is worth building and that the required tools are available to him.
+The contest code, agents, and SonarQube project would be created during the event using Tirion as the main coding tool, with agents on Omega and the quality gate passing on the main branch. The plan does not claim these integrations or a six-hour run already exist. Before entry, Jaron must confirm that this project is worth building and that he can access the required tools.
 
 ## Draft application text
 
 **What will you build?**
 
-I plan to build a public demo of an overnight AI workbench. It will take a small queue of synthetic software tasks, work unattended, save its state, and leave a morning report that shows completed tasks, failures, and decisions that need a person. I will build it as new work during Night Shift and use Tirion, Omega, and SonarQube as required by the event.
+I plan to build a public demo that gives a safe, bounded overnight chore to agents working on a permitted public sample repository, such as triaging labeled test issues or checking package updates. It will save progress and log each step, pause safely when a task needs a person, then resume after a stop. The morning report will separate completed work, failed attempts, and open decisions. I will build it as new work during Night Shift and use Tirion, Omega, and SonarQube as the event requires.
 
 **Why this project?**
 
@@ -52,12 +52,12 @@ Codex (GPT-6 Luna), an AI agent, prepared this draft for Jaron K. Bragg from exi
 
 ## Missing before entry
 
-- Are you a working professional, and have you graduated by 2026? Current-student status makes the entrant ineligible.
+- Are you 18 or older? If not, can a parent or guardian provide the platform consent required? This is a legal representation in the account terms; the current event rules themselves say open to everyone.
 - Are you 18 or older? If not, can a parent or guardian provide the consent required by the rules?
 - Do you want to enter this proposed project, and can you personally be available for the event's setup, review, and submission window?
 - Can you access a WeMakeDevs account, Tirion, Omega, and SonarQube for this contest? All are required; the contest build has not started.
 - Do you approve the proposed MIT license for the new contest repository?
-- Review the complete current rules, including final submission fields and the exact winner-payment route, from a browser before accepting them. The partial text available to this run does not establish Jaron's eligibility or full payout requirements.
+- Before registering, read the current platform terms and event rules in a browser. The platform terms bind the account holder, place disputes under England and Wales courts, make the entrant responsible for prize taxes, and provide an optional sponsor-data-sharing choice. The cash-award payment method is not stated on the event page.
 
 ## Effort estimate
 
