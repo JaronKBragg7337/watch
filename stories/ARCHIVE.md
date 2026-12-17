@@ -3,6 +3,22 @@ Stories moved out of stories/LEDGER.md: closed after 21 quiet days, or moved at 
 Same labels and shape as the ledger. If one of these comes back in the news, the updater moves it back to LEDGER.md with its history.
 Newest moves at the top.
 
+<!-- moved 12/17/2026 by update_ledger.py -->
+
+## [israel-gov] Israel: Eisenkot government, Netanyahu out (since 10/27; last seen 12/17)
+- Now: Eisenkot PM since the 12/10 vote (58-50), minority government. 12/16 he condemned "racist events" in Jerusalem after anti-government rioters targeted Arabs and vowed a crackdown; these captures do not tie the rioters to Netanyahu. Guardian: Israel approved new West Bank settlement expansion. Pope Leo, in a call with Herzog, raised Gaza and settler violence. Cabinet approved a state inquiry into the failures before 10/7 (12/14); Netanyahu calls it a political whitewash. Al Jazeera: Netanyahu is mobilising supporters. Trump calls Eisenkot a "great warrior." Kallas: a chance to reset EU ties. Nitzan Alon is national security adviser. Morocco names its first ambassador to Israel.
+- Confirmed: Election 10/27: Netanyahu bloc 53, Eisenkot-side Jewish parties 48, Arab parties 19. Herzog gave Eisenkot the mandate 11/8. 12/5 six Bennett-group MKs joined Yashar. 12/6 Eisenkot's announcement to Herzog (JNS, AP; about 14 outlets). 12/9 Netanyahu's rally call: a minority government is a "national disaster" (his words; Xinhua, Guardian). 12/10 Likud's Barkat urged Netanyahu to quit as party leader: "We've failed" (his words; Times of Israel). UAE FM invited Lapid (The National). 12/10 Knesset confidence vote 58-50; Eisenkot sworn in (AP, Xinhua; about 20 outlets; Knesset record unseen). Lapid is foreign minister. 12/11 Qatar's foreign ministry statement on Quneitra and Daraa (QNA). 12/12 Netanyahu, on the highway protest: "we're just getting started" (his words, as quoted by Times of Israel). 12/13-14 Eisenkot's inquiry announcement and Alon appointment (CBS, Al Jazeera, NPR). 12/14 Lapid: settler violence "brings shame on us" (his words; The National, Guardian 12/15). 12/14 cabinet approved the state inquiry (Guardian, Al Jazeera, NPR, Times of Israel; text unseen). 12/14-15 Netanyahu on the inquiry: political whitewash (his words; Times of Israel). 12/15 Kallas on the new government (her words; Guardian, Reuters). 12/16 Eisenkot condemned "racist events" in Jerusalem (BBC, Guardian, NBC). 12/15 Morocco's king named Zineb Bentahila first ambassador to Israel (Xinhua).
+- Claims still open: How the 58 splits. Bennett: "marching toward disaster." Full ministers list not seen. Inquiry chair not named (Hayut favored). Prosor as US ambassador (no official text). Eisenkot at the White House within weeks. Eight foreign ministers condemned a Gaza strike as ceasefire-violation pattern. Al Jazeera correspondent arrested in the West Bank (headline). Haaretz: Netanyahu could topple the government in 111 days (speculation). Netanyahu backers' blockade: 30 arrested. Jerusalem rioters' targeting (NBC, one outlet). Trump: Saudi may join Abraham Accords "hopefully soon." Settlement approval details (Guardian, one outlet).
+- Settled since: The 12/6 deadline passed with a formation announcement, not an extension. Netanyahu's unity and rotation offers ended with no deal (11/30; 12/5). The 12/10 vote happened. Polymarket's 87% is moot. Netanyahu is no longer PM (12/10); he still leads Likud. Eisenkot's promised 10/7 inquiry became announced (12/13-14), then cabinet-approved (12/14).
+- Watch for: Inquiry text and chair; crackdown on rioters; Netanyahu's Likud future; cabinet list; Prosor; White House visit; Saudi reply; see [un-syria].
+
+## [serbia-blast] Serbia: blasts at the Prva Iskra explosives complex, Barič (since 12/12; last seen 12/17)
+- Now: Guardian 12/16: at least 15 dead (14 civilians plus a firefighter), more than 1,700 seriously injured; Balkan Insight: 1,727 examined (Dačić). Cause not established; outgoing defence minister cannot rule out sabotage; organised-crime prosecutors lead. Serbia activated the EU Civil Protection Mechanism; two EU experts being deployed; von der Leyen and Kos to visit Thursday 12/17 (not shown begun). Romania sent 42 CBRN specialists to assess contamination (Agerpres). Town still barred; tap water not safe. Fire: "not fully out" (Balkan Insight) vs "under control" (Guardian, Reuters).
+- Confirmed: Nothing primary opened. Evacuation order reported by Reuters, Al Jazeera, France 24. Officials' statements via press: Gašić: technical failure and human error examined; mourning declared; prosecutor's probe (Al Jazeera, AP, BBC). 12/14 via BBC: Čupić on higher security; interior minister Dačić: fire not yet out. 12/14 Serbian government page: army teams found no radiological, chemical or biological contamination around the factory. 12/14 Čupić: talks begun on EU Civil Protection Mechanism; Kos: EU ready to help (Balkan Insight, Reuters). 12/16 Guardian: first blast 3:40 am Saturday in drying building T3, spread to block A; seismic survey 2.8; estimate 0.9-1.5 kilotonnes TNT (an estimate). 12/16 Lahbib via European Western Balkans: two EU experts deployed, Commission coordinating; Serbia asked for mobile labs to test air, water and soil.
+- Claims still open: Injured counts vary (1,642 to 1,772). 14 civilians vs "at least 15" with the firefighter: not reconciled. Director to RTS: first blast in a drying building that should have been safe; he warned of storage (his account, not a finding). Radić questions whether storage met rules (a question, not a finding). Institute of Public Health preliminary: formaldehyde 121.1 vs limit 100 in Mislodjin. Fourteen Chinese nationals hurt (Chinese state TV via Al Jazeera). Russian-Telegram "punitive operation" and Israel theories: unsubstantiated. No evidence of deliberate targeting.
+- Settled since: Early counts "hundreds," "700," "many" (12/12) were superseded by about 1,700 injured and 11 dead (12/13). 11 dead rose to 14 (12/14); Reuters' lag at 11 is fixed. Army "no contamination" and the formaldehyde reading are different checks; do not merge. Offers of aid (aircraft, labs, CBRN teams) are not contamination results.
+- Watch for: official cause; arrest; final toll; von der Leyen's visit; sample results; return of residents.
+
 <!-- moved 12/16/2026 by update_ledger.py -->
 
 ## [g20] G20 leaders' summit in Miami (since 12/12; last seen 12/16)
@@ -112,13 +128,6 @@ Newest moves at the top.
 - Claims still open: Megaspeed bought $4.8B+ of Nvidia chips and diverted some to China (Reuters, 11/12). Commerce's probe was halted after an email from Nvidia's lawyer (NYT, 11/16). DOJ subpoenaed Nvidia (NBC, Reuters, 12/2). CNBC: Megaspeed executives linked to a Chinese spy agency (unproven). BBC: a Chinese CEO working for Megaspeed is among those accused.
 - Settled since: The probe (reported 11/12) was confirmed 11/16; the diversion is now formally ALLEGED (12/8), not proven. The blacklisting was reported by 7+ outlets; the Commerce notice itself was not opened. Lutnick's hearing was dropped (12/1), then set as the 12/17 interview (12/2). "No charges" (12/3) is out of date after 12/8.
 - Watch for: names and pleas; Megaspeed's reply; Singapore charges; 12/17.
-
-## [north-korea] North Korea: Kim's China visit, nuclear push, Russia ties (since 11/16; last seen 12/11)
-- Now: South Korea's JCS: multiple short-range ballistic missiles from the Pyongyang area, 800+ km toward the East Sea (12/9; Yonhap says also 12/10). KCNA and Rodong had not mentioned the launches by 12/11 (Yonhap). Kim Yo Jong blasted US-ROK nuclear-submarine talks and restated the North is a nuclear state (NK News; her words). Seoul and Washington agreed to resume talks on nuclear-powered submarines and fuel enrichment (Al Jazeera, Seoul official). CBS: launches come ahead of a Trump-Xi summit in Florida. No nuclear or long-range test.
-- Confirmed: Kim called for tactical nuclear weapons "across multiple domains" (KCNA, 11/26). China announced the visit 11/30; Kim met Xi 12/2; readouts named agreements on exchanges and cooperation, no text. 12/4 KCNA via AFP: Kim returned home by private train after "historic" state visit. No missile or nuclear test during the visit. 12/9 Joint Chiefs: unidentified projectile toward the East Sea [via Yonhap]. 12/9 JCS: multiple short-range ballistic missiles, 800+ km [Yonhap]. 12/10 South Korea and the US reaffirmed the goal of denuclearization at Pentagon talks after two days of nuclear consultative talks [Reuters; an official statement of intent].
-- Claims still open: NIS: millions of shells and hundreds of missiles sent to Russia (12/5). First nuclear-powered submarine near done (Seoul). Missile shipments halted (Ukraine, 11/26).
-- Settled since: Trump's "might meet Kim in China" (11/16-17) did not happen. The 12/9 "unidentified projectile" was identified as short-range ballistic missiles. The Japan Coast Guard's possible 12/10 projectile matches Yonhap's 12/9-10 launches.
-- Watch for: KCNA statement; Trump-Xi summit; Kim-Putin contact; sub-talks date.
 
 <!-- moved 12/10/2026 by update_ledger.py -->
 
@@ -245,13 +254,6 @@ Newest moves at the top.
 - Watch for: a resignation or nominee.
 
 <!-- moved 12/4/2026 by update_ledger.py -->
-
-## [epstein] Epstein files: the second transparency bill (since 11/8; last seen 12/3)
-- Now: Congress passed a second Epstein files bill (House 12/1, Senate 12/2). It is on Trump's desk; no signing seen as of 12/4.
-- Confirmed: House passed H.R. 185 by 419-4 (12/1); it lets state attorneys general and survivors sue for unredacted records. Senate passed it by voice vote (12/2). The first Epstein Files Transparency Act was signed 11/19/2025.
-- Claims still open: A forensic expert says autopsy images point to homicide (11/16); suicide is still the official ruling.
-- Settled since: Massie's push to force a vote (11/13) became the 12/1 vote.
-- Watch for: a signing or veto; the first state lawsuit.
 
 <!-- moved 12/4/2026 at build: still open, quieter than the 25 in the ledger -->
 

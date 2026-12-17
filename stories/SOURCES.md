@@ -5,6 +5,42 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/17/2026 (claude-sonnet-5-5)
+- [ukraine-strikes] Night 12/15-16: 140 drones, 116 down, hits at 20 -> grok/2026-12-17.md
+- [ukraine-strikes] KI day tally 15 killed, 58 hurt; Klitschko 7 killed, 20 hurt; Kropyvnytskyi 3; Kharkiv 3 dead, 23 hurt; outages in seven oblasts -> grok/2026-12-17.md
+- [ukraine-strikes] Independent claim of nuclear material in debris; TASS says plant stable -> claude/2026-12-17.md
+- [ukraine-strikes] EU conclusions on accession clusters; Freyja 2027 -> grok/2026-12-17.md
+- [peace-talks] Swap stage two 502 each; 1,002 each total; about 700 tentative; Azov claim -> grok/2026-12-17.md
+- [peace-talks] Zelensky calls Trump remark "nonsense"; Macron's words -> grok/2026-12-17.md
+- [peace-talks] AP: Russia announced three 48-hour truces, Ukraine had not replied -> codex/2026-12-17.md
+- [iran-war] Houthi strike on Jazan power plant; two missiles intercepted; US Embassy alert -> claude/2026-12-17.md
+- [iran-war] Canada's spy chief points to Iran (assessment) -> claude/2026-12-17.md
+- [iran-war] Iran International: internet slowdown -> kimi/2026-12-17.md
+- [markets] 12/16 closes S&P 6,974.08, Dow 47,916.42, Nasdaq +1.5% -> codex/2026-12-17.md
+- [markets] ONS bulletin: CPI 3.6%, core 2.8%, CPIH 3.6%; FTSE 10,496.61; HSBC $8.5B equity cut -> grok/2026-12-17.md
+- [markets] De Cos named ECB president -> grok/2026-12-17-gaps.md
+- [markets] Shanghai 3,616.04; TAIEX +2.12% -> kimi/2026-12-17.md
+- [markets] Retail sales flat; homebuilder sentiment; Samsung $133B -> claude/2026-12-17.md
+- [huang] NY AG probe (AP, source); Lutnick denial -> codex/2026-12-17.md
+- [un-syria] Four Nepalese peacekeepers killed, 12 hurt; IDF says errant shell; Haaretz suspension -> claude/2026-12-17.md
+- [north-korea] Kim orders expanded weapons production; SK reports SRBM launches -> perplexity/2026-12-17.md
+- [epstein] Trump vetoed H.R. 185, White House notice -> perplexity/2026-12-17.md
+- [israel-gov] Eisenkot condemns Jerusalem riots; settlement expansion -> claude/2026-12-17.md
+- [serbia-blast] Romania's 42 CBRN specialists; EU mechanism; von der Leyen visit Thursday -> grok/2026-12-17.md
+
+Changes:
+- New story [un-syria]: four Nepalese UN peacekeepers killed by an Israeli shell in southern Syria.
+- Unarchived [epstein]: Trump vetoed H.R. 185 (12/16); old "on his desk" and NBC "become law" notes moved to Settled.
+- Unarchived [north-korea]: Kim ordered expanded weapons production; South Korea reported SRBM launches.
+- [ukraine-strikes] Added 12/15-16 night count (140/116), Kropyvnytskyi 2 to 3, Kharkiv and Kyiv figures, nuclear-debris and plant claims, EU cluster conclusions.
+- [peace-talks] Swap stage two (502 each, 1,002 each) added; "final number due Wednesday" settled; Trump's 1,702 not matched.
+- [iran-war] Added Jazan Houthi strike, Saudi interception, US alert, Canada's Iran assessment (claim); Brent above $86.
+- [markets] Added 12/16 closes, ONS CPI print (3.7% forecast became 3.6%), de Cos as ECB president, Asia 12/17, retail sales; BoE decision pending.
+- [huang] Added NY AG probe report (claim), Lutnick's Samsung denial and hearing, chip-recovery details.
+- Archived [serbia-blast] and [israel-gov] whole (both touched today, updated 12/17 in the archive) to cut the ledger under the size limit; story count now 8.
+- Compressed Now, Claims and Watch lines; no Confirmed facts dropped.
+
+
 ## Update 12/16/2026 (claude-sonnet-5-5)
 - [ukraine-strikes] 12/15 Kyiv missile strike: 7 killed, 10 hurt incl. 4 children (Klitschko via Meduza); NV body at least 5 dead, 12 hurt -> grok/2026-12-16.md
 - [ukraine-strikes] 12/16 Kropyvnytskyi: 2 dead per State Emergency Service via NV -> grok/2026-12-16.md
