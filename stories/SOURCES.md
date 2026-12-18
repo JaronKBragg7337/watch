@@ -5,6 +5,36 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/18/2026 (claude-sonnet-5-5)
+- [ukraine-strikes] Night 12/16-17: 152 drones, 105 down by 08:30, hits at 19; 12 killed, 73+ hurt over the day (Kyiv Independent) -> grok/2026-12-18.md
+- [ukraine-strikes] AP: Zaporizhzhia region 8 killed, 72+ hurt in 24 hours -> codex/2026-12-18.md
+- [ukraine-strikes] EU ambassadors unlock last two clusters 12/17; conference set 12/18 -> grok/2026-12-18.md
+- [ukraine-strikes] EU adopted 22nd sanctions package; Russia's mission objects -> grok/2026-12-18.md, claude/2026-12-18.md
+- [ukraine-strikes] Crimea bridge hit claimed by Moscow-installed official; Neptune report -> perplexity/2026-12-18.md, kimi/2026-12-18.md, grok/2026-12-18.md
+- [peace-talks] Zelensky: Russia not ready for lasting ceasefire; Peskov: Black Sea excluded -> grok/2026-12-18.md
+- [iran-war] IRGC two tankers on mines; armed forces say four and MQ-170 downed (CGTN); eight-tanker claim -> codex/2026-12-18.md, kimi/2026-12-18.md, claude/2026-12-18.md
+- [iran-war] Brent settled about $89.66, weekly gain near 5% -> perplexity/2026-12-18.md
+- [iran-war] Lilac fire off Djibouti, 7 missing, 19 rescued -> grok/2026-12-18.md
+- [iran-war] Bush deployment extended a third time -> grok/2026-12-18-gaps.md
+- [iran-war] Qatar LNG units mostly running, force majeure still in force -> kimi/2026-12-18.md
+- [huang] Lutnick: Alice Huang indictment "very soon"; Nvidia +11.9% -> claude/2026-12-18.md, codex/2026-12-18.md
+- [un-syria] UN envoys demand Israeli withdrawal; Israel's "preventive firing" account; Nepal presses; UNDOF extended to 6/30/2027 -> claude/2026-12-18.md, kimi/2026-12-18.md, perplexity/2026-12-18.md
+- [epstein] Veto overridden: House 415-5, Senate 98-1; DOJ may challenge -> codex/2026-12-18.md, perplexity/2026-12-18.md
+- [markets] 12/17 closes, BoE hold 5-4, ECB hike, BOJ hike, Micron, claims, Hang Seng -> codex/2026-12-18.md, grok/2026-12-18.md, kimi/2026-12-18.md
+- [north-korea] KCNA commentary on Japan's submarine study -> kimi/2026-12-18.md
+
+Changes:
+- [epstein] Veto overridden 12/17; DOJ challenge possible; settled "veto fight".
+- [huang] Lutnick's 12/17 testimony: Alice Huang indictment "very soon"; Nvidia +11.9%.
+- [un-syria] Added UN envoys' demand, Israel's account, Nepal's pressure and the UNDOF extension.
+- [iran-war] Added 12/17-18 tanker and mine claims, Lilac, Brent, Qatar LNG and the Bush extension (a third time). Hormuz is tracked here.
+- [peace-talks] Added Peskov's Black Sea exclusion and Zelensky's 12/17 words; truces still not in force.
+- [ukraine-strikes] Added 12/16-17 counts, EU clusters and 22nd package adoption, and the Crimea bridge claim.
+- [markets] Archived whole to cut size. It was live today, so its entry carries today's closes and central-bank decisions.
+- [north-korea] Archived whole to cut size; added today's KCNA commentary.
+- Ledger was about 29.4k characters, so I archived the two stories above to cut it. Archived [hormuz], [gaza], [russia-europe], [rates] and [megaspeed] were touched today (the tankers, Egypt's police deal, Romania's sabotage claim, the central banks and Lutnick). I did not unarchive them, because that would put the ledger over the size cap. The Hormuz, Lutnick and central-bank news went into [iran-war], [huang] and the archived [markets] entry. Gaza and Romania have no ledger entry today.
+
+
 ## Update 12/17/2026 (claude-sonnet-5-5)
 - [ukraine-strikes] Night 12/15-16: 140 drones, 116 down, hits at 20 -> grok/2026-12-17.md
 - [ukraine-strikes] KI day tally 15 killed, 58 hurt; Klitschko 7 killed, 20 hurt; Kropyvnytskyi 3; Kharkiv 3 dead, 23 hurt; outages in seven oblasts -> grok/2026-12-17.md
