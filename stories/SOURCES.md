@@ -5,6 +5,35 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/19/2026 (claude-sonnet-5-5)
+- [ukraine-strikes] Night 12/17-18: 192 drones, 153 down, hits 19; night 12/18-19: 3 ballistic missiles, 155 drones, 126 down, hits 14 -> grok/2026-12-19.md
+- [ukraine-strikes] 5 killed, 46+ hurt over 12/17-18; Zaporizhzhia city 1 killed, 3 hurt overnight 12/19 -> grok/2026-12-19.md
+- [ukraine-strikes] EU clusters opened 12/18 (Council for Moldova; Ukrinform for Ukraine) -> grok/2026-12-19.md
+- [ukraine-strikes] Kerch bridge attacked again; deputy PM says no critical damage, trains resumed -> codex/2026-12-19.md
+- [ukraine-strikes] Three ships hit off Romania; MD Miranda boarded -> grok/2026-12-19.md
+- [peace-talks] Guardian: both sides agreed Christmas and New Year truces -> perplexity/2026-12-19.md
+- [iran-war] Saudi Energy Ministry: Jazan station hit, power restored; Houthi claims of five operations -> codex/2026-12-19.md, kimi/2026-12-19.md
+- [iran-war] 200+ vessels hit (press); Iran accuses US of arming dissidents -> perplexity/2026-12-19.md, claude/2026-12-19.md
+- [iran-chem] CNN: intelligence on Iranian chemical, biological or radiological attack options; no imminent plot -> perplexity/2026-12-19.md
+- [epstein] Oklahoma AG sued DOJ 12/18; survivor and class-action suits; AP: administration preparing challenge -> grok/2026-12-19-gaps.md, perplexity/2026-12-19.md
+- [huang] Commerce blacklisted Megaspeed Indonesia and others; Nvidia new details on pressure campaign -> claude/2026-12-19.md
+- [un-syria] UNSC Resolution 2844 phased UNIFIL exit, 13-0 -> codex/2026-12-19.md
+- [ant-ipo] One outlet: shares +12.78% ahead of Nasdaq-100 inclusion -> perplexity/2026-12-19.md
+
+Changes:
+- [ukraine-strikes] Added the two new night counts, the day tolls, the cluster openings, the Kerch strike and the Romania ship strikes. Moved the clusters and bridge claims to "Settled since". Shortened the "Now" line.
+- [peace-talks] Added the Guardian report that both sides agreed the holiday truces. Still no text and none in force.
+- [iran-war] Added the Jazan ministry statement and the Houthi claims. Added the 200-vessel press count and Iran's accusations. Ended "Houthis not quoted on Jazan". Merged the two 12/18 Jazan items.
+- [epstein] The law is now in effect. Added the first suits (Oklahoma, a survivor, a class action) and the planned DOJ challenge.
+- [huang] Added the Commerce blacklist of Megaspeed Indonesia and the Nvidia pressure-campaign details, both labeled press.
+- [un-syria] Added Nepal and Syria's call for accountability. Added the UNIFIL exit vote, noted as a separate matter.
+- UNARCHIVED [iran-chem]: the new CNN report on Iranian attack options, no plot seen.
+- UNARCHIVED [ant-ipo]: single-source jump claim ahead of Nasdaq-100 entry.
+- Size fix: [gaza] and [rates] stay in the archive this run, not brought back, to keep the ledger under the 32,000 limit. Today's facts for them (Eisenkot's words, the baby's cold death, BOJ 1.5%, BoE hold, ECB rates, PPI) are not in the ledger. Bring them back if they grow.
+- Not brought back, for room: [lebanon-syria], [megaspeed], [taiwan-japan], [sudan].
+- No new stories opened. One-day items (Korea troop threat, court rulings, Mangione, quake, weather) skipped.
+
+
 ## Update 12/18/2026 (claude-sonnet-5-5)
 - [ukraine-strikes] Night 12/16-17: 152 drones, 105 down by 08:30, hits at 19; 12 killed, 73+ hurt over the day (Kyiv Independent) -> grok/2026-12-18.md
 - [ukraine-strikes] AP: Zaporizhzhia region 8 killed, 72+ hurt in 24 hours -> codex/2026-12-18.md

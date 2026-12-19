@@ -228,13 +228,6 @@ Newest moves at the top.
 
 <!-- moved 12/8/2026 by update_ledger.py -->
 
-## [ant-ipo] Anthropic's IPO and its shares, ticker ANT (since 10/27; last seen 12/4)
-- Now: ANT has traded on Nasdaq since 11/19, below its $83 offer since 11/24. It joins the Nasdaq-100 before the 12/21 open.
-- Confirmed: Priced 11/18 at $83, about $81B raised. Opened 11/19 at $111.50. Nasdaq-100 entry announced 12/3; results due 12/11.
-- Claims still open: Q3 revenue about $16.96B with an operating loss (filing not opened). About $1.5T valuation (press).
-- Settled since: Doubts the listing would happen (11/6, 11/10) ended with the 11/19 listing.
-- Watch for: 12/11; 12/21; first public results.
-
 ## [sarov] Sarov nuclear research centre incident (since 12/4; last seen 12/6)
 - Now: Five died in a blast at Sarov. The centre says a powder charge went off in a conventional munitions shop; no radiation. Zelensky says it was not Ukraine.
 - Confirmed: Nothing primary opened. 12/4 official statements via press: Russia's emergency ministry says a non-nuclear industrial research site, five dead; the centre's commission says a powder charge spontaneously detonated at a conventional-ammunition facility, fire contained; Germany's environment ministry sees no sign of a radioactive release; IAEA contacting Russia [Guardian/AP].
@@ -243,13 +236,6 @@ Newest moves at the top.
 - Watch for: an official cause; IAEA statement.
 
 <!-- moved 12/7/2026 by update_ledger.py -->
-
-## [iran-chem] Iran chemical-weapons and dirty-bomb allegations (since 11/16; last seen 12/4)
-- Now: Still allegations only. Israeli officials presented intelligence on an Iranian chemical program (Times of Israel, 12/4, one outlet). Iran denies it; no evidence shown publicly.
-- Confirmed (that these were SAID, not that they are true): CNN, citing seven US officials, reported Iranian options for a dirty-bomb or chemical attack on officials in Washington (11/16); White House: "no credible threats to the homeland"; Trump and Katz said Iran is pursuing chemical weapons, no evidence (11/19-24). Iran: "false and fabricated" (11/16), denied through 12/1.
-- Claims still open: That Iran is developing such weapons; the Washington plot; strike preparations (one outlet, 11/25).
-- Settled since: Nothing confirmed or debunked as of 12/4. Not new: it has run since 11/16.
-- Watch for: named US evidence; an OPCW step. Syria's 2013 sarin case is separate (see [lebanon-syria]).
 
 <!-- moved 12/6/2026 by update_ledger.py -->
 
