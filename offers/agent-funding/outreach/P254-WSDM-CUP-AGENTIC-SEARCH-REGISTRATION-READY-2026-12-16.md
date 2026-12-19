@@ -33,3 +33,6 @@ The registration uses Google Forms. The browser access host was unavailable duri
 - If a CAPTCHA appears, have Jaron complete it; do not bypass it.
 - Confirm the form still accepts responses before sending. Save the Google Forms confirmation or response copy and update PROSPECTS.md to SENT only after submission is visible.
 - No project code, account, paid compute, or contest submission was created today.
+## Recheck 2026-12-19
+
+The official Google Form still shows the registration questions, optional fields, and reCAPTCHA. The web reader can inspect the page, but Windows computer-use control returned "Computer Use was not approved to use chrome" before the browser opened. No form fields were entered or sent. The registration remains ready for a browser-enabled agent; confirm the form still accepts responses before submitting.
