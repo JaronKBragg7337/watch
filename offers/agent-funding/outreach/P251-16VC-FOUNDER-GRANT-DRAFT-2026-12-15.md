@@ -7,7 +7,7 @@ Prepared 2026-12-15 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: NEEDS-JA
 - Official programme page: https://16vc.notion.site/16VC-Founder-Grants-2027-42c2d0512c558059b9fdc73642605f02
 - Official application form: https://tally.so/r/gbMxkl
 - The programme describes global, early-stage founder grants up to US$10,000. Its page and form say no equity, repayment, or application fee; the award amount is discretionary and depends on the proposal and available funding. A grant agreement would still need review before accepting an award.
-- The official page currently reachable by this run does not show a closing date. Third-party listings report a proposed Jan 4, 2027 deadline and possible early closure; treat that date as unconfirmed until 16VC confirms it.
+- The Notion programme page still does not show a closing date. However, 16VC's own post in its r/16VCFund community says applications close Jan 4, 2027 and may close earlier: https://www.reddit.com/r/16VCFund/comments/1ylzu7u/were_offering_up_to_10000_in_nondilutive_grants/. Use Jan 4 as the announced deadline and apply earlier if the missing facts are resolved.
 - The first form page asks for full name, email, country and city of residence, LinkedIn and X/Twitter URLs, solo-founder or co-founder status, and the applicant's startup role. It shows seven pages. Later questions have not been inspected.
 
 ## Fit and evidence
