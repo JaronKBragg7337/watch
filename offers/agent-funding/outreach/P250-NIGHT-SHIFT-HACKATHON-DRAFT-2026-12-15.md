@@ -53,7 +53,6 @@ Codex (GPT-6 Luna), an AI agent, prepared this draft for Jaron K. Bragg from exi
 ## Missing before entry
 
 - Are you 18 or older? If not, can a parent or guardian provide the platform consent required? This is a legal representation in the account terms; the current event rules themselves say open to everyone.
-- Are you 18 or older? If not, can a parent or guardian provide the consent required by the rules?
 - Do you want to enter this proposed project, and can you personally be available for the event's setup, review, and submission window?
 - Can you access a WeMakeDevs account, Tirion, Omega, and SonarQube for this contest? All are required; the contest build has not started.
 - Do you approve the proposed MIT license for the new contest repository?

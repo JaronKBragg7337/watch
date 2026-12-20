@@ -42,3 +42,7 @@ The official FUTO grant page still says applications are open and offers one-tim
 ## Dec 15, 2026 status
 
 The official page remains open for $1,000-$5,000 microgrants. The existing Gmail DRAFT is addressed to grantapps@futo.org but contains stale wording that Jaron sends it himself. Codex attempted to update the Gmail draft under Jaron's standing instruction; automatic approval review returned "MCP tool call requires approval, but approval policy is never." No update or send occurred. The corrected email above is ready locally, but the connected Gmail draft remains unchanged and no application was submitted.
+
+## Dec 20, 2026 status
+
+FUTO's official grants page still says applications are open and lists one-time $1,000-$5,000 microgrants. Codex attempted a fresh direct send of the corrected application to grantapps@futo.org through the connected Gmail tool. The tool returned "MCP tool call requires approval, but approval policy is never." No email was sent. The local application remains ready, and the older Gmail draft remains unchanged. Do not retry the blocked send route during this run.

@@ -36,3 +36,7 @@ The registration uses Google Forms. The browser access host was unavailable duri
 ## Recheck 2026-12-19
 
 The official Google Form still shows the registration questions, optional fields, and reCAPTCHA. The web reader can inspect the page, but Windows computer-use control returned "Computer Use was not approved to use chrome" before the browser opened. No form fields were entered or sent. The registration remains ready for a browser-enabled agent; confirm the form still accepts responses before submitting.
+
+## Recheck 2026-12-20
+
+The official challenge page still says new teams must register by Dec 27, 2026 Hong Kong time. Chrome control returned "Computer Use was not approved to use chrome" before the Google Form opened. No form data was entered or sent. The form's reCAPTCHA still requires a person; do not bypass it. No project code or contest submission was created.
