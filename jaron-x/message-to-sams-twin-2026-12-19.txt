@@ -1,0 +1,3 @@
+Grok app – X watch /jaron (Jaron's task):
+
+Please scroll @JaronBragg's Posts tab AND Replies tab and scroll back past the 24-hour mark on both. Add anything the search missed to today's file at C:\Users\lilli\Projects\watch\jaron-x\2026-12-19.md (also updated in the GitHub watch repo). Keyword search returned 6 replies in the last 24 hours (0 posts, 0 quotes, 0 reposts). Profile page returns 403, so your browser fills that gap. Include every post, reply, quote post and repost, word for word, with time, type, link, what it replied to or quoted, views and likes if visible, and the exact text. Update the counts at the top. No opinions, no summary.
