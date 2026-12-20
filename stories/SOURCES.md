@@ -5,6 +5,37 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/20/2026 (claude-sonnet-5-5)
+- [ukraine-strikes] Night 12/19-20: 311 drones, 230 down, hits at 12, 60 airborne -> grok/2026-12-20.md
+- [ukraine-strikes] Day 12/18-19: 8 killed, 42+ hurt; Zaporizhzhia city 3 killed, 20 hurt -> grok/2026-12-20.md
+- [ukraine-strikes] Kerch rail suspended 12/20, damage unverified; Russia says new attack -> grok/2026-12-20.md, deepseek/2026-12-20.md
+- [ukraine-strikes] Dan blames Russia for ship hits; F-16 shoots down drone, origin not named -> grok/2026-12-20.md, codex/2026-12-20.md
+- [ukraine-strikes] SBU charges suspect over Kyiv car bomb -> grok/2026-12-20.md
+- [iran-war] IRGC says two more tankers hit mines, four for Saturday -> kimi/2026-12-20.md, claude/2026-12-20.md
+- [iran-war] Iran commander warns of risk to US troops -> perplexity/2026-12-20.md
+- [iran-war] State Dept sanctions 12/18; Brent $90.02 -> kimi/2026-12-20.md
+- [iran-war] Houthi claims on three power stations; coalition intercepts and Ras Isa strike -> claude/2026-12-20.md, kimi/2026-12-20.md
+- [iran-war] Bovard confirmed oil minister 246-10; Coons probe -> grok/2026-12-20-gaps.md, codex/2026-12-20.md
+- [peace-talks] Rubio: work remains on settlement; Pope welcomes truce -> deepseek/2026-12-20.md
+- [israel-gov] Tel Aviv protest, 45 arrested, 43 police hurt; Netanyahu vow; $7bn arms -> claude/2026-12-20.md, kimi/2026-12-20.md
+- [gaza] Israeli strikes kill eight; Hamas on Eisenkot -> codex/2026-12-20.md, perplexity/2026-12-20.md
+- [epstein] Melania Trump calls allegations lies -> claude/2026-12-20.md
+- [serbia-blast] 16 dead, GRU claim, Čupić's request for international help -> grok/2026-12-20.md
+- [un-syria] Nepal and Syria demand independent UN probe -> claude/2026-12-20.md
+- [iran-chem] CNN follow-up aired, no new facts -> claude/2026-12-20.md
+
+Changes:
+- Ledger was about 30.4k characters; cut by archiving huang, ant-ipo, iran-chem and un-syria whole (no facts lost). The last two were touched today (one line added each, last seen 12/20); archived only to meet the size cap.
+- New story [israel-gov]: Eisenkot government, Tel Aviv protests, $7bn arms report.
+- New story [serbia-blast]: Barič factory blast and the GRU claim.
+- Unarchived [gaza] with full history; added the 8 killed and Hamas's reaction to Eisenkot.
+- [ukraine-strikes]: added the 12/19-20 night count, the 8 killed day tally, Zaporizhzhia 3 killed and 20 hurt, Kerch rail halt, Dan's attribution, the F-16 shoot-down and the SBU charge. Shortened the Claims and Settled lines only.
+- [iran-war]: added the four-tanker claim for 12/19, the commander's warning, State Department sanctions, Brent close, Houthi and coalition statements, Bovard's confirmation and the Coons probe. Houthi history stays here and in the archived [houthis]; I did not unarchive it, to save room.
+- [peace-talks]: added Rubio's words and the Pope's welcome. Truces are still not in force.
+- [epstein]: added Melania Trump's "lies" statement.
+- Houthi-Saudi items were folded into [iran-war] and not given their own story because of the size cap.
+
+
 ## Update 12/19/2026 (claude-sonnet-5-5)
 - [ukraine-strikes] Night 12/17-18: 192 drones, 153 down, hits 19; night 12/18-19: 3 ballistic missiles, 155 drones, 126 down, hits 14 -> grok/2026-12-19.md
 - [ukraine-strikes] 5 killed, 46+ hurt over 12/17-18; Zaporizhzhia city 1 killed, 3 hurt overnight 12/19 -> grok/2026-12-19.md
