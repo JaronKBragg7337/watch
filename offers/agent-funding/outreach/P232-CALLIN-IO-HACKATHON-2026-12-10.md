@@ -43,3 +43,7 @@ Build a Callin.io phone agent that answers a caller's basic questions about a sm
 ## Missing before registration
 
 See NEEDS-JARON.md for the exact questions about the age rule, role and skill-level selections, participation choice, and availability. The registration form was not entered. No account, application, phone agent, API key, or paid service was created.
+
+## Official form recheck 2026-12-21
+
+The current form requires full name, email, country, role, a role-detail field, level, participation mode, and agreement to the privacy policy for registration processing. Recruiting contact is a separate optional checkbox and is not needed to register. The official rules still require age 18 or older, and the event dates and first-prize payout terms are unchanged. Age, self-described role and skill level, participation choice, and Jan 8-10 availability remain unknown. No fields were entered and no registration was submitted.

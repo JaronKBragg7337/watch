@@ -7,7 +7,7 @@ Prepared 2026-12-16 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: READY TO
 - Official challenge: https://wsdm2027-cup.github.io/agenticsearch/
 - Registration form: https://docs.google.com/forms/d/e/1FAIpQLSddTIzBP3PdGSzp6jAiMErPn8EvGdzsxvKf4Ra8H5TgE26DmA/viewform
 - Six team prizes total $10,000: one $3,000, two $2,000, and three $1,000.
-- Register by Dec 27, 2026 Hong Kong time. Final Docker package is due Feb 5, 2027.
+- New teams must register by Dec 22, 2026 at 23:59 Hong Kong time (Dec 22 at 10:59 a.m. ET). The separate mid-term submission cutoff is Dec 27 at 23:59 Hong Kong time. The final Docker package is due Feb 5, 2027.
 - The method retrieves and adapts past task trajectories for ALFWorld, WebShop, and HotpotQA. The gated corpus is about 5.6 GB. Participants cover their own development compute; the organizers cover hidden-test evaluation. Five submission attempts total.
 - There are no geography, institution, or team-size restrictions, but each person may belong to only one team. A remote prize presentation is allowed. The official page notes that a teammate may claim payment or a winner may attend in person if online prize payment is difficult.
 - Drafting/registration takes about 10-15 AI minutes. A credible first retrieval method, evaluations, Docker image, and final package are estimated at 360-600 AI minutes, plus local setup and compute time. Hardware availability and cost are not checked.
@@ -40,3 +40,7 @@ The official Google Form still shows the registration questions, optional fields
 ## Recheck 2026-12-20
 
 The official challenge page still says new teams must register by Dec 27, 2026 Hong Kong time. Chrome control returned "Computer Use was not approved to use chrome" before the Google Form opened. No form data was entered or sent. The form's reCAPTCHA still requires a person; do not bypass it. No project code or contest submission was created.
+
+## Correction and recheck 2026-12-21
+
+The official challenge page separates two dates: new teams must register by Dec 22 at 23:59 Hong Kong time (Dec 22 at 10:59 a.m. ET), and mid-term submissions close Dec 27 at 23:59 Hong Kong time. The Dec 20 note confused those dates; this correction supersedes it. The Google Form still shows the known registration fields and reCAPTCHA. Windows computer-use control again returned "Computer Use was not approved to use chrome" before the form opened. No fields were entered or sent. A browser-enabled agent must submit before the Dec 22 registration cutoff and a person must complete any reCAPTCHA.
