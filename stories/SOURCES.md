@@ -5,6 +5,36 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/21/2026 (claude-sonnet-5-5)
+- [ukraine-strikes] Night 12/20-21: 126 drones, 101 down, hits at 10, ongoing -> grok/2026-12-21.md
+- [ukraine-strikes] 12/20 day: 7 killed, 88+ hurt; Zaporizhzhia oblast 4/65; city 5/12 -> grok/2026-12-21.md
+- [ukraine-strikes] General Staff: Kerch rail hit 20+ times; Transport Ministry: rail shut pending inspection; Aksyonov 200+ -> grok/2026-12-21.md
+- [ukraine-strikes] Crimea-wide blackout; 40,000 families without power in Zaporizhzhia area (Zelensky via AP) -> grok/2026-12-21.md, codex/2026-12-21.md
+- [ukraine-strikes] Brovdi claim; Canada $3.15bn and EU €9.85bn blurbs -> grok/2026-12-21.md
+- [iran-war] IRGC: two more tankers hit mines (12/20); UKMTO: two vessels hit by projectiles -> claude/2026-12-21.md
+- [iran-war] AP: drone hit tanker near Al-Faw; Iran offices closing 12/22; coalition on Jeddah gas company -> codex/2026-12-21.md
+- [iran-war] Rubio: not close to resolving the war; Iran deputy FM statement (IRNA); Brent $90.77, WTI $81.74 -> deepseek/2026-12-21.md, perplexity/2026-12-21.md
+- [iran-war] Tehran car blasts, 2 dead, scientists unconfirmed; Ben-Gvir allegation -> claude/2026-12-21.md
+- [peace-talks] Pope welcomed Christmas initiatives (ABC); KI: attacks continue ahead of expected ceasefire; 10,721 Easter-truce violations blurb -> claude/2026-12-21.md, grok/2026-12-21.md
+- [israel-gov] Eisenkot "won't surrender"; Kahana extracted from relative's home; Liberman 90-day line; Ben-Gvir -> kimi/2026-12-21.md, deepseek/2026-12-21.md
+- [megaspeed] Senate passed Chip Security Act unanimously; House vote expected -> codex/2026-12-21.md, kimi/2026-12-21.md
+- [megaspeed] Singapore new probe; Scott doubts Lutnick; WSJ on Nvidia workarounds -> wire/2026-12-21-top.md, deepseek/2026-12-21.md
+- [gaza] AP eight vs Al Jazeera four killed; UN warehouse 3 killed; fourth cold death; Barrot entered Gaza -> codex/2026-12-21.md, wire/2026-12-21-top.md
+- [serbia-blast] European and EU experts visiting Serbia (headlines) -> wire/2026-12-21-top.md
+
+Changes:
+- [megaspeed] Brought back from the archive: Senate passed the Chip Security Act and Singapore opened a new probe, which is a new development.
+- [epstein] Archived whole to cut size. Not touched today.
+- [serbia-blast] Archived whole to cut size. Last seen set to 12/21 because EU experts' visit appeared in headlines.
+- [gaza] Archived whole to cut size, a call forced by the size limit. It was touched today, so it carries 12/21 updates in the archive: 8 vs 4 killed, UN warehouse, baby cold death, Barrot.
+- [ukraine-strikes] Added 12/20 and 12/20-21 counts, General Staff and Transport Ministry Kerch statements, Crimea blackout. Trimmed Now and Claims. Settled "Ukraine silent" (ended 12/20). Kept every Confirmed fact.
+- [iran-war] Added the 12/20 IRGC mine claim, UKMTO two-vessel report, Al-Faw tanker, Iran office closures, Rubio, Jeddah coalition statement, Tehran blasts. The Jeddah "headline only" claim moved to Confirmed as a coalition statement.
+- [peace-talks] Added the Pope's welcome (ABC), the KI "expected ceasefire" line and the Easter-truce violations blurb. No truce is in force.
+- [israel-gov] Added Eisenkot's "won't surrender", the Kahana account difference, Liberman's 90 days and Ben-Gvir's allegation.
+- Size: the ledger is still above the 24,000 target. Getting under it would mean dropping Confirmed facts from [ukraine-strikes] or [iran-war], which the rules forbid. It is well under the 32,000 limit. [ukraine-strikes] is the main cost. A rule change to allow compressing its older Confirmed lines would fix this.
+- Not unarchived (one-per-run limit): [lebanon-syria] had a Hezbollah rally with 1 dead and Macron's visit. Ebola in Congo (13,566 cases, 6,800 deaths per Congo's bulletin 218) is also back in the news.
+
+
 ## Update 12/20/2026 (claude-sonnet-5-5)
 - [ukraine-strikes] Night 12/19-20: 311 drones, 230 down, hits at 12, 60 airborne -> grok/2026-12-20.md
 - [ukraine-strikes] Day 12/18-19: 8 killed, 42+ hurt; Zaporizhzhia city 3 killed, 20 hurt -> grok/2026-12-20.md

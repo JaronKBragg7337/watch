@@ -3,6 +3,29 @@ Stories moved out of stories/LEDGER.md: closed after 21 quiet days, or moved at 
 Same labels and shape as the ledger. If one of these comes back in the news, the updater moves it back to LEDGER.md with its history.
 Newest moves at the top.
 
+<!-- moved 12/21/2026 by update_ledger.py -->
+
+## [epstein] Epstein files: the second transparency law and first lawsuits (since 11/8; last seen 12/20)
+- Now: The law (H.R. 185) took effect over Trump's veto after the 12/17 override (House 415-5, Senate 98-1). Suits have begun. Oklahoma AG Gentner Drummond (R) sued DOJ 12/18, the first state suit Reuters found; he wants records in 30 days, incl. a 2020 FBI tip; his office says it is not alleging the tip is true. CBS: a survivor sued in Washington 12/17; three women filed a class action in New York. AP: the administration is preparing a constitutional challenge (a plan, not a filed case). 12/19-20: Melania Trump called a Republican lawmaker's Epstein allegations "lies" and demanded an apology (BBC, Anadolu).
+- Confirmed: House passed H.R. 185 by 419-4 (12/1); it lets state attorneys general and survivors sue for unredacted records. Senate passed it by voice vote (12/2). The first Epstein Files Transparency Act was signed 11/19/2025. 12/16 veto: White House notice headed "Congressional Bill H.R. 185 Vetoed" [White House]; BBC and AP report it. 12/17 override: House 415-5, Senate 98-1 [House Clerk and Senate roll calls via Codex]; first veto override of his second term (Roll Call, TheWrap). 12/18 Blanche's own words: DOJ is prepared to fight the law in court (AP, Roll Call). 12/19 Melania Trump's words (BBC, Anadolu; text unseen): the lawmaker's allegations are "lies"; she wants an apology.
+- Claims still open: A forensic expert says autopsy images point to homicide (11/16); suicide is still the official ruling. DOJ court challenge (AP, unfiled). Oklahoma's request for unredacted records by 12/31 (office letter via Reuters; filings unseen). DOJ calls claims about the president in the files unfounded and false. The lawmaker's allegations about Melania Trump (not described in our captures).
+- Settled since: Massie's push (11/13) became the 12/1 vote. "On Trump's desk" (12/4) ended in a veto (12/16), which was overridden (12/17). NBC's "becomes law without signature" is out of date. "Veto fight" is over; the override is not a release of records. Axios's "may challenge" (12/18) became AP's "preparing to challenge" (12/19); still unfiled. "Lawsuits expected" became filed suits (12/17-18).
+- Watch for: DOJ lawsuit; Oklahoma 30-day clock and 12/31 request; rulings; first releases; survivor privacy fixes; the lawmaker's reply to Melania Trump.
+
+## [serbia-blast] Serbia: Prva Iskra factory blast and the GRU claim (since 12/12; last seen 12/21)
+- Now: The 12/12 blast at the Prva Iskra factory in Barič, about 30 km SW of Belgrade, killed 16 and hurt 1,700+; about 6,000 displaced (BBC). Serbia wants an international investigation. BBC and Guardian headlines 12/21: European investigators and EU experts have gone to Serbia to help. NYT: US officials link Russia's GRU; Moscow denies.
+- Confirmed: BBC: 16 dead, 1,700+ hurt, 6,000 displaced. 12/19 interim President Čupić after the National Security Council: prosecutors entered the site first on 12/17, no cause ruled out, international experts to be requested. Interior ministry: fire out, 48 people rescued. 12/19 Zakharova (her words): the GRU suggestion is "groundless speculation."
+- Claims still open: NYT (via BBC; unnamed US officials, an allied intelligence figure): GRU behind the blasts; Serbian factories quietly shipped arms to Ukraine via intermediaries. Serbia has not commented on that. KI says 14 dead, nearly 1,800 hurt (different count). EU experts' visit: headlines only, text unseen.
+- Settled since: Nothing yet.
+- Watch for: international team's findings; official cause; Serbia's reply to the NYT account.
+
+## [gaza] Gaza: ceasefire, strikes and the international force (since 11/1; last seen 12/21)
+- Now: AP: Israeli strikes killed eight in Gaza (12/19-20) as Israeli forces reinforced troops in the West Bank. Al Jazeera: Israeli attacks killed four (overlapping hours; do not add) and Israeli shells hit a UN warehouse, killing three (Gaza civil defence). Al Jazeera: a fourth baby has died of severe cold since November. Guardian: France's Barrot briefly entered Gaza, first foreign minister since the war. Hamas calls PM Eisenkot's "weapons first, no withdrawal in the near future" a "blatant disregard" of the truce deal (Hamas's words; Eisenkot's text unseen). Earlier: nine killed 12/12-13, ten 12/11-12 (Al Jazeera). ISF still due early 2027.
+- Confirmed: Israel's cabinet approved a pilot ISF entry to disarm Hamas (11/29). ISF commander Jeffers: first 500 troops early 2027, hub near Kerem Shalom; Morocco, Kosovo, Albania pledged troops (12/3). 12/6 IDF, Netanyahu and Katz say Israel struck Sabih (BBC, France 24, Haaretz). 12/10 Pillay's Nobel speech (Al Jazeera, France 24). Social Development Ministry: nearly 56,700 families affected, 1,033 shelters damaged (Anadolu).
+- Claims still open: The four, eight, nine and ten dead are press and medics' accounts; do not add. UN warehouse deaths (3): civil defence only. Caesarean baby case: parents' fate differs by outlet. Sabih's death is an Israeli claim; Hamas has not answered. Storm counts are Gaza authorities' and use different measures. Two MSF staff killed 11/27 were watchmen (MSF) or Hamas (IDF, no evidence). Meningitis warning (12/3) is not an outbreak. Nadler called Gaza actions genocide, then walked it back. Four killed when rain brought down buildings (Al Jazeera); cold-death babies: four per Al Jazeera, one per Haaretz earlier. West Bank: 60+ Palestinians arrested in raids (Al Jazeera).
+- Settled since: "500 troops within 60 days" and "early 2027" are the same ISF plan. The 12/5 "103,000 tents" and 12/8 "100,000+" are the same count. Pillay led the UN inquiry that called the war genocide; Israel rejects it; both are on record.
+- Watch for: Hamas's answer; first ISF troops; disarmament and the 90-day clock; Eisenkot's Gaza policy; Lapid's Egypt talks on the Gaza plan.
+
 <!-- moved 12/20/2026 by update_ledger.py -->
 
 ## [huang] Jensen Huang and Nvidia: affair, resignation, return, hearings (since 11/6; last seen 12/19)
@@ -146,13 +169,6 @@ Newest moves at the top.
 - Watch for: BoE and ECB 12/17; BOJ 12/17-18; Trump's reaction; December CPI.
 
 <!-- moved 12/11/2026 by update_ledger.py -->
-
-## [megaspeed] Megaspeed, Lutnick and AI chips reaching China (since 11/6; last seen 12/10)
-- Now: DOJ's superseding indictment (12/8) against three defendants alleges a conspiracy to divert US servers using Nvidia technology to China [DOJ release]. An allegation, not a finding. NBC: Megaspeed denies working with the Chinese national charged. CNBC: a former Supermicro sales director is suing, alleging firing after flagging a China deal involving Nvidia chips (a lawsuit's allegation). Megaspeed has been on the US trade blacklist since 11/23. Lutnick faces a Senate Banking interview 12/17.
-- Confirmed: Bessent: other agencies wanted Megaspeed blacklisted "for months" but "Commerce has the pen" (11/13). Singapore: police investigating Megaspeed and six people (11/15). Commerce and Justice: probe began in 2024; Justice leads criminal probe (11/16). 12/8 DOJ superseding indictment against three defendants (justice.gov): conspiracy to divert US technology to China.
-- Claims still open: Megaspeed bought $4.8B+ of Nvidia chips and diverted some to China (Reuters, 11/12). Commerce's probe was halted after an email from Nvidia's lawyer (NYT, 11/16). DOJ subpoenaed Nvidia (NBC, Reuters, 12/2). CNBC: Megaspeed executives linked to a Chinese spy agency (unproven). BBC: a Chinese CEO working for Megaspeed is among those accused.
-- Settled since: The probe (reported 11/12) was confirmed 11/16; the diversion is now formally ALLEGED (12/8), not proven. The blacklisting was reported by 7+ outlets; the Commerce notice itself was not opened. Lutnick's hearing was dropped (12/1), then set as the 12/17 interview (12/2). "No charges" (12/3) is out of date after 12/8.
-- Watch for: names and pleas; Megaspeed's reply; Singapore charges; 12/17.
 
 <!-- moved 12/10/2026 by update_ledger.py -->
 
