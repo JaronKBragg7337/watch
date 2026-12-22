@@ -5,6 +5,30 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/22/2026 (claude-sonnet-5-5)
+- [ukraine-strikes] Night 12/21-22: 154 drones, 114 down or jammed, hits at 19, up to 10 airborne -> grok/2026-12-22.md
+- [ukraine-strikes] 12/21 day: 6 killed, 26 hurt; Zaporizhzhia oblast 6 killed, 17 hurt, 142 in hospital; Zhmerynka boy killed -> grok/2026-12-22.md
+- [ukraine-strikes] Kerch: Russian authorities say commuter rail resumed; Nikitin's office says full service after repairs; KI says unclear -> codex/2026-12-22.md and grok/2026-12-22.md
+- [ukraine-strikes] Russian MoD claims hit on a Zaporizhzhia bridge and a Chornomorsk cargo ship; Reuters unconfirmed -> grok/2026-12-22.md
+- [iran-war] IRGC claim on US Patriot site in Kuwait; Kuwait air defences respond; Iran army MQ-1 claim -> claude/2026-12-22.md and perplexity/2026-12-22.md
+- [iran-war] US strike on vehicle in Iraq kills Iranians; Iraq probe -> claude/2026-12-22.md
+- [iran-war] Two more tankers on mines per Iranian state media; tanker hit by two projectiles Monday; Brent near $90.6 -> codex/2026-12-22.md and perplexity/2026-12-22.md
+- [iran-war] Axios: killed scientist led chemical-weapons effort (claim) -> perplexity/2026-12-22.md
+- [iran-war] Jazan port pier hit 12/21, one killed, Houthis claimed -> kimi/2026-12-22.md
+- [iran-war] State Dept possible $12B Saudi missile-warning sale, Congress notified 12/18 -> grok/2026-12-22-gaps.md
+- [israel-gov] Eisenkot-Trump meeting 12/22; Netanyahu "with or without the US"; Gaza strikes; Barrot in Gaza -> claude/2026-12-22.md and codex/2026-12-22.md
+- [megaspeed] House passed chip export bill; China Commerce Ministry warns countermeasures -> kimi/2026-12-22.md and perplexity/2026-12-22.md
+
+Changes:
+- [ukraine-strikes] Added night 12/21-22 count, 12/21 day tolls, Zhmerynka, Kerch rail resumption claims and the 12/22 Russian MoD claim; trimmed the claims line.
+- [ukraine-strikes] Settled: Kerch "rail suspended" (12/20) now changed by Russian authorities saying commuter rail resumed; noted it changes the earlier picture.
+- [iran-war] Added Kuwait Patriot claim, MQ-1 claim, Iraq strike and probe, new mine claim, Jazan port strike, State Dept $12B Saudi sale, Axios scientist claim; updated Now and Watch.
+- [israel-gov] Added Eisenkot-Trump meeting, Netanyahu's Iran remarks, Gaza strikes, Barrot visit; retitled; last seen 12/22.
+- [megaspeed] House passage and China's warning added; moved to the archive with all facts to cut the ledger (it keeps its tag).
+- [peace-talks] Moved to the archive with all facts to cut the ledger; truces still not in force, no text (12/22).
+- No stories unarchived; Houthi Jazan news was added to [iran-war]. The ledger holds 3 stories, cut from 5.
+
+
 ## Update 12/21/2026 (claude-sonnet-5-5)
 - [ukraine-strikes] Night 12/20-21: 126 drones, 101 down, hits at 10, ongoing -> grok/2026-12-21.md
 - [ukraine-strikes] 12/20 day: 7 killed, 88+ hurt; Zaporizhzhia oblast 4/65; city 5/12 -> grok/2026-12-21.md
