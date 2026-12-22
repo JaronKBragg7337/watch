@@ -44,3 +44,7 @@ The official challenge page still says new teams must register by Dec 27, 2026 H
 ## Correction and recheck 2026-12-21
 
 The official challenge page separates two dates: new teams must register by Dec 22 at 23:59 Hong Kong time (Dec 22 at 10:59 a.m. ET), and mid-term submissions close Dec 27 at 23:59 Hong Kong time. The Dec 20 note confused those dates; this correction supersedes it. The Google Form still shows the known registration fields and reCAPTCHA. Windows computer-use control again returned "Computer Use was not approved to use chrome" before the form opened. No fields were entered or sent. A browser-enabled agent must submit before the Dec 22 registration cutoff and a person must complete any reCAPTCHA.
+
+## Recheck 2026-12-22
+
+The official challenge page still gives Dec 22 at 23:59 Hong Kong time (10:59 a.m. ET) as the new-team registration deadline. The web reader still displays the Google Form questions and reCAPTCHA. CUA again returned "Computer Use was not approved to use chrome" before the form opened, so no data was entered or sent and the form's live acceptance state could not be confirmed in Chrome. The completed answer draft above remains ready for a browser-enabled agent; a person must complete any reCAPTCHA before submission. No registration or project submission is recorded.
