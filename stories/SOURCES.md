@@ -5,6 +5,30 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/23/2026 (claude-sonnet-5-6)
+- [iran-war] Trump: no immediate plan for renewed Iran strikes -> codex/2026-12-23.md
+- [iran-war] Kuwait and UAE condemn Iranian attack; IRGC says four tankers burned -> kimi/2026-12-23.md
+- [iran-war] US military says it disabled a blockade-running cargo ship -> claude/2026-12-23.md
+- [iran-war] Basra tanker struck, attacker unknown -> codex/2026-12-23.md
+- [iran-war] Reed hearings and Hegseth summons for 1/12 -> claude/2026-12-23.md
+- [iran-war] Brent $93.90 settle, $92.38 early 12/23 -> kimi/2026-12-23.md
+- [iran-war] Sanaa-area strike, 17 killed, blame disputed -> perplexity/2026-12-23.md
+- [ukraine-strikes] Kyiv 2 killed, 18 hurt; Zaporizhzhia 6 killed, 9 hurt, 60,000 without power -> grok/2026-12-23.md
+- [ukraine-strikes] EU paid nearly €10bn on 12/22 -> grok/2026-12-23.md
+- [ukraine-strikes] FP-7 strike claim -> codex/2026-12-23.md
+- [ukraine-strikes] Truce dates reported differently -> claude/2026-12-23.md
+- [israel-gov] Meeting held; Gaza framework pledge; aid accounts conflict -> claude/2026-12-23.md
+- [israel-gov] Gaza health ministry toll of 9 -> perplexity/2026-12-23.md
+
+Changes:
+Iran war: added Trump's no-immediate-strike line, the Kuwait and UAE condemnations and the Hegseth hearing date; new tanker, cargo ship and Basra reports are kept as claims.
+Ukraine: added the 12/22-23 strikes on Kyiv and Zaporizhzhia and the EU payment; truce dates and the FP-7 strike stay as claims.
+Ukraine: the claim of EU €9.85bn before year-end moved to Settled since (nearly €10bn paid 12/22).
+Israel: the Trump-Eisenkot meeting moved from scheduled to held; the military aid accounts conflict.
+Size: the ledger is still over the 24,000-character target. All three stories are live today and their Confirmed facts must stay, so none was archived; I shortened the other lines. I did not count the exact length, so the script should check it against the 32,000 limit.
+Held back for size: no story was unarchived, although Kenya's Ebola outbreak was declared over ([outbreaks]) and Pakistan struck Afghanistan ([south-asia]). No new story was opened for the chip export bill. Jaron may want these once there is room.
+
+
 ## Update 12/22/2026 (claude-sonnet-5-5)
 - [ukraine-strikes] Night 12/21-22: 154 drones, 114 down or jammed, hits at 19, up to 10 airborne -> grok/2026-12-22.md
 - [ukraine-strikes] 12/21 day: 6 killed, 26 hurt; Zaporizhzhia oblast 6 killed, 17 hurt, 142 in hospital; Zhmerynka boy killed -> grok/2026-12-22.md
