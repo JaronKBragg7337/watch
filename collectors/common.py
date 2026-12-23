@@ -3,7 +3,7 @@ from __future__ import annotations
 import datetime as dt, pathlib, zoneinfo
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TZ = zoneinfo.ZoneInfo("America/Indiana/Indianapolis")
-SKIP = {"collectors", "brief", "market-feed"}
+SKIP = {"collectors", "brief", "market-feed", "local"}
 
 
 def today():
