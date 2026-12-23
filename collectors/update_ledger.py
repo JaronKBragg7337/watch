@@ -55,7 +55,8 @@ LOG = os.path.join(WATCH, "collectors", "ledger_runs.log")
 SITE = r"C:\Users\lilli\Projects\heartbeat-observatory"
 MAILBOX = r"C:\Users\lilli\AI-Shared\tools\mailbox.py"
 CLAUDE = os.path.join(os.path.expanduser("~"), ".local", "bin", "claude.exe")
-CLAUDE_MODEL = "claude-sonnet-5-5"
+CLAUDE_MODEL = "claude-sonnet-5-6"   # 12/23 (Jaron): Sonnet 5.6; falls back to 5.5 if the CLI refuses the name
+CLAUDE_FALLBACK = "claude-sonnet-5-5"
 DEEPSEEK_MODEL = "deepseek-v4-pro"
 DESKS = ["claude", "codex", "kimi", "grok", "perplexity", "deepseek", "msi"]
 MAX_STORIES = 22        # 12/9: from 25; 25 full stories had grown past the hard byte limit (34K answers)
@@ -359,12 +360,17 @@ def ask_claude(pfile):
     if not tok:
         raise RuntimeError("CLAUDE_CODE_OAUTH_TOKEN missing from keys.env")
     env["CLAUDE_CODE_OAUTH_TOKEN"] = tok
-    cmd = [exe, "-p", "--model", CLAUDE_MODEL, "--tools", "Read", "--allowedTools", "Read",
-           "--permission-mode", "default", "--add-dir", WATCH, "--no-session-persistence", "--strict-mcp-config",
-           "--output-format", "text"]
-    with open(pfile, encoding="utf-8") as f:
-        r = subprocess.run(cmd, stdin=f, capture_output=True, text=True, encoding="utf-8", errors="replace",
-                           timeout=CLAUDE_TIMEOUT, env=env, cwd=WATCH, creationflags=NOWIN)
+    for model in (CLAUDE_MODEL, CLAUDE_FALLBACK):
+        cmd = [exe, "-p", "--model", model, "--tools", "Read", "--allowedTools", "Read",
+               "--permission-mode", "default", "--add-dir", WATCH, "--no-session-persistence", "--strict-mcp-config",
+               "--output-format", "text"]
+        with open(pfile, encoding="utf-8") as f:
+            r = subprocess.run(cmd, stdin=f, capture_output=True, text=True, encoding="utf-8", errors="replace",
+                               timeout=CLAUDE_TIMEOUT, env=env, cwd=WATCH, creationflags=NOWIN)
+        refused = re.search(r"(?i)model.{0,80}(not.found|not.available|invalid|unknown|does not exist|not supported)",
+                            (r.stderr or "") + (r.stdout or "")) if r.returncode != 0 else None
+        if not refused:
+            break
     if r.returncode != 0 or not r.stdout.strip():
         raise RuntimeError(f"claude exit {r.returncode}: {(r.stderr or r.stdout or '')[-300:].strip()}")
     return r.stdout
