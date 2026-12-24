@@ -1,6 +1,6 @@
 # P27 — Sentient Foundation Open Source AGI Grant — draft
 
-Prepared 2026-09-27 and updated 2026-09-28 by Codex (GPT-6 Luna) for Jaron K. Bragg. Not submitted.
+Prepared 2026-09-27; reviewed 2026-12-24 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: NEEDS-JARON; not submitted.** The official grant page remains open on a rolling basis, and the linked Typeform rendered only an image in the text web reader today; no form data was entered.
 
 ## Opportunity
 
@@ -50,8 +50,8 @@ This is the source repository and local trial instructions, not a hosted public 
 
 ## Still needed before submission
 
-- Jaron's LinkedIn URL. The email used on P03 has been recovered from connected Gmail. The visible first step still requires LinkedIn; the form has not been filled.
-- The Typeform's third step. It is not exposed until the required profile fields on the first step are completed; inspect it before submitting and add any remaining answers without guessing.
+- Jaron's LinkedIn URL. The email used on P03 has been recovered from connected Gmail. The last readable form view required LinkedIn, but a 2026-12-24 public search did not establish a reliable matching profile. Do not substitute X or an unverified same-name profile.
+- The Typeform's later questions. The current text web reader returned only an image, so a browser-enabled agent must inspect the form after the missing LinkedIn URL is supplied and fill only answers supported by the record.
 - No per-grant amount is published. If the form asks for a requested amount or budget, use a real project budget rather than inventing one.
 
 ## Sources checked
