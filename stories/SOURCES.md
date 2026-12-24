@@ -5,6 +5,31 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/24/2026 (claude-sonnet-5-6)
+- [ukraine-strikes] Christmas truce in force 12/23; both ministries' pledges; Red Cross office hit -> grok/2026-12-24.md
+- [ukraine-strikes] SpaceX Starlink limits and Ukraine embassy reply -> grok/2026-12-24.md
+- [ukraine-strikes] Finland shoots down object 12/24 -> grok/2026-12-24.md
+- [ukraine-strikes] Zelensky's missile and drone count before the truce -> codex/2026-12-24.md
+- [iran-war] Saudi says missile and drones downed; Houthi claims -> claude/2026-12-24.md
+- [iran-war] Basra tanker strikes and Iraq export halt (claim) -> claude/2026-12-24.md
+- [iran-war] Brent near $91; Lloyd's List attack count -> grok/2026-12-24.md
+- [israel-gov] Reported Iran "red lines" agreement -> perplexity/2026-12-24.md
+- [iran-chem] Trump calls threat neither direct nor immediate (AP) -> codex/2026-12-24.md
+- [lebanon-syria] Protests block Beirut roads -> claude/2026-12-24.md
+- [lebanon-syria] World Bank Lebanon forecast -> kimi/2026-12-24.md
+- [outbreaks] Kenya Ebola over; Congo totals -> grok/2026-12-24.md
+
+Changes:
+Ukraine: Christmas truce is now in force; Starlink limits and Finland shoot-down added.
+Iran war: Saudi interception statement added; Basra strikes and Houthi claims logged as claims.
+Israel: Eisenkot is home; "red lines" agreement logged as a claim.
+Brought back from the archive: iran-chem, lebanon-syria, outbreaks.
+Claims, Settled and Watch lines were shortened to save room. Earlier Confirmed facts were kept.
+Size: the ledger is still over the 24,000 target, because the three main stories' Confirmed lines cannot be cut and none of them is quiet enough to archive.
+Also in today's news but left in the archive to stay under the hard limit: peace-talks, megaspeed, gaza, south-asia, rates, markets, and possibly others. Check ARCHIVE.md before calling any of these new.
+No new stories opened, for the same size reason. Candidates for later: US-China trade truce, Cuba strike planning, Paraguay floods.
+
+
 ## Update 12/23/2026 (claude-sonnet-5-6)
 - [iran-war] Trump: no immediate plan for renewed Iran strikes -> codex/2026-12-23.md
 - [iran-war] Kuwait and UAE condemn Iranian attack; IRGC says four tankers burned -> kimi/2026-12-23.md

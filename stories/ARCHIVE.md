@@ -58,13 +58,6 @@ Newest moves at the top.
 - Settled since: Early toll of two rose to four. The UNDOF extension is routine renewal, not an inquiry. The UNIFIL exit is a different mission and decision; not a response to the Syria deaths.
 - Watch for: Israeli inquiry result; independent probe decision; Nepal's Tel Aviv visit; any formal halt to fire; UNIFIL drawdown steps.
 
-## [iran-chem] Iran chemical-weapons and dirty-bomb allegations (since 11/16; last seen 12/20)
-- Now: Still allegations only. CNN 12/19: intelligence reports indicated Iran was considering chemical, biological or radiological attacks on senior US officials; US officials tightened security after rumors of an Iranian dirty bomb; no evidence of an imminent plot; no attack confirmed. Aired 12/20 as a single-outlet follow-up. Our captures have no Iranian reply and no White House position on it.
-- Confirmed (that these were SAID, not that they are true): CNN, citing seven US officials, reported Iranian options for a dirty-bomb or chemical attack on officials in Washington (11/16); White House: "no credible threats to the homeland"; Trump and Katz said Iran is pursuing chemical weapons, no evidence (11/19-24). Iran: "false and fabricated" (11/16), denied through 12/1. 12/4 Israeli officials presented intelligence on an Iranian chemical program (Times of Israel, one outlet); Iran denies. 12/19 CNN: security scramble over reports of Iranian consideration of such attacks; no imminent plot identified (headline and summary; full text unseen).
-- Claims still open: That Iran is developing such weapons; the Washington plot; strike preparations (one outlet, 11/25).
-- Settled since: Nothing confirmed or debunked as of 12/20. Not new: it has run since 11/16; the 12/19 CNN piece is about the security response to rumors, not an attack or a confirmed plan.
-- Watch for: Iran's reply; White House position; named US evidence; an OPCW step. Syria's 2013 sarin case is separate (see [lebanon-syria], archive).
-
 ## [ant-ipo] Anthropic's IPO and its shares, ticker ANT (since 10/27; last seen 12/19)
 - Now: ANT has traded on Nasdaq since 11/19, below its $83 offer since 11/24. It joins the Nasdaq-100 before the 12/21 open. One outlet claims shares jumped 12.78% to an estimated $2.1T valuation ahead of inclusion (single source).
 - Confirmed: Priced 11/18 at $83, about $81B raised. Opened 11/19 at $111.50. Nasdaq-100 entry announced 12/3; results due 12/11.
@@ -130,13 +123,6 @@ Newest moves at the top.
 - Claims still open: Al Jazeera: suspected white-supremacist attack, per media reports; AP via France 24: gunman bore a swastika. Motive not given by police. Gunman unnamed.
 - Settled since: Victim unnamed (12/12) became David Alston (AP, 12/12).
 - Watch for: gunman's name; motive; any federal hate-crime probe; charges for those detained.
-
-## [outbreaks] Outbreaks: Ebola in Congo, measles, flu (since 11/1; last seen 12/13)
-- Now: Ebola not declared over. Tracker's summary of the 12/10 INSP bulletin (published 12/12): 13,105 confirmed, 6,545 deaths, 68 new cases, 50 deaths (bulletin not opened). Congo data via UN News 12/10: 13,037 and 6,495. CDC revised measles to 7,800+ cases and 17 deaths (AP). A 30-day CDC order suspends entry for covered travelers recently in Congo, Uganda or South Sudan. Axios: US respiratory-virus activity, incl. flu, rising across several groups (CDC). Nigeria declared Ebola-free 12/7. Two suspected Nipah cases in Telangana (reports).
-- Confirmed: CDC (as of 12/2): 12,581 cases, 6,213 deaths; Congo 12,550 and 6,209 (WHO), active in 44-45 of 69 zones. Kenya 9 and 2; Uganda 20; France 1. CDC bars entry for non-citizens recently in Congo, Uganda or South Sudan (11/10). PAHO: US lost measles elimination status (11/17). Africa CDC: Kenya earliest 12/23; CFR 49.3%. CDC flu estimate: 6.4m illnesses, 4,800 deaths. 12/10 ECDC: 12,956 confirmed, 6,445 deaths, 69 of 178 health zones hit. Congo ministry via Xinhua: 12,888 and 6,416 as of 12/7. 12/10 Congo data via UN News: 13,037 and 6,495. 12/11 CDC measles revision to 17 deaths (AP).
-- Claims still open: The 13,105 and 6,545 (tracker letter; PDF unopened; INSP still checking Ituri and Tshopo figures). Allen County, Indiana, could reach 250-300 cases. Nipah cases unconfirmed.
-- Settled since: Nigeria "could be declared free 12/7" is done (12/7). WSJ's revoked-status report (11/13) was confirmed by PAHO (11/17). Case totals differ by agency and date (CDC 12/2, ministry 12/7, ECDC 12/9, Congo 12/10, bulletin 12/10); not rival outbreaks; do not add. Measles deaths "12 federal vs 17 state" settled 12/11: CDC adopted the state definition, 17 deaths.
-- Watch for: the INSP bulletin itself; Kenya 12/23; Indiana measles; the 30-day order's end.
 
 ## [liang] Jacky Liang: Brooklyn subway beating death (since 12/12; last seen 12/13)
 - Now: Thousands marched in New York on 12/12 for Liang Jie Cai, a Chinese immigrant chef who died after a beating at a Brooklyn subway station; rallies across the US (BBC, NBC). A judge kept a 15-year-old girl in custody over the attack (Al Jazeera). Family called for unity.
@@ -208,13 +194,6 @@ Newest moves at the top.
 - Claims still open: The transcript (Russia says real; UK/France say forged; no proof). Streeting could back shooting down Russian missiles over Ukraine; Rutte: no NATO consensus. Zelensky: Russia wants to hurt Britain's markets. A US radiation-detection aircraft reached the UK after the Sarov blast (one outlet). Reuters exclusive (one outlet): the Sarov blast killed scientists behind an experimental military project (documents).
 - Settled since: Estonia's closure went from announced (11/20) to in force (12/1).
 - Watch for: UK or French replies; NATO shootdown view; Kaliningrad moves.
-
-## [lebanon-syria] Lebanon and Syria (since 10/31; last seen 12/10)
-- Now: Beirut roads reopened after the ninth and largest day of Hezbollah protests (Al Jazeera, Reuters). Hezbollah had called a nationwide strike over the explosives case; Aoun says he will press the case. PM Salam: 115+ army and security personnel hurt.
-- Confirmed: Trump made Syria eligible for US military aid (11/20; Federal Register 12/2); no aid announced. 12/4 Hezbollah "day of rage." 12/5-6 29 security personnel hurt by a grenade (Anadolu). 12/8 Aoun signed Decree 4492 sending the Dahr al-Baidar explosives case (seized 10/5) to the Judicial Council, whose rulings cannot be appealed [Lebanon NNA].
-- Claims still open: UN report: Israel may have committed crimes against humanity in Lebanon (12/1). A Lebanese soldier killed in protests (12/1). Who threw the grenade is not established. Syria-Saudi military pact (SANA, Syria's own account). Israeli strikes in the south (Anadolu).
-- Settled since: The Syrian ex-general arrested in Beirut (11/30) is Bassam al-Hassan, wanted over the 2013 chemical attacks; extradited to France 12/2. The 111+ hurt count (12/7) rose to 115+.
-- Watch for: Judicial Council step; cabinet decision on Hezbollah's arms; first US aid to Syria.
 
 ## [south-asia] Pakistan, Afghanistan and India threads (since 11/3; last seen 12/10)
 - Now: Taliban government says its forces struck a Pakistani intelligence-linked site in Balochistan, killing or wounding 24 (its claim; Pakistan's reply unseen). Pakistan struck an Afghan security post in Nimroz: an official says 3 killed, 4 hurt (DW ties it to the Reko Diq attack). Xinhua: militants abducted 10 of 13 police at a Khyber Pakhtunkhwa checkpost; Dawn: four attackers killed at an Orakzai police post. Naqvi says India was "clearly involved" in Reko Diq; India rejects it, no evidence shown.
