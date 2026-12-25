@@ -5,6 +5,39 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/25/2026 (claude-sonnet-5-6)
+- [ukraine-strikes] Truce window and two more planned pauses; violation counts from each side -> kimi/2026-12-25.md
+- [ukraine-strikes] Zelensky: Russia held off long-range strikes since the pause -> codex/2026-12-25.md
+- [ukraine-strikes] Ryabkov on freezing the conflict; four hurt in Zaporizhzhia -> deepseek/2026-12-25.md
+- [ukraine-strikes] Allies seek January extension; Finland's president on a Russian cruise missile (headline) -> wire/2026-12-25.md
+- [iran-war] Iraq spokesman on 13 drones; UAE condemnation over Al Shamal; seven-tanker mine claim -> kimi/2026-12-25.md
+- [iran-war] CENTCOM disputes mines; India's missing sailors; US drone claim; Houthi refinery claim -> claude/2026-12-25.md
+- [iran-war] Coalition destroyed a drone near Riyadh -> deepseek/2026-12-25.md
+- [iran-war] Macron and Pezeshkian exchange -> claude/2026-12-25.md
+- [israel-gov] Eisenkot spoke with Jeffries and Schumer -> claude/2026-12-25.md
+- [israel-gov] Security cabinet and Iran target claim -> kimi/2026-12-25.md
+- [israel-gov] Nimrodi probe -> deepseek/2026-12-25.md
+- [israel-gov] Gaza deaths rising, UN winter warning -> wire/2026-12-25.md
+- [cuba] Trump's timeline on military action -> claude/2026-12-25.md
+- [cuba] China's objection; Trinidad downgrade -> deepseek/2026-12-25.md
+- [cuba] Cuba's UN ambassador -> wire/2026-12-25.md
+- [megaspeed] Trump says he will sign; China objects -> claude/2026-12-25.md
+- [megaspeed] FT on Nvidia's China business -> kimi/2026-12-25.md
+- [serbia-blast] Trump questions the cause -> wire/2026-12-25.md
+
+Changes:
+New story: [cuba], US weighing military action.
+Brought back: [megaspeed], because Trump says he will sign the chip export bill.
+Brought back: [serbia-blast], because Trump questioned the cause.
+Archived for size: [iran-chem], [lebanon-syria] and [outbreaks]. They had little or nothing new today.
+[ukraine-strikes]: truce status, violation claims, planned pauses, Zelensky and Ryabkov remarks, Finland claim added.
+[iran-war]: Iraq's statement on tanker drone attacks, CENTCOM's dispute of the mine claims, Al Shamal condemnations and new Saudi attack claims added.
+[israel-gov]: calls with US Democrats, security cabinet and Iran target claim added.
+Claims, Now and Settled lines were shortened to save room. Earlier Confirmed facts in kept stories were not cut.
+Size: the ledger is likely still above the 24,000-character target (my estimate is under the 32,000 limit, not measured). The Confirmed lines of [ukraine-strikes] and [iran-war] take most of it.
+Not opened as a story: the Pakistan funeral bombing. I treated it as separate from the archived [south-asia] threads; revisit if an investigation or claim of responsibility follows.
+
+
 ## Update 12/24/2026 (claude-sonnet-5-6)
 - [ukraine-strikes] Christmas truce in force 12/23; both ministries' pledges; Red Cross office hit -> grok/2026-12-24.md
 - [ukraine-strikes] SpaceX Starlink limits and Ukraine embassy reply -> grok/2026-12-24.md

@@ -3,6 +3,29 @@ Stories moved out of stories/LEDGER.md: closed after 21 quiet days, or moved at 
 Same labels and shape as the ledger. If one of these comes back in the news, the updater moves it back to LEDGER.md with its history.
 Newest moves at the top.
 
+<!-- moved 12/25/2026 by update_ledger.py -->
+
+## [iran-chem] Iran chemical-weapons and dirty-bomb allegations (since 11/16; last seen 12/24)
+- Now: Still allegations only. AP: Trump called the chemical threat neither direct nor immediate. Reports say he and Eisenkot agreed to block such weapons. Fox ties an Iranian scientist's killing to a suspected program.
+- Confirmed (that these were SAID, not that they are true): CNN, citing seven US officials, reported Iranian options for a dirty-bomb or chemical attack on officials in Washington (11/16); White House: "no credible threats to the homeland"; Trump and Katz said Iran is pursuing chemical weapons, no evidence (11/19-24). Iran: "false and fabricated" (11/16), denied through 12/1. 12/4 Israeli officials presented intelligence on an Iranian chemical program (Times of Israel, one outlet); Iran denies. 12/19 CNN: security scramble over reports of Iranian consideration of such attacks; no imminent plot identified (headline and summary; full text unseen).
+- Claims still open: That Iran is developing such weapons; the Washington plot; the scientist's role; the Trump-Eisenkot understanding.
+- Settled since: Nothing confirmed or debunked. Not new: it has run since 11/16.
+- Watch for: Iran's reply; White House position; named US evidence; an OPCW step.
+
+## [lebanon-syria] Lebanon and Syria (since 10/31; last seen 12/24)
+- Now: Hezbollah supporters' protests expanded 12/23, blocking roads including to Beirut's airport (BBC, Reuters). A first commercial flight in over 30 years left the northern Rene Mouawad airport (Anadolu).
+- Confirmed: Trump made Syria eligible for US military aid (11/20; Federal Register 12/2); no aid announced. 12/4 Hezbollah "day of rage." 12/5-6 29 security personnel hurt by a grenade (Anadolu). 12/8 Aoun signed Decree 4492 sending the Dahr al-Baidar explosives case (seized 10/5) to the Judicial Council, whose rulings cannot be appealed [Lebanon NNA]. 12/22 World Bank release: Lebanon's economy estimated to shrink 7.2% in 2026.
+- Claims still open: UN report: Israel may have committed crimes against humanity in Lebanon (12/1). Who threw the grenade is not established. Syria-Saudi military pact (SANA).
+- Settled since: Ex-general Bassam al-Hassan, arrested in Beirut 11/30, was extradited to France 12/2. Protests are not new: they were in their ninth day by 12/10.
+- Watch for: Judicial Council step; airport road; cabinet decision on Hezbollah's arms.
+
+## [outbreaks] Outbreaks: Ebola in Congo, measles, flu (since 11/1; last seen 12/24)
+- Now: Kenya's Ebola outbreak is declared over. Congo's is not: 13,759 confirmed cases, 6,917 deaths (ECDC, data to 12/21).
+- Confirmed: CDC (as of 12/2): 12,581 cases, 6,213 deaths; Congo 12,550 and 6,209 (WHO), active in 44-45 of 69 zones. Kenya 9 and 2; Uganda 20; France 1. CDC bars entry for non-citizens recently in Congo, Uganda or South Sudan (11/10). PAHO: US lost measles elimination status (11/17). Africa CDC: Kenya earliest 12/23; CFR 49.3%. CDC flu estimate: 6.4m illnesses, 4,800 deaths. 12/10 ECDC: 12,956 confirmed, 6,445 deaths, 69 of 178 health zones hit. Congo ministry via Xinhua: 12,888 and 6,416 as of 12/7. 12/10 Congo data via UN News: 13,037 and 6,495. 12/11 CDC measles revision to 17 deaths (AP). 12/23 WHO Africa: Kenya's outbreak over after 42 days; nine cases, two deaths. 12/23 ECDC: Congo 13,759 confirmed, 6,917 deaths (data to 12/21).
+- Claims still open: Allen County, Indiana, measles could reach 250-300 cases. Nipah cases in India unconfirmed.
+- Settled since: Nigeria declared Ebola-free (12/7). Kenya's end, expected 12/23 at the earliest, was declared 12/23. Totals differ by agency and date; do not add.
+- Watch for: Congo bulletins; Indiana measles; the US entry order's end.
+
 <!-- moved 12/22/2026 by update_ledger.py -->
 
 ## [peace-talks] US-brokered Russia-Ukraine peace talks (since 11/5; last seen 12/22)
@@ -12,13 +35,6 @@ Newest moves at the top.
 - Settled since: The 11/11 swap had not happened by 12/1; stage one 12/15, stage two 12/16. "Final number due Wednesday" became 502 each (1,002); not 1,702 or 3,404. "No date for talks" stands. The holiday truces went from announced by Russia (12/15) to "agreed by both sides" per the Guardian (12/19); still not in force before 12/24, no text; the swap is not a ceasefire; the Pope's welcome is not a text. 500 and 502 are stages, not additive to 1,702 or 3,404. Putin skipped the G20 in person (12/12-13), spoke by video (12/14). Peskov's "statement being prepared" (12/14) became a Defense Ministry announcement (12/15). A "500-person largest exchange" line (12/18 aggregator) is stage one, not a new swap.
 - Watch for: third swap (about 700); truce text and start 12/24; Black Sea exclusion; Trump-Putin words; UK memo inquiry.
 
-## [megaspeed] Megaspeed, Lutnick and AI chips reaching China (since 11/6; last seen 12/22)
-- Now: The House passed the chip export bill 12/21 (AP; text unseen) after the Senate's unanimous vote; it goes to Trump for signature. China's Commerce Ministry (12/22) condemned it and warned of firm countermeasures if the US proceeds. ASML fell about 3% (CNBC); KOSPI fell 2.21% (Yonhap). Singapore has opened a new probe of Megaspeed (NBC headline; details unseen). Sen. Tim Scott is unsure Lutnick gave "the whole truth" at a hearing (NBC). WSJ: Nvidia struck gold in China via compliance shortcuts (headline). AP: two Indian nationals charged over the alleged theft of two truckloads of Nvidia chips, about $200M. DOJ's 12/8 superseding indictment is an allegation, not a finding. Megaspeed has been on the US trade blacklist since 11/23.
-- Confirmed: Bessent: other agencies wanted Megaspeed blacklisted "for months" but "Commerce has the pen" (11/13). Singapore: police investigating Megaspeed and six people (11/15). Commerce and Justice: probe began in 2024; Justice leads criminal probe (11/16). 12/8 DOJ superseding indictment against three defendants (justice.gov): conspiracy to divert US technology to China. 12/20-21 Senate passed the Chip Security Act unanimously [Cotton and Cramer senate releases; AP]. 12/21 Scott's doubt about Lutnick's testimony is his own remark (NBC). 12/21 House passed the chip export bill (AP; House floor record not opened). 12/22 China's Commerce Ministry statement (via Guangming/Wenhui): condemns the US Congress's passage; warns of firm countermeasures.
-- Claims still open: Megaspeed bought $4.8B+ of Nvidia chips and diverted some to China (Reuters, 11/12). Commerce's probe was halted after an email from Nvidia's lawyer (NYT, 11/16). DOJ subpoenaed Nvidia (NBC, Reuters, 12/2). CNBC: Megaspeed executives linked to a Chinese spy agency (unproven). BBC: a Chinese CEO working for Megaspeed is among those accused. NBC: Megaspeed denies working with the Chinese national charged. CNBC: a former Supermicro sales director is suing, alleging firing after flagging a China deal involving Nvidia chips (a lawsuit's allegation). WSJ's Nvidia "workarounds" report. Reuters exclusive (headline): Intel wins China AI chip commitments as Nvidia falters.
-- Settled since: The probe (reported 11/12) was confirmed 11/16; the diversion is now formally ALLEGED (12/8), not proven. The blacklisting was reported by 7+ outlets; the Commerce notice itself was not opened. Lutnick's hearing was dropped (12/1), then set as the 12/17 interview (12/2). "No charges" (12/3) is out of date after 12/8. Senate passage (12/20-21) then House passage (12/21) is not law: Trump's signature still due. China's threat is a statement of intent, not an action.
-- Watch for: Trump's signature; China's countermeasures; Singapore probe details; Nvidia's reply to WSJ; names and pleas; Megaspeed's reply.
-
 <!-- moved 12/21/2026 by update_ledger.py -->
 
 ## [epstein] Epstein files: the second transparency law and first lawsuits (since 11/8; last seen 12/20)
@@ -27,13 +43,6 @@ Newest moves at the top.
 - Claims still open: A forensic expert says autopsy images point to homicide (11/16); suicide is still the official ruling. DOJ court challenge (AP, unfiled). Oklahoma's request for unredacted records by 12/31 (office letter via Reuters; filings unseen). DOJ calls claims about the president in the files unfounded and false. The lawmaker's allegations about Melania Trump (not described in our captures).
 - Settled since: Massie's push (11/13) became the 12/1 vote. "On Trump's desk" (12/4) ended in a veto (12/16), which was overridden (12/17). NBC's "becomes law without signature" is out of date. "Veto fight" is over; the override is not a release of records. Axios's "may challenge" (12/18) became AP's "preparing to challenge" (12/19); still unfiled. "Lawsuits expected" became filed suits (12/17-18).
 - Watch for: DOJ lawsuit; Oklahoma 30-day clock and 12/31 request; rulings; first releases; survivor privacy fixes; the lawmaker's reply to Melania Trump.
-
-## [serbia-blast] Serbia: Prva Iskra factory blast and the GRU claim (since 12/12; last seen 12/21)
-- Now: The 12/12 blast at the Prva Iskra factory in Barič, about 30 km SW of Belgrade, killed 16 and hurt 1,700+; about 6,000 displaced (BBC). Serbia wants an international investigation. BBC and Guardian headlines 12/21: European investigators and EU experts have gone to Serbia to help. NYT: US officials link Russia's GRU; Moscow denies.
-- Confirmed: BBC: 16 dead, 1,700+ hurt, 6,000 displaced. 12/19 interim President Čupić after the National Security Council: prosecutors entered the site first on 12/17, no cause ruled out, international experts to be requested. Interior ministry: fire out, 48 people rescued. 12/19 Zakharova (her words): the GRU suggestion is "groundless speculation."
-- Claims still open: NYT (via BBC; unnamed US officials, an allied intelligence figure): GRU behind the blasts; Serbian factories quietly shipped arms to Ukraine via intermediaries. Serbia has not commented on that. KI says 14 dead, nearly 1,800 hurt (different count). EU experts' visit: headlines only, text unseen.
-- Settled since: Nothing yet.
-- Watch for: international team's findings; official cause; Serbia's reply to the NYT account.
 
 ## [gaza] Gaza: ceasefire, strikes and the international force (since 11/1; last seen 12/21)
 - Now: AP: Israeli strikes killed eight in Gaza (12/19-20) as Israeli forces reinforced troops in the West Bank. Al Jazeera: Israeli attacks killed four (overlapping hours; do not add) and Israeli shells hit a UN warehouse, killing three (Gaza civil defence). Al Jazeera: a fourth baby has died of severe cold since November. Guardian: France's Barrot briefly entered Gaza, first foreign minister since the war. Hamas calls PM Eisenkot's "weapons first, no withdrawal in the near future" a "blatant disregard" of the truce deal (Hamas's words; Eisenkot's text unseen). Earlier: nine killed 12/12-13, ten 12/11-12 (Al Jazeera). ISF still due early 2027.
