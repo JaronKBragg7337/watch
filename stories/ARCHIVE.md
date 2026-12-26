@@ -3,6 +3,15 @@ Stories moved out of stories/LEDGER.md: closed after 21 quiet days, or moved at 
 Same labels and shape as the ledger. If one of these comes back in the news, the updater moves it back to LEDGER.md with its history.
 Newest moves at the top.
 
+<!-- moved 12/26/2026 by update_ledger.py -->
+
+## [serbia-blast] Serbia: Prva Iskra factory blast and the GRU claim (since 12/12; last seen 12/26)
+- Now: Trump questions the cause, asking "Why would it be Russia?" (NBC). No official cause shown.
+- Confirmed: BBC: 16 dead, 1,700+ hurt, 6,000 displaced. 12/19 interim President Čupić after the National Security Council: prosecutors entered the site first on 12/17, no cause ruled out, international experts to be requested. Interior ministry: fire out, 48 people rescued. 12/19 Zakharova (her words): the GRU suggestion is "groundless speculation."
+- Claims still open: NYT (via BBC; unnamed US officials, an allied intelligence figure): GRU behind the blasts; Serbian factories quietly shipped arms to Ukraine via intermediaries. Serbia has not commented on that. KI says 14 dead, nearly 1,800 hurt (different count). EU experts' visit: headlines only.
+- Settled since: Nothing yet.
+- Watch for: international team's findings; official cause; Serbia's reply to the NYT account.
+
 <!-- moved 12/25/2026 by update_ledger.py -->
 
 ## [iran-chem] Iran chemical-weapons and dirty-bomb allegations (since 11/16; last seen 12/24)
@@ -18,13 +27,6 @@ Newest moves at the top.
 - Claims still open: UN report: Israel may have committed crimes against humanity in Lebanon (12/1). Who threw the grenade is not established. Syria-Saudi military pact (SANA).
 - Settled since: Ex-general Bassam al-Hassan, arrested in Beirut 11/30, was extradited to France 12/2. Protests are not new: they were in their ninth day by 12/10.
 - Watch for: Judicial Council step; airport road; cabinet decision on Hezbollah's arms.
-
-## [outbreaks] Outbreaks: Ebola in Congo, measles, flu (since 11/1; last seen 12/24)
-- Now: Kenya's Ebola outbreak is declared over. Congo's is not: 13,759 confirmed cases, 6,917 deaths (ECDC, data to 12/21).
-- Confirmed: CDC (as of 12/2): 12,581 cases, 6,213 deaths; Congo 12,550 and 6,209 (WHO), active in 44-45 of 69 zones. Kenya 9 and 2; Uganda 20; France 1. CDC bars entry for non-citizens recently in Congo, Uganda or South Sudan (11/10). PAHO: US lost measles elimination status (11/17). Africa CDC: Kenya earliest 12/23; CFR 49.3%. CDC flu estimate: 6.4m illnesses, 4,800 deaths. 12/10 ECDC: 12,956 confirmed, 6,445 deaths, 69 of 178 health zones hit. Congo ministry via Xinhua: 12,888 and 6,416 as of 12/7. 12/10 Congo data via UN News: 13,037 and 6,495. 12/11 CDC measles revision to 17 deaths (AP). 12/23 WHO Africa: Kenya's outbreak over after 42 days; nine cases, two deaths. 12/23 ECDC: Congo 13,759 confirmed, 6,917 deaths (data to 12/21).
-- Claims still open: Allen County, Indiana, measles could reach 250-300 cases. Nipah cases in India unconfirmed.
-- Settled since: Nigeria declared Ebola-free (12/7). Kenya's end, expected 12/23 at the earliest, was declared 12/23. Totals differ by agency and date; do not add.
-- Watch for: Congo bulletins; Indiana measles; the US entry order's end.
 
 <!-- moved 12/22/2026 by update_ledger.py -->
 
@@ -212,13 +214,6 @@ Newest moves at the top.
 - Watch for: Pakistan's reply to Kabul; final toll; IMF board 12/11 on $1.21bn.
 
 <!-- moved 12/9/2026 by update_ledger.py -->
-
-## [sudan] Sudan's war (since 11/1; last seen 12/7)
-- Now: Army/RSF fighting continues; UN guesthouse in Nyala hit 12/3. HRW says the UAE trained and instructed Colombian fighters and at times the RSF; the UAE denies it (Reuters summary).
-- Confirmed: The UAE quit the US-Saudi-Egypt-UAE "Quad" peace group (Gargash on X, 12/2); Sudan welcomed it and hopes for an end to "interference" (foreign ministry, 12/3); a Saudi official said Riyadh will continue. UN: at least 2,230 civilians killed January-October, 1,630+ by drones (11/18). Guterres: 19M+ face acute hunger, aid plan under half funded (12/3). HRW report published 12/7 (it wrote to the UAE 12/3; no reply).
-- Claims still open: HRW rests on 11 ex-RSF officers and 7 Colombian fighters. UN panel: UAE funded Colombian mercenaries (Bloomberg, 11/6). Blue Nile survey: 50,000+ families.
-- Settled since: Nothing yet.
-- Watch for: a UAE statement; Al-Nuhud, El Obeid.
 
 ## [deaths] Deaths of Warren Buffett and Michael Caine (since 12/1; last seen 12/8)
 - Now: Buffett buried in a small ceremony (AP, 12/4). Banksy made a tribute to Caine (ABC, 12/8).

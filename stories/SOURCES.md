@@ -5,6 +5,36 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/26/2026 (claude-sonnet-5-6)
+- [ukraine-strikes] Truce ended; Kyiv struck; toll counts differ -> claude/2026-12-26.md
+- [ukraine-strikes] Finland president: highly likely Russian Kh-101 -> codex/2026-12-26.md
+- [ukraine-strikes] Finland summoned Russia's ambassador -> perplexity/2026-12-26.md
+- [ukraine-strikes] Draft decree, Crimea bridge cars -> claude/2026-12-26.md
+- [iran-war] Qatar letters to the UN on Al Shamal -> kimi/2026-12-26.md
+- [iran-war] Kataib Hezbollah claim; Araghchi on talks -> kimi/2026-12-26.md
+- [iran-war] Kuwait says drones came from Iraq; Australian navy designation -> claude/2026-12-26.md
+- [iran-war] Four more tankers claimed -> kimi/2026-12-26.md
+- [cuba] Warship, FAA rerouting, drills -> deepseek/2026-12-26.md
+- [megaspeed] China warns of "chaos"; bill unsigned -> codex/2026-12-26.md
+- [megaspeed] Rare earth curbs weighed -> kimi/2026-12-26.md
+- [israel-gov] Liberman letter on Netanyahu -> kimi/2026-12-26.md
+- [sudan] Sudan accuses Ethiopia -> claude/2026-12-26.md
+- [outbreaks] Ebola tracker totals -> claude/2026-12-26.md
+- [outbreaks] MERS, China CDC flu, Korea flu -> kimi/2026-12-26.md
+
+Changes:
+Ukraine: truce ended and Kyiv was struck; Finland's attribution added.
+Iran war: Qatar's UN letters, the militia claim on the Kuwait base and Araghchi's remarks added.
+Cuba: warship and flight rerouting reports added as claims; Trinidad recall noted.
+Chips: China's new warning and rare earth report added.
+Israel: Liberman's probe request added as an allegation.
+Sudan: brought back from the archive with the Ethiopia accusation.
+Outbreaks: brought back from the archive with Ebola, MERS and flu updates.
+Serbia blast: archived to save room, as the least live story.
+Left in the archive for size, though today's news touched them: gaza, lebanon-syria, russia-europe, peace-talks, epstein, north-korea. Related new facts for Ukraine, Finland and Israel sit in the live stories.
+The ledger is still likely above the 24,000-character target, mainly because of the Confirmed lines for Ukraine and Iran, which may not be cut.
+
+
 ## Update 12/25/2026 (claude-sonnet-5-6)
 - [ukraine-strikes] Truce window and two more planned pauses; violation counts from each side -> kimi/2026-12-25.md
 - [ukraine-strikes] Zelensky: Russia held off long-range strikes since the pause -> codex/2026-12-25.md
