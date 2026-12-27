@@ -55,6 +55,8 @@ TOWNS = [
      "events": [("Visit Wabash County events", "https://visitwabashcounty.com/event/rss/")]},
     {"town": "Clinton, Indiana", "point": (39.6567, -87.3981), "tz": "America/Indiana/Indianapolis",
      "about": r"Clinton, Ind|Clinton, IN\b|Vermillion County|South Vermillion",
+     # 12/27/2026: the 12/23 show aired a Clinton, IOWA library item for Clinton, Indiana. Same-name towns elsewhere never count.
+     "not": r"\bIowa\b|Clinton County|Clinton, (IA|IL|Ill|Illinois|MI|Mich|Michigan|MS|Miss|Mississippi|NC|N\.C|NJ|N\.J|OK|Okla|Oklahoma|TN|Tenn|Tennessee|MA|Mass|Massachusetts|CT|Conn|Connecticut|MD|Md|Maryland|MO|Mo|Missouri|SC|S\.C|UT|Utah|AR|Ark|Arkansas|WA|Wash|Washington|NY|N\.Y|KY|Ky|Kentucky|Ohio)\b",
      "news": [("Tribune-Star", "https://www.tribstar.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&q=%22Vermillion+County%22"),
               ("Tribune-Star", "https://www.tribstar.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc&q=%22Clinton%2C+Ind%22"),
               ("MyWabashValley", "https://www.mywabashvalley.com/news/local-news/feed/"),
@@ -167,6 +169,7 @@ def news(town, feeds, report):
     items, seen = [], set()
     cutoff = NOW - timedelta(days=NEWS_DAYS)
     about = re.compile(town["about"], re.I)
+    other = re.compile(town["not"], re.I) if town.get("not") else None   # a same-name town in another state: drop it
     for name, url in feeds:
         rec = {"town": town["town"], "kind": "news", "feed": name, "url": url, "ok": False, "found": 0, "kept": 0, "old_or_undated": 0, "duplicate": 0}
         report.append(rec)
@@ -192,6 +195,9 @@ def news(town, feeds, report):
                 continue
             seen.add(norm(title))
             summary = "" if google else clean(d.get("description") or d.get("summary"))
+            if other and other.search(f"{title} . {summary} . {source} . {link}"):
+                rec["other_place"] = rec.get("other_place", 0) + 1   # e.g. Clinton, Iowa: never aired as Clinton, Indiana
+                continue
             school, why = label(f"{title} . {summary} . {source} . {'' if google else link}")
             items.append({"town": town["town"], "title": title, "source": source, "link": link, "time": t.isoformat(timespec="minutes"),
                           "about_town": bool(about.search(f"{title} . {summary}")), "school": school, "reason": why})
