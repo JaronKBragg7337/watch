@@ -37,13 +37,15 @@ _run = partial(subprocess.run, creationflags=NOWIN)
 GIT_ENV = dict(os.environ, GIT_TERMINAL_PROMPT="0", GCM_INTERACTIVE="never", GIT_HTTP_LOW_SPEED_LIMIT="1000", GIT_HTTP_LOW_SPEED_TIME="30")
 
 # name, file, Windows task, due (HH:MM: normally filed by), min bytes, must-have, where its last log line lives
+# Jaron 12/27/2026 9:14 AM: "Any and I mean ANY AI out of the news is critical. Blow my phone up any way you can." -> every desk is a MUST desk
+# and EVERY gate run (3:18, 3:32, 3:42) buzzes his phone at urgent priority while any desk is missing.
 DESKS = [
-    ("grok",       "grok/{d}.md",       "Watch Grok Meridian",    "02:05", 3000, False, "collectors/grok_runs.log"),
-    ("msi",        "msi/{d}.md",        "Watch MSI Reader",       "03:06", 2000, False, None),
-    ("perplexity", "perplexity/{d}.md", "Watch Perplexity Scout", "03:14", 2000, False, None),
+    ("grok",       "grok/{d}.md",       "Watch Grok Meridian",    "02:05", 3000, True,  "collectors/grok_runs.log"),
+    ("msi",        "msi/{d}.md",        "Watch MSI Reader",       "03:06", 2000, True,  None),
+    ("perplexity", "perplexity/{d}.md", "Watch Perplexity Scout", "03:14", 2000, True,  None),
     ("claude",     "claude/{d}.md",     "Watch Claude Desk",      "03:16", 3000, True,  r"C:\Users\lilli\AI-Shared\projects\news-show\runs.log"),
     ("kimi",       "kimi/{d}.md",       "Watch Kimi First Light", "03:16", 3000, True,  "collectors/kimi_runs.log"),
-    ("codex",      "codex/{d}.md",      "Watch Codex Writer",     "03:17", 3000, False, "collectors/codex_runs.log"),
+    ("codex",      "codex/{d}.md",      "Watch Codex Writer",     "03:17", 3000, True,  "collectors/codex_runs.log"),
     ("deepseek",   "deepseek/{d}.md",   "Watch DeepSeek Reader",  "03:41", 3000, True,  "collectors/deepseek_runs.log"),
 ]
 STUB_WORDS = ("no run took place", "did not run", "nothing to report today")
@@ -301,12 +303,13 @@ def main():
                     _run([PY, str(AI / "tools" / "ntfy-say.py"), "News sources", f"The news source check couldn't reach Claude's mailbox. {subject}. {notes[0][:160]}"], capture_output=True, timeout=60)
                 except Exception:
                     pass
-        if FINAL and missing_must and not DRY:
+        if missing_must and not DRY:   # every run, not just the final one (Jaron 12/27)
             names = ", ".join(n.capitalize() for n in missing_must)
+            msg = (f"{names} didn't file in time for today's 3:45 show, so it goes out without {'it' if len(missing_must) == 1 else 'them'}. Claude has the details."
+                   if FINAL else f"{names} has no news file yet ({NOW:%H:%M}). Re-running it now; the show is read at 3:45.")
             try:
-                _run([PY, str(AI / "tools" / "ntfy-say.py"), "News sources",
-                      f"Heads up: {names} didn't file in time for today's 3:45 show, so it goes out without {'it' if len(missing_must) == 1 else 'them'}. Claude has the details."],
-                     capture_output=True, timeout=60)
+                _run([PY, str(AI / "tools" / "ntfy-say.py"), "NEWS: AI MISSING", msg],
+                     capture_output=True, timeout=60, env=dict(os.environ, NTFY_PRIORITY="urgent", NTFY_TAGS="rotating_light"))
             except Exception:
                 pass
 
