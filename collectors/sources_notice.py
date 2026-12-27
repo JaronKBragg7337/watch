@@ -37,10 +37,31 @@ def decide(day):
     return {"date": day, "level": "out", "why": "stand-in was " + (f"DeepSeek, verdict {st.get('verdict')}" if st else "Grok Build or unchecked")}
 
 
+def desks(day):
+    """Every desk by the source gate's own rules (12/27, Jaron: the news must say when ANY AI is missing). The page reads this."""
+    import source_gate as G
+    out = {name: ("missing" if G.desk_problem(rel.format(d=day), low) else "ok") for name, rel, _, _, low, *_ in G.DESKS}
+    if out.get("kimi") == "ok":
+        md = (WATCH / "kimi" / f"{day}.md").read_text(encoding="utf-8", errors="replace").split("\n", 3)
+        if len(md) > 1 and md[1].startswith("STAND-IN"): out["kimi"] = "standin"
+    return out
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     day = args[0] if args else date.today().isoformat()
     note = decide(day)
+    try:
+        # What was filed when the show was written, not what turned up later (Grok filed at 9:25 AM on 12/27, after the show was live).
+        # Run by hand later in the day: keep what the 3:45 run recorded.
+        if "--dry-run" in sys.argv or (day == date.today().isoformat() and datetime.now().strftime("%H:%M") < "04:15"):
+            sys.path.insert(0, str(WATCH / "collectors")); note["desks"] = desks(day)
+        else:
+            url = "https://ygjpnvrwhkrowkrskftk.supabase.co/storage/v1/object/public/news-video/sources-%s.json" % day
+            old = json.load(urllib.request.urlopen(url, timeout=20)).get("desks")
+            if old: note["desks"] = old
+    except Exception as e:
+        print("desk record skipped:", str(e)[:160])   # the Kimi part still goes up as before
     line = f"{datetime.now():%Y-%m-%d %H:%M} | {day} | {note['level']} | {note['why']}"
     if "--dry-run" in sys.argv:
         print("DRY", line, json.dumps(note)); return 0

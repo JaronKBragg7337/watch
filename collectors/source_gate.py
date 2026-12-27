@@ -253,6 +253,20 @@ def main():
             if must:
                 missing_must.append(name)
 
+        # A STAND-IN file (another AI writing a desk's file because that AI's plan lapsed, e.g. Kimi since 12/2 -> DeepSeek) passes the
+        # file checks but the AI itself is OUT. Jaron 12/27: ANY AI missing is critical -> count it as missing on the final run (no re-run:
+        # re-running only makes another stand-in). Dello's 12/27 page label already says "Kimi (DeepSeek filled in)".
+        if FINAL:
+            for name, f, *_ in due:
+                pth = WATCH / f.format(d=DAY)
+                try:
+                    head = pth.read_text(encoding="utf-8", errors="replace").splitlines()[:3] if pth.exists() else []
+                except OSError:
+                    head = []
+                if any(h.startswith("STAND-IN") for h in head) and name not in missing_must:
+                    notes.append(f"{name.upper()} (MUST): STAND-IN file ({head[1][:140] if len(head) > 1 else ''}) - the AI itself did not run")
+                    missing_must.append(name)
+
         # final run: give re-runs and still-running desks until about 3:44:30 to land (the cloud writer clones at ~3:45:40)
         waitfor = reran + waiting
         if FINAL and waitfor and not DRY:
