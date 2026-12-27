@@ -3,14 +3,23 @@ Stories moved out of stories/LEDGER.md: closed after 21 quiet days, or moved at 
 Same labels and shape as the ledger. If one of these comes back in the news, the updater moves it back to LEDGER.md with its history.
 Newest moves at the top.
 
-<!-- moved 12/26/2026 by update_ledger.py -->
+<!-- moved 12/27/2026 by update_ledger.py -->
 
-## [serbia-blast] Serbia: Prva Iskra factory blast and the GRU claim (since 12/12; last seen 12/26)
-- Now: Trump questions the cause, asking "Why would it be Russia?" (NBC). No official cause shown.
-- Confirmed: BBC: 16 dead, 1,700+ hurt, 6,000 displaced. 12/19 interim President Čupić after the National Security Council: prosecutors entered the site first on 12/17, no cause ruled out, international experts to be requested. Interior ministry: fire out, 48 people rescued. 12/19 Zakharova (her words): the GRU suggestion is "groundless speculation."
-- Claims still open: NYT (via BBC; unnamed US officials, an allied intelligence figure): GRU behind the blasts; Serbian factories quietly shipped arms to Ukraine via intermediaries. Serbia has not commented on that. KI says 14 dead, nearly 1,800 hurt (different count). EU experts' visit: headlines only.
-- Settled since: Nothing yet.
-- Watch for: international team's findings; official cause; Serbia's reply to the NYT account.
+## [megaspeed] Chip export bill, Megaspeed and AI chips reaching China (since 11/6; last seen 12/27)
+- Now: The bill is still not reported signed. Trump has said he will sign it. China vows countermeasures.
+- Confirmed: Bessent: other agencies wanted Megaspeed blacklisted "for months" but "Commerce has the pen" (11/13). Singapore: police investigating Megaspeed and six people (11/15). Commerce and Justice: probe began in 2024; Justice leads criminal probe (11/16). 12/8 DOJ superseding indictment against three defendants (justice.gov): conspiracy to divert US technology to China. 12/20-21 Senate passed the Chip Security Act unanimously [Cotton and Cramer senate releases; AP]. 12/21 Scott's doubt about Lutnick's testimony is his own remark (NBC). 12/21 House passed the chip export bill (AP; House floor record not opened). 12/22 China's Commerce Ministry statement (via Guangming/Wenhui): condemns the US Congress's passage; warns of firm countermeasures. 12/24 Trump's own words to NBC: he will sign the bill. 12/26 China's MOFCOM vowed "resolute countermeasures" if it is enacted (CNA).
+- Claims still open: Trump suggested he would limit how it is applied (Washington Post). China weighing rare earth export curbs (Reuters). House vote 331-0 (press). Megaspeed bought $4.8B+ of Nvidia chips and diverted some to China (Reuters). Commerce probe halted after an Nvidia lawyer's email (NYT). DOJ subpoenaed Nvidia (NBC, Reuters). Megaspeed denies working with the Chinese national charged (NBC). FT: H200 shipments halted.
+- Settled since: Diversion is formally ALLEGED (12/8), not proven. Passage is not law until signed. China's threat is not an action. Related: archive [huang].
+- Watch for: the signature; China's countermeasures; Singapore probe; Nvidia; pleas. Separate: US-China tariff truce extended to 7/10/2027 (announced 12/25).
+
+## [sudan] Sudan's war (since 11/1; last seen 12/27)
+- Now: Sudan and the RSF both claim the border town of Gallabat. Sudan accuses Ethiopia; Ethiopia denies backing launches in effect and calls for a ceasefire.
+- Confirmed: The UAE quit the US-Saudi-Egypt-UAE "Quad" peace group (Gargash on X, 12/2); Sudan welcomed it and hopes for an end to "interference" (foreign ministry, 12/3); a Saudi official said Riyadh will continue. UN: at least 2,230 civilians killed January-October, 1,630+ by drones (11/18). Guterres: 19M+ face acute hunger, aid plan under half funded (12/3). HRW report published 12/7 (it wrote to the UAE 12/3; no reply). 12/25 Sudan's accusation against Ethiopia was made (Al Jazeera, Anadolu). 12/26 Sudan's foreign minister called Ethiopia's actions a "declaration of war"; Ethiopia said it is committed to preventing attacks from its territory and urged a ceasefire and talks (Al Jazeera).
+- Claims still open: The crossing from Ethiopia itself. IOM: about 4,975 fled Gallabat 12/25 (Al Jazeera). HRW rests on 11 ex-RSF officers and 7 Colombian fighters. UN panel: UAE funded Colombian mercenaries (Bloomberg, 11/6).
+- Settled since: "No Ethiopian reply seen" (12/26) is answered: Ethiopia replied.
+- Watch for: more border fighting; who holds Gallabat; a UAE statement.
+
+<!-- moved 12/26/2026 by update_ledger.py -->
 
 <!-- moved 12/25/2026 by update_ledger.py -->
 
@@ -20,13 +29,6 @@ Newest moves at the top.
 - Claims still open: That Iran is developing such weapons; the Washington plot; the scientist's role; the Trump-Eisenkot understanding.
 - Settled since: Nothing confirmed or debunked. Not new: it has run since 11/16.
 - Watch for: Iran's reply; White House position; named US evidence; an OPCW step.
-
-## [lebanon-syria] Lebanon and Syria (since 10/31; last seen 12/24)
-- Now: Hezbollah supporters' protests expanded 12/23, blocking roads including to Beirut's airport (BBC, Reuters). A first commercial flight in over 30 years left the northern Rene Mouawad airport (Anadolu).
-- Confirmed: Trump made Syria eligible for US military aid (11/20; Federal Register 12/2); no aid announced. 12/4 Hezbollah "day of rage." 12/5-6 29 security personnel hurt by a grenade (Anadolu). 12/8 Aoun signed Decree 4492 sending the Dahr al-Baidar explosives case (seized 10/5) to the Judicial Council, whose rulings cannot be appealed [Lebanon NNA]. 12/22 World Bank release: Lebanon's economy estimated to shrink 7.2% in 2026.
-- Claims still open: UN report: Israel may have committed crimes against humanity in Lebanon (12/1). Who threw the grenade is not established. Syria-Saudi military pact (SANA).
-- Settled since: Ex-general Bassam al-Hassan, arrested in Beirut 11/30, was extradited to France 12/2. Protests are not new: they were in their ninth day by 12/10.
-- Watch for: Judicial Council step; airport road; cabinet decision on Hezbollah's arms.
 
 <!-- moved 12/22/2026 by update_ledger.py -->
 

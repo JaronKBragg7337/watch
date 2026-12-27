@@ -5,6 +5,40 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/27/2026 (claude-sonnet-5-6)
+- [ukraine-strikes] Klitschko: 1 dead, 14 hurt; Zelensky: 3,000+ buildings without heat -> grok/2026-12-27.md
+- [ukraine-strikes] Finland accuses a Russian plane near Porvoo; Poland drone; North Korean missile claim -> grok/2026-12-27.md
+- [iran-war] Riyadh debris: 2 women killed, 24 hurt -> kimi/2026-12-27.md
+- [iran-war] Kataib Hezbollah embassy warning; Iraq deployment -> kimi/2026-12-27.md
+- [iran-war] Mine claims, tanker off Saudi Arabia, Taiz school -> deepseek/2026-12-27.md
+- [iran-war] Iranian chemist car bomb report; Congress left without defense bill -> perplexity/2026-12-27.md
+- [lebanon-syria] Hezbollah commander killed; airport suspension; sit-in paused -> deepseek/2026-12-27.md
+- [cuba] FAA advisory citing "special operations" -> codex/2026-12-27.md
+- [cuba] Waltz, Díaz-Canel, Cassidy, Southern Command, warship -> grok/2026-12-27.md
+- [cuba] Tanker aircraft moved to Florida -> claude/2026-12-27.md
+- [cuba] Dominican diesel seizure -> codex/2026-12-27.md
+- [israel-gov] Gaza deaths -> codex/2026-12-27.md
+- [israel-gov] Protest clashes, Eisenkot warning, Turkey and Hamas chief -> deepseek/2026-12-27.md
+- [outbreaks] Congo 13,946 cases, 7,021 deaths -> grok/2026-12-27.md
+- [serbia-blast] Presidential vote, toll of 20+, sabotage suspicion -> grok/2026-12-27.md
+- [bangladesh] Prosecutor: Hasina faces immediate arrest -> claude/2026-12-27.md
+- [megaspeed] MOFCOM countermeasures vow -> kimi/2026-12-27.md
+- [sudan] Gallabat fighting, Ethiopia's reply -> grok/2026-12-27.md
+
+Changes:
+Back from the archive: [lebanon-syria], with the Hezbollah commander's death and the Beirut airport shutdown.
+Back from the archive: [serbia-blast], retitled to include today's presidential vote.
+New story: [bangladesh], Hasina's planned return.
+[ukraine-strikes]: added Kyiv toll, heating outage and Finland's plane accusation. Added the North Korean missile claim and the Poland drone as open claims.
+[iran-war]: added the Riyadh deaths and the Baghdad embassy warning. Noted that the chemist report ties to older allegations in archive [iran-chem].
+[cuba]: the FAA rerouting claim is settled by the FAA's own notice. Added statements and the diesel seizure.
+[israel-gov]: added the Tel Aviv rally, clashes and Gaza deaths.
+[outbreaks]: Congo's ministry confirms over 7,000 Ebola deaths.
+Archived for size: [megaspeed]. The chip bill is still unsigned, so bring it back when it is signed or China acts.
+Archived for size: [sudan]. It had real news today (Ethiopia replied), so bring it back if the border fighting continues.
+Size: the ledger is still well above the 24,000-character target, at roughly 31,000 by my estimate (not counted), close to the 32,000 hard limit. The Confirmed lines of the two war stories take most of it, and they cannot be cut under the current rules.
+
+
 ## Update 12/26/2026 (claude-sonnet-5-6)
 - [ukraine-strikes] Truce ended; Kyiv struck; toll counts differ -> claude/2026-12-26.md
 - [ukraine-strikes] Finland president: highly likely Russian Kh-101 -> codex/2026-12-26.md
