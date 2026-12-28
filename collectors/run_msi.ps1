@@ -32,7 +32,7 @@ foreach ($feed in $feeds) {
         foreach ($node in @($nodes | Select-Object -First 25)) {
             $title = [System.Net.WebUtility]::HtmlDecode([string]$node.SelectSingleNode("./*[local-name()='title']")?.InnerText)
             $urlNode = $node.SelectSingleNode("./*[local-name()='link']")
-            $link = [string]$urlNode?.InnerText
+            $link = [string]${urlNode}?.InnerText
             if (-not $link -and $urlNode -and $urlNode.Attributes["href"]) { $link = [string]$urlNode.Attributes["href"].Value }
             if ([string]::IsNullOrWhiteSpace($title) -or [string]::IsNullOrWhiteSpace($link)) { continue }
             $dateNode = $node.SelectSingleNode("./*[local-name()='pubDate' or local-name()='published' or local-name()='updated' or local-name()='date']")
