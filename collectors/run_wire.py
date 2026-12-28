@@ -251,6 +251,9 @@ SAFETY = [
     ("dirty bomb", r"dirty bomb"),
     ("DHS/NTAS bulletin", r"\bntas\b|national terrorism advisory|\bdhs\b.{0,40}\b(bulletin|advisory|alert)|\b(bulletin|advisory|alert)\b.{0,40}\bdhs\b"),
     ("attack on US soil", r"attacks? on (the )?(u\.?s\.?|american|united states|homeland)( soil| mainland| territory)|(u\.?s\.?|american|united states) (soil|homeland) (attack|strike)|attack(s|ed)? (in|on) the homeland|homeland attack|terror(ist)? attack in (the )?(u\.?s\.?|united states)"),
+    # 12/28 (Claude): the US strike on Cuba (2 AM) never reached the safety twin; box 3 "a NEW place" needs US strikes on a country flagged too.
+    ("US strike on another country", r"\b(u\.?s\.?|united states|american|pentagon|trump|hegseth|southcom|centcom)\b.{0,60}\b(strikes?|struck|bomb(s|ed|ing)?|airstrikes?|attack(s|ed)?)\b.{0,60}\b(cuba|havana|venezuela|caracas|mexico|panama|colombia|nicaragua|greenland|north korea|china|russia|iran|iraq|syria|yemen|lebanon|somalia|libya)\b"
+                                     r"|\b(cuba|havana|venezuela|caracas|mexico|panama|colombia|nicaragua|greenland|north korea|china|russia)\b.{0,60}\b(u\.?s\.?|american|united states)\b.{0,20}\b(strikes?|struck|airstrikes?|attack)"),
     ("Indiana/Midwest evacuation or shelter", r"(indiana|midwest|fort wayne|indianapolis|ohio|michigan|illinois|chicago|kentucky|wisconsin).{0,80}(evacuat|shelter[- ]in[- ]place|take shelter|shelter order)|(evacuat|shelter[- ]in[- ]place|take shelter|shelter order).{0,80}(indiana|midwest|fort wayne|indianapolis|ohio|michigan|illinois|chicago|kentucky|wisconsin)"),
 ]
 
