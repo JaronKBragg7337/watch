@@ -5,6 +5,36 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/28/2026 (claude-sonnet-5-6)
+- [cuba] US precision strike on Havana port; Trump's warning -> claude/2026-12-28.md
+- [cuba] Díaz-Canel's account, one injured; Rodríguez severs relations -> grok/2026-12-28.md
+- [cuba] Iran condemned the strike; Kremlin condemnation -> grok/2026-12-28.md
+- [cuba] Rubio direct talks (claim, headline) -> wire/2026-12-28.md
+- [ukraine-strikes] Zelensky weekly drone and bomb figures; Lavrov rejects permanent ceasefire -> codex/2026-12-28.md, kimi/2026-12-28.md
+- [ukraine-strikes] Karachev strike, DTEK blackouts, new pause dates, Polish drone finding -> grok/2026-12-28.md
+- [iran-war] Letter offering talks (claim), mine claim -> claude/2026-12-28.md
+- [iran-war] Enriched uranium stays in Iran -> perplexity/2026-12-28.md
+- [iran-war] Nuclear chief on inspections; tanker hit near Oman (headlines) -> wire/2026-12-28.md
+- [lebanon-syria] Beirut blasts, Bekaa strikes -> claude/2026-12-28.md
+- [lebanon-syria] Southern Syria water station (headline) -> wire/2026-12-28.md
+- [bangladesh] Hasina says turned back; BBC Bengali toll (from aired episode and wire) -> wire/2026-12-28.md
+- [serbia-blast] Saicic victory claim and differing shares -> grok/2026-12-28.md
+- [israel-gov] Eisenkot "firm hand" -> codex/2026-12-28.md
+- [outbreaks] 14,001 cases, 7,066 deaths -> claude/2026-12-28.md
+
+Changes:
+Cuba: US strike added; relations break added; marked as changing the earlier "no decision" picture; moved to the top.
+Ukraine: Zelensky's weekly figures, Karachev strike, Lavrov's ceasefire refusal, Kyiv blackouts and Polish drone finding added.
+Iran: reported talks offer and rejection, new mine claim and uranium stance added.
+Lebanon: Bekaa strikes and Beirut blasts added.
+Bangladesh: Hasina's failed return added; retitled.
+Serbia: victory declaration added; results still not final.
+Israel: Eisenkot's "firm hand" added.
+Ebola: new ministry count added.
+Size: the ledger is still over the 24,000 target and may be close to the 32,000 hard limit (not counted exactly). Only non-Confirmed lines were trimmed. No story was archived because all eight were in today's news. Ukraine and Iran Confirmed lines need a separate, approved trim.
+Not brought back or opened, for size: the chip bill and Megaspeed charges ([megaspeed]) and Sudan's "aggressor state" move on Ethiopia ([sudan]). Both had new developments and should be considered when room opens.
+
+
 ## Update 12/27/2026 (claude-sonnet-5-6)
 - [ukraine-strikes] Klitschko: 1 dead, 14 hurt; Zelensky: 3,000+ buildings without heat -> grok/2026-12-27.md
 - [ukraine-strikes] Finland accuses a Russian plane near Porvoo; Poland drone; North Korean missile claim -> grok/2026-12-27.md
