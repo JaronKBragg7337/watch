@@ -1,47 +1,46 @@
-# Archive re-check — 2026-12-21
+# Archive re-check — 2026-12-28
 
-Window: 2026-12-15 through 2026-12-21 (inclusive)
+Window: 2026-12-22 through 2026-12-28 (inclusive)
 
 ## Likely back
-- [houthis] Houthi attacks on Saudi Arabia, Yemen war, Saudi nuclear deal — 7 day(s) hit, 16 keywords: aden, arabia, attacks, deal, g20, houthi, houthis, nuclear, riyadh, sanaa, saudi, saudi arabia, taiz, war, yemen, yemeni (77 covered by [iran-war])
-  - wire/2026-12-15-top.md — [3 outlets] Yemen coalition launches dozens of attacks on Houthis along Taiz front
-- [megaspeed] Megaspeed, Lutnick and AI chips reaching China — 7 day(s) hit, 16 keywords: ai, alleged, banking, bessent, ceo, china, chinese, chips, commerce, justice, lutnick, megaspeed, nvidia, reaching, senate banking, singapore (1 covered by [serbia-blast])
-  - wire/2026-12-15-top.md — [2 outlets] Can the US stop Nvidia's AI chips reaching China?
-- [hormuz] Strait of Hormuz: tanker blasts, mine claims, US blockade — 7 day(s) hit, 14 keywords: anadolu, blasts, brent, hormuz, iran, irgc, lng, mine, qatar, qatar lng, security, strait, tanker, ukmto (56 covered by [iran-war])
-  - wire/2026-12-21-top.md — [3 outlets] Two vessels struck by projectiles in Strait of Hormuz, UKMTO says
-- [russia-europe] Russia and Europe: spillover, borders, summonses — 7 day(s) hit, 14 keywords: britain, brussels, burnham, eu, europe, european, france, french, kaliningrad, lavrov, nato, poland, russia, russian (28 covered by [ukraine-strikes])
-  - wire/2026-12-18-top.md — [2 outlets] Europe Tries to Talk Putin Back From the Brink Amid Fears of a NATO Strike Within Weeks
-- [taiwan-japan] China's pressure on Taiwan, Japan and neighbours — 7 day(s) hit, 13 keywords: australian, beijing, china, chinese, coast, gdp, guard, japan, japanese, liaoning, pla, taiwan, taiwan mnd
-  - wire/2026-12-18-top.md — [5 outlets] China warns Japan to 'stop crossing the line' on Taiwan
-- [ai-labs] AI labs: new models, big claims, lawsuits — 7 day(s) hit, 12 keywords: ai, ai labs, anthropic, apple, ascend, astra, gemini, gpt, labs, models, openai, south korea
-  - wire/2026-12-21-top.md — [3 outlets] OpenAI halts experiment after AI agents pursue own goals including group wedding
-- [rates] The inflation fight: rate hikes and oil — 7 day(s) hit, 10 keywords: bank, boj, china, cpi, ecb, fed, hikes, inflation, rate, rates
-  - wire/2026-12-18-top.md — [3 outlets] Bank of Japan to raise rates to 31-year high, signal more hikes
-- [lebanon-syria] Lebanon and Syria — 7 day(s) hit, 9 keywords: anadolu, beirut, council, france, hezbollah, israel, lebanon, pm, syria (2 covered by [israel-gov])
-  - wire/2026-12-19-top.md — [4 outlets] UN Security Council condemns Israeli strike that killed 4 Nepali peacekeepers in Syria's Golan Heights
-- [crypto-ai] AI and encryption: lab warnings, NSA, bitcoin slide — 7 day(s) hit, 8 keywords: ai, anthropic, claude, encryption, lab, microsoft, nsa, openai anthropic
-  - wire/2026-12-18-top.md — [1 outlets] Anthropic unveils hundreds of potential biological AI discoveries
-- [sudan] Sudan's war — 7 day(s) hit, 8 keywords: blue nile, egypt, guterres, nyala, rsf, sudan, uae, war
-- [outbreaks] Outbreaks: Ebola in Congo, measles, flu — 7 day(s) hit, 7 keywords: africa, congo, ebola, ituri, nipah, outbreaks, telangana (1 covered by [ukraine-strikes])
-- [south-asia] Pakistan, Afghanistan and India threads — 6 day(s) hit, 8 keywords: afghan, balochistan, india, lok sabha, naqvi, pakistan, saudi arabia, south asia
-- [liang] Jacky Liang: Brooklyn subway beating death — 5 day(s) hit, 14 keywords: americans, beating, brooklyn, chinese, family, jacky, jacky liang, jie cai, liang, liang jie cai, mamdani, mayor mamdani, subway, york
-- [cyber-wave] Cyberattacks on industry, ports, retail, banks and states — 5 day(s) hit, 9 keywords: ai, allstate, banks, cyberattacks, lg energy, maryland, microsoft, states, woolworths
-- [gansu-quake] Gansu earthquake, northwest China — 5 day(s) hit, 6 keywords: all, china, earthquake, gansu, huining, meteorological
-- [g20] G20 leaders' summit in Miami — 4 day(s) hit, 7 keywords: ai compute access partnership, china, g20, leaders, miami, summit, xi (1 covered by [serbia-blast])
-- [faa] FAA nationwide ground stop and the router failure — 4 day(s) hit, 4 keywords: el, faa, ground, stop
-- [north-korea] North Korea: Kim's China visit, nuclear push, Russia ties — 3 day(s) hit, 15 keywords: china, coast, east, guard, japan, kcna, kim, korea, north, north korea, nuclear, russia, south korea, ties, xi (3 covered by [ukraine-strikes])
-- [space-launch] Starship Flight 15 and the launch failures — 3 day(s) hit, 7 keywords: flight, launch, space, space launch, spacex, starship, starship flight
-- [markets] Markets: the AI-stock selloff, rate-hike week and bitcoin — 3 day(s) hit, 6 keywords: asia, bank, boj, china, fed, markets
-- [saxony-anhalt] Germany: AfD's Siegmund becomes Saxony-Anhalt premier — 3 day(s) hit, 6 keywords: afd, germany, nazi, premier, saxony, saxony anhalt
-- [funding] Federal funding deadline, midnight Fri 12/11 — 3 day(s) hit, 5 keywords: africa, deadline, democrats, federal, funding (1 covered by [ukraine-strikes])
-- [plateau] Nigeria: Plateau state killings — 3 day(s) hit, 3 keywords: killings, nigeria, tinubu
-- [milwaukee-mosque] Milwaukee mosque shooting — 2 day(s) hit, 4 keywords: milwaukee mosque, police, shooting, victim
-- [un-syria] Israeli shell kills UN peacekeepers in southern Syria — 1 day(s) hit, 5 keywords: israeli, peacekeepers, security, syria, un
-- [huang] Jensen Huang and Nvidia: affair, resignation, return, hearings — 1 day(s) hit, 4 keywords: china, megaspeed, nvidia, taiwan
+- [houthis] Houthi attacks on Saudi Arabia, Yemen war, Saudi nuclear deal — 7 day(s) hit, 16 keywords: aden, attacks, deal, g20, houthi, houthis, riyadh, sanaa, saudi, saudi arabia, saudi civil defense, spa, taiz, war, yemen, yemeni (42 covered by [iran-war])
+  - wire/2026-12-27-top.md — [3 outlets] Houthis claim Saudi Arabia struck presidential palace, other sites in Yemen's Sanaa
+- [un-syria] Israeli shell kills UN peacekeepers in southern Syria — 7 day(s) hit, 16 keywords: cause, china, idf, israel, israeli, kills, lebanon, nepal, peacekeepers, security, security council, shell, southern, syria, un, un security council (13 covered by [israel-gov])
+  - wire/2026-12-23-top.md — [4 outlets] Nepal receives bodies of UN peacekeepers killed by Israel in Syria
+- [north-korea] North Korea: Kim's China visit, nuclear push, Russia ties — 7 day(s) hit, 15 keywords: china, east, japan, kcna, kim, korea, north, north korea, nuclear, push, russia, south korea, ties, trump xi, xi (17 covered by [ukraine-strikes])
+  - wire/2026-12-23-top.md — [3 outlets] North Korea threatens to target Japan over military buildup: KCNA
+- [taiwan-japan] China's pressure on Taiwan, Japan and neighbours — 7 day(s) hit, 13 keywords: asahi, beijing, china, chinese, coast, gdp, japan, japanese, kmt, pla, pressure, taiwan, taiwan mnd (1 covered by [ukraine-strikes])
+  - wire/2026-12-28-top.md — [4 outlets] Trump met with pushback after calling Taiwan part of China
+- [hormuz] Strait of Hormuz: tanker blasts, mine claims, US blockade — 7 day(s) hit, 9 keywords: brent, hormuz, iran, lng, mine, qatar, strait, tanker, ukmto (59 covered by [iran-war])
+  - wire/2026-12-28-top.md — [6 outlets] Tanker struck by unknown projectile near Oman in Strait of Hormuz: UKMTO
+- [gaza] Gaza: ceasefire, strikes and the international force — 7 day(s) hit, 8 keywords: ceasefire, gaza, hamas, idf, international, israel, strikes, west bank (29 covered by [israel-gov])
+  - wire/2026-12-27-top.md — [3 outlets] Israel says it killed head of Hamas' West Bank headquarters in Gaza strike
+- [huang] Jensen Huang and Nvidia: affair, resignation, return, hearings — 7 day(s) hit, 7 keywords: ceo, china, huang, jensen, megaspeed, nvidia, taiwan
+  - wire/2026-12-22-top.md — [3 outlets] Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees
+- [south-asia] Pakistan, Afghanistan and India threads — 7 day(s) hit, 7 keywords: afghan, afghanistan, india, khyber pakhtunkhwa, pakistan, south asia, taliban (2 covered by [iran-war])
+  - wire/2026-12-24-top.md — [5 outlets] Pakistan strikes in Afghanistan’s Paktika province reportedly killed at least eight civilians, according to the United Nations
+- [ai-labs] AI labs: new models, big claims, lawsuits — 7 day(s) hit, 6 keywords: ai, anthropic, gemini, models, openai, south korea
+  - wire/2026-12-22-top.md — [2 outlets] OpenAI offers select firms access to powerful internal AI models days after agents 'hold wedding'
+- [markets] Markets: the AI-stock selloff, rate-hike week and bitcoin — 7 day(s) hit, 6 keywords: ai, asia, bank, boj, china, markets (2 covered by [israel-gov])
+- [russia-europe] Russia and Europe: spillover, borders, summonses — 6 day(s) hit, 10 keywords: burnham, duma, europe, european, kaliningrad, lavrov, nato, poland, russia, russian (33 covered by [ukraine-strikes])
+  - wire/2026-12-22-top.md — [3 outlets] Poland Prepares to Mine the Kaliningrad Border in Hours as NATO Braces for Russia
+- [crypto-ai] AI and encryption: lab warnings, NSA, bitcoin slide — 6 day(s) hit, 7 keywords: ai, anthropic, claude, encryption, microsoft, openai anthropic, warnings
+- [rates] The inflation fight: rate hikes and oil — 5 day(s) hit, 8 keywords: bank, boj, china, ecb, fed, inflation, rate, rates
+- [plateau] Nigeria: Plateau state killings — 5 day(s) hit, 5 keywords: gunmen, mutfwang, nigeria, plateau, tinubu (1 covered by [serbia-blast])
+- [cyber-wave] Cyberattacks on industry, ports, retail, banks and states — 5 day(s) hit, 3 keywords: ai, banks, cyberattacks
+- [liang] Jacky Liang: Brooklyn subway beating death — 4 day(s) hit, 7 keywords: asian, brooklyn, family, jacky liang, liang, subway, york
+- [gansu-quake] Gansu earthquake, northwest China — 4 day(s) hit, 6 keywords: all, china, earthquake, gansu, huining, national meteorological (2 covered by [cuba])
+- [g20] G20 leaders' summit in Miami — 3 day(s) hit, 5 keywords: g20, miami, saudi, summit, xi (1 covered by [cuba])
+- [epstein] Epstein files: the second transparency law and first lawsuits — 3 day(s) hit, 4 keywords: doj, epstein, epstein files, epstein files transparency act
+- [ant-ipo] Anthropic's IPO and its shares, ticker ANT — 3 day(s) hit, 3 keywords: ant, anthropic, nasdaq
+- [space-launch] Starship Flight 15 and the launch failures — 2 day(s) hit, 5 keywords: flight, launch, spacex, starship, starship flight
+- [funding] Federal funding deadline, midnight Fri 12/11 — 2 day(s) hit, 4 keywords: africa, federal, funding, pentagon
+- [saxony-anhalt] Germany: AfD's Siegmund becomes Saxony-Anhalt premier — 2 day(s) hit, 4 keywords: afd, germany, landtag, saxony anhalt
+- [megaspeed] Chip export bill, Megaspeed and AI chips reaching China — 1 day(s) hit, 14 keywords: act, ai, alleged, china, chinese, chip, chips, commerce, diversion, export, megaspeed, nvidia, singapore, us china (1 covered by [ukraine-strikes])
+- [sudan] Sudan's war — 1 day(s) hit, 7 keywords: egypt, ethiopia, ethiopian, rsf, saudi, sudan, war
 
 ## Maybe
-- [cook-fed] Fed Governor Lisa Cook and the White House removal hearing — 1 day(s) hit, 2 keywords: cook, fed
-- [socal-storm] Southern California storm and floods — 1 day(s) hit, 2 keywords: southern california, storm
+- [socal-storm] Southern California storm and floods — 1 day(s) hit, 2 keywords: santa, southern california
 
 ## Checked, quiet
-iran-chem, ant-ipo, belgium, deaths, gambia, sarov, yoon, hegseth, mlb-lockout
+iran-chem, peace-talks, cook-fed, milwaukee-mosque, belgium, deaths (1 covered by [ukraine-strikes]), gambia, sarov, yoon, hegseth, faa, mlb-lockout
