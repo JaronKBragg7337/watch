@@ -3,6 +3,36 @@ Stories moved out of stories/LEDGER.md: closed after 21 quiet days, or moved at 
 Same labels and shape as the ledger. If one of these comes back in the news, the updater moves it back to LEDGER.md with its history.
 Newest moves at the top.
 
+<!-- moved 12/29/2026 by update_ledger.py -->
+
+## [lebanon-syria] Lebanon and Syria (since 10/31; last seen 12/29)
+- Now: Lebanon's army says a fire set off the 12/28 blasts in Beirut's southern suburbs and is investigating. Syria says it is nowhere near normalising ties with Israel.
+- Confirmed: Trump made Syria eligible for US military aid (11/20; Federal Register 12/2); no aid announced. 12/4 Hezbollah "day of rage." 12/5-6 29 security personnel hurt by a grenade (Anadolu). 12/8 Aoun signed Decree 4492 sending the Dahr al-Baidar explosives case (seized 10/5) to the Judicial Council, whose rulings cannot be appealed [Lebanon NNA]. 12/22 World Bank release: Lebanon's economy estimated to shrink 7.2% in 2026. 12/27 Hezbollah confirmed its commander was killed in an Israeli strike near Beirut (IRNA, France 24); Al Jazeera names chief of staff Bilal Abou Issa. 12/29 Lebanon's army says a fire set off the southern Beirut explosions; Syria says it is nowhere near normalising relations with Israel or joining the Abraham Accords (both as printed by Dawn).
+- Claims still open: Bekaa strikes' toll. Hezbollah blames a factory chemical reaction for the blasts; Israeli army sources deny a strike. Israeli shelling disabled a water station in southern Syria. UN report: Israel may have committed crimes against humanity (12/1).
+- Settled since: The airport-road protests are not new: they run from the explosives case.
+- Watch for: Hezbollah's response; army inquiry; Judicial Council; ceasefire.
+
+## [serbia-blast] Serbia: factory blast, sabotage claim and presidential vote (since 12/12; last seen 12/29)
+- Now: Student-backed Radomir Saicic is reported as the winner of the 12/27 vote.
+- Confirmed: BBC: 16 dead, 1,700+ hurt, 6,000 displaced. 12/19 interim President Čupić after the National Security Council: prosecutors entered the site first on 12/17, no cause ruled out, international experts to be requested. Interior ministry: fire out, 48 people rescued. 12/19 Zakharova (her words): the GRU suggestion is "groundless speculation."
+- Claims still open: AP: an early official tally confirms Saicic won. Share: 86.6% (his movement), 83.7% (watchdog CRTA), 84.7% (commission, per Al Jazeera); turnout about a third. US and allied intelligence suspect Russian sabotage (NYT, AP; unnamed officials); Moscow denies.
+- Settled since: The GRU claim is not new. Newer press toll is at least 20 dead, nearly 1,800 hurt, up from 16.
+- Watch for: final official results; oath; new prime minister; blast cause.
+
+## [israel-gov] Israel: Eisenkot government, Trump meeting, Iran stance, Gaza (since 12/19; last seen 12/29)
+- Now: Gaza's health ministry puts the war's death toll at 75,000.
+- Confirmed: 12/19 BBC: 45 arrested, 43 police officers hurt at the Tel Aviv protest. 12/19 Netanyahu's words to the crowd, via Xinhua: protests continue until Eisenkot's government is toppled. 12/20 Anadolu: Jeffries (House Democratic leader) opposes the arms sales. 12/20-21 Eisenkot's words (Haaretz, NBC headlines): he condemns the violence and "won't surrender." 12/21 Netanyahu's words (Al Jazeera, Haaretz): Israel must strike Iran with or without the US. 12/21 Axios pre-meeting report: Trump-Eisenkot meeting set for 12/22 in Florida; agenda Iran, Gaza plan, Lebanon, Syria, Saudi normalization. 12/21 CBS, Guardian: France's foreign minister Barrot briefly entered Gaza, the first foreign minister to do so since the war began. 12/22 The Hill: the meeting was held, about 90 minutes; Trump: no immediate plan to resume strikes on Iran; Eisenkot pledged to honor the October 2025 Gaza framework (their words). 12/26 Eisenkot warned against incitement (NPR). 12/27 Eisenkot: Israel will take a "firm hand" against violence (AP).
+- Claims still open: Gaza death toll 75,000 (health ministry). Gaza 12/27: at least 10 killed (AP) or 11 (civil defence). Israel says it killed Hamas's West Bank HQ head. Liberman's criminal-probe request on Netanyahu (an allegation). $7bn arms package (proposal).
+- Settled since: The 12/22 meeting was held. The 12/26 clashes repeat 12/19; not the first.
+- Watch for: attorney general's answer; protests; Gaza framework. Earlier: archive [gaza].
+
+## [outbreaks] Outbreaks: Ebola in Congo, MERS, measles, flu (since 11/1; last seen 12/29)
+- Now: An Africa CDC report, as quoted by the press, puts Ebola at 14,032 cases and 7,070 deaths.
+- Confirmed: CDC (as of 12/2): 12,581 cases, 6,213 deaths; Congo 12,550 and 6,209 (WHO), active in 44-45 of 69 zones. Kenya 9 and 2; Uganda 20; France 1. CDC bars entry for non-citizens recently in Congo, Uganda or South Sudan (11/10). PAHO: US lost measles elimination status (11/17). Africa CDC: Kenya earliest 12/23; CFR 49.3%. CDC flu estimate: 6.4m illnesses, 4,800 deaths. 12/10 ECDC: 12,956 confirmed, 6,445 deaths, 69 of 178 health zones hit. Congo ministry via Xinhua: 12,888 and 6,416 as of 12/7. 12/10 Congo data via UN News: 13,037 and 6,495. 12/11 CDC measles revision to 17 deaths (AP). 12/23 WHO Africa: Kenya's outbreak over after 42 days; nine cases, two deaths. 12/23 ECDC: Congo 13,759 confirmed, 6,917 deaths (data to 12/21). 12/24 China CDC: H1N1 dominant, outpatient flu positivity 44.4% (week 51). 12/26 Korea's KDCA: flu cases down, hospitalizations about 1.8 times last season's peak (Seoul Economic Daily). 12/26 Congo Health Ministry: 13,946 confirmed, 7,021 deaths (AP, Al Jazeera). 12/27 Congo Health Ministry: 14,001 confirmed, 7,066 deaths, over 8,800 cases in Ituri (AP, Xinhua).
+- Claims still open: Africa CDC report 225 via Premium Times: 14,032 cases, 7,070 deaths. About 30 deaths on a Congo island. MERS in Urumqi (Anadolu). Allen County, Indiana, measles could reach 250-300 cases.
+- Settled since: Nigeria declared Ebola-free (12/7). Kenya's end declared 12/23. Totals differ by agency and date; do not add.
+- Watch for: Congo bulletins; attacks on clinics; Indiana measles.
+
 <!-- moved 12/27/2026 by update_ledger.py -->
 
 ## [megaspeed] Chip export bill, Megaspeed and AI chips reaching China (since 11/6; last seen 12/27)

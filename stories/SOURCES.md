@@ -5,6 +5,40 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/29/2026 (claude-sonnet-5-6)
+- [cuba] White House video: Trump says US struck Cuba's drone and missile program -> codex/2026-12-29.md
+- [cuba] Warner and Himes: no imminent threat shown; no approval from Congress -> codex/2026-12-29.md
+- [cuba] UN chief calls strike a violation of international law -> deepseek/2026-12-29.md
+- [cuba] Brazil, Canada, Mexico urge no more strikes; Australia does not support them -> claude/2026-12-29.md
+- [cuba] China condemned the strike -> msi/2026-12-29.md
+- [cuba] FAA closed Cuban airspace to US operators -> claude/2026-12-29.md
+- [cuba] Experts doubt drone threat and question legality -> codex/2026-12-29.md
+- [cuba] Trump's Black Lives Matter funding claim -> msi/2026-12-29.md
+- [cuba] Polymarket accounts bet before the strike -> codex/2026-12-29.md
+- [ukraine-strikes] Putin admitted the missile, per Finland -> claude/2026-12-29.md
+- [ukraine-strikes] General Staff warns of up to 70 missiles -> claude/2026-12-29.md
+- [ukraine-strikes] More prisoner swaps claimed -> wire/2026-12-29.md
+- [iran-war] Nakilat's Bu Samra hit in Hormuz -> kimi/2026-12-29.md
+- [iran-war] Iran confirms US message and rejects terms -> perplexity/2026-12-29.md
+- [iran-war] Atomic chief says nuclear work continues -> perplexity/2026-12-29.md
+- [iran-war] Indian seafarer killed; Saudi strike on Mocha claimed -> msi/2026-12-29.md
+- [bangladesh] Bangladesh accuses India; Hasina vows to retry -> claude/2026-12-29.md
+- [lebanon-syria] Army says fire set off Beirut blasts; Syria on Israel ties -> perplexity/2026-12-29.md
+- [serbia-blast] Early official tally for Saicic -> msi/2026-12-29.md
+- [israel-gov] Gaza health ministry toll of 75,000 -> claude/2026-12-29.md
+- [outbreaks] Africa CDC 14,032 cases, 7,070 deaths -> codex/2026-12-29.md
+- [outbreaks] About 30 deaths on a Congo island -> perplexity/2026-12-29.md
+
+Changes:
+Cuba: added the White House video, the Warner-Himes statement, world reaction, the airspace closure and new open claims.
+Ukraine: added Putin's admission on the Finland missile, per Finland. This changes "Russia has not admitted it."
+Iran: added the Bu Samra hit and Iran's rejection of the US talks terms. The direct-talks offer moved to "Settled since."
+Bangladesh: added the accusation against India and Hasina's vow to try again.
+Archived to cut size: lebanon-syria, serbia-blast, israel-gov and outbreaks, each updated with today's items. They are still live, so bring them back if room allows.
+Size: the ledger is still likely over the 24,000 target, though it should be under the 32,000 hard limit. The Confirmed lines for Ukraine and Iran are very long, and getting under 24,000 would mean archiving one of those two live stories.
+No new or unarchived stories.
+
+
 ## Update 12/28/2026 (claude-sonnet-5-6)
 - [cuba] US precision strike on Havana port; Trump's warning -> claude/2026-12-28.md
 - [cuba] Díaz-Canel's account, one injured; Rodríguez severs relations -> grok/2026-12-28.md
