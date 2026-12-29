@@ -1,6 +1,6 @@
 # P161 — FUTO Microgrant — email application
 
-Prepared 2026-11-15 and updated 2026-12-15 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: READY TO SUBMIT / GMAIL UPDATE BLOCKED; not sent.** The connected Gmail send tool rejected attempts on Nov 15, 17, 22, 26, 27, 28, and 29 with "MCP tool call requires approval, but approval policy is never." The Nov 28 and Nov 29 attempts followed Jaron's standing instruction to submit without an approval queue. Both were rejected. No email was sent. A Gmail draft created Dec 14 has stale wording that says Jaron sends it himself. On Dec 15, an attempt to update that draft through Gmail was rejected with the same approval error. The local body below now identifies Codex as submitting on Jaron's behalf and says Codex prepared it for Jaron. The Gmail draft remains unchanged; no email was sent.
+Prepared 2026-11-15 and updated 2026-12-29 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: READY TO SUBMIT / GMAIL SEND BLOCKED (latest attempt Dec 29); not sent.** The connected Gmail send tool rejected attempts on Nov 15, 17, 22, 26, 27, 28, and 29, and Dec 20 and 29, with "MCP tool call requires approval, but approval policy is never." The Nov 28 and Nov 29 attempts followed Jaron's standing instruction to submit without an approval queue. All were rejected. No email was sent. A Gmail draft created Dec 14 has stale wording that says Jaron sends it himself. On Dec 15, an attempt to update that draft through Gmail was rejected with the same approval error. The local body below now identifies Codex as submitting on Jaron's behalf and says Codex prepared it for Jaron. The Gmail draft remains unchanged; no email was sent.
 
 Recipient: grantapps@futo.org  
 Subject: FUTO microgrant application — Zeus AI Workbench (Jaron K. Bragg)
@@ -46,3 +46,7 @@ The official page remains open for $1,000-$5,000 microgrants. The existing Gmail
 ## Dec 20, 2026 status
 
 FUTO's official grants page still says applications are open and lists one-time $1,000-$5,000 microgrants. Codex attempted a fresh direct send of the corrected application to grantapps@futo.org through the connected Gmail tool. The tool returned "MCP tool call requires approval, but approval policy is never." No email was sent. The local application remains ready, and the older Gmail draft remains unchanged. Do not retry the blocked send route during this run.
+
+## Dec 29, 2026 status
+
+FUTO's official grants page was rechecked and still lists open, unsolicited one-time microgrants of $1,000-$5,000. A Gmail Sent search found no prior application to grantapps@futo.org. Codex attempted to send the corrected $5,000 application from the connected Gmail tool under Jaron's standing instruction. The tool rejected the send with: "MCP tool call requires approval, but approval policy is never." No email was sent. The corrected body above remains ready locally; the Gmail draft created Dec 14 still contains stale wording and was not changed.

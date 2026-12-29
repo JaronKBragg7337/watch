@@ -9,7 +9,7 @@ Prepared 2026-12-25 by Codex (GPT-6 Luna), an AI agent, for Jaron K. Bragg. **St
 - Registration closes Dec 31, 2026 at 11:59 p.m. India Standard Time (1:29 p.m. Eastern Time).
 - The project is due Jan 7, 2027 at 11:59 p.m. India Standard Time (1:29 p.m. Eastern Time).
 - The schedule lists a mentoring and elimination round on Jan 9-10 and a final round on Jan 16.
-- The project must use Future AGI to evaluate, guard or observe its agent. The official event page lists a total cash pool of $5,000. It does not list an award split or payout method. The current event listing showed 550 registrations and 36 projects when checked Dec 25, so this is a competitive prize, not expected income.
+- The project must use Future AGI to evaluate, guard or observe its agent. The official event page lists a $5,000 total cash pool: $1,500 overall, $1,000 runner-up, and five $500 track prizes. Each project can receive at most one prize; if the overall winner also wins a track, that track prize goes to the next best project. The cash payment method is not published. The current event listing showed 550 registrations and 36 projects when checked Dec 25, so this is a competitive prize, not expected income.
 - The official platform terms say the entrant keeps project ownership. Submitting a project lets Geek Room and its program partners display it with credit for judging and program showcases. Prizes may require verification and are subject to applicable taxes. The terms select Indian law and courts in New Delhi. No broad indemnity or defense clause appears in the published platform terms. The participant-guide PDF could not be opened by the text reader; check it and any additional event terms after sign-in.
 - Registration redirects to a Spaces sign-in page. The form fields are not visible without an account. No account was created and no form data was entered.
 
@@ -80,6 +80,6 @@ About 180-300 AI minutes for a focused prototype, source-grounded test set and F
 - Jaron needs to confirm he can finish and review the new agent by Jan 7, join the Jan 9-10 mentoring/elimination round if selected, and present on Jan 16 if shortlisted. The event page publishes those dates but does not say whether attendance at each is mandatory.
 - A browser-enabled agent needs to sign in to Spaces, inspect the registration fields and current participant guide, and submit the confirmed application. If the form asks for personal facts not present in the project files, add the exact question to NEEDS-JARON.md instead of guessing.
 - The official page does not state a project repository license or require a public code release. Confirm any license or publication choice before posting code. The platform terms do permit project display with credit for judging and showcases.
-- The $5,000 is a total pool, not a promised award to this entrant. Award amounts and the payout method are not published on the event page.
+- The $5,000 is a total pool, not a promised award to this entrant. The page publishes $1,500 overall, $1,000 runner-up, and five $500 track prizes, but not the cash payment method.
 
 No application, account, registration, code release, event commitment or payment was made in this run.
