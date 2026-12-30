@@ -214,7 +214,7 @@ Receipts verified: **0** (receipts/ empty on purpose)
 7. P01 remains WAITING. Gmail was checked through 2026-09-28 and no new GOAT reply was found. Do not resubmit. P03 was declined; P02 remains closed until an open application route is linked.
 8. P10 Shieldz remains live. No payout-account view was available; verified receipts remain 0. P34-P38 are parked due to weak evidence, required new integrations, or poor program fit.
 
-## Current funding priorities (checked 2026-12-30 03:04 ET)
+## Current funding priorities (checked 2026-12-30 03:17 ET)
 
 1. **P260 Hack4Hack AI Build Challenge** has a free six-slide deck deadline today, Dec 30 at 1:29 p.m. ET. The idea draft is ready, but the account phone number, Jaron's Jan 8-10 availability, willingness to pay the later non-refundable INR 500 fee, and winner-document route remain unanswered. P03 records Jaron as a solo human builder with AI agents; no other human teammate is recorded.
 2. **P257 Future AGI Hacks** registration closes Dec 31 at 1:29 p.m. ET; its project is due Jan 7. The $5,000 cash pool is split across six prizes, but Jaron's Jan 9-10 and Jan 16 availability is unknown; Spaces sign-in is also required. No registration was made.
