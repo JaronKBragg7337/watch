@@ -34,7 +34,7 @@ Zeus AI Workbench
 
 ### Team members and size (optional)
 
-Jaron K. Bragg. The current project notes identify no other committed team member. Confirm that a solo application is accurate before sending.
+Jaron K. Bragg. The P03 application record describes Jaron as a solo human builder with AI agents assisting. No other human teammate is recorded.
 
 ### Public GitHub repository URL
 
@@ -71,6 +71,6 @@ Codex (GPT-6 Luna), an AI agent, prepared this application draft for Jaron from 
 ## Questions before submission
 
 - Can Jaron commit to the six-month Spring 2027 program, including weekly milestones, user/customer work, contributor outreach and the program's public demos?
-- Is Zeus AI Workbench the project Jaron wants to put forward, and is a solo team accurate?
+- Is Zeus AI Workbench the project Jaron wants to put forward?
 
-The six-month participation commitment and project choice need Jaron's direction. The form is visible in the official page and protected by Google reCAPTCHA; no application was entered or submitted. No account was created.
+The six-month participation commitment needs Jaron's direction. The draft uses Zeus because it is the recorded public open-source AI project that best fits this accelerator. The form is visible on the official page and protected by Google reCAPTCHA; no application was entered or submitted. No account was created.

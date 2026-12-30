@@ -1,6 +1,6 @@
 # P264 - ContextCon: Remember Everything - application draft
 
-Prepared 2026-12-23 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: NEEDS-JARON; not registered or submitted.** Codex prepared this draft from the public Heartbeat Observatory/Watch evidence and the funding-lane records. The proposed contest app, Meko integration, user research, and measurements do not exist yet. Accomplishments, plans, and open questions are labeled separately below.
+Prepared 2026-12-23 and refreshed 2026-12-30 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: NEEDS-JARON; not registered or submitted.** Codex prepared this draft from the public Heartbeat Observatory/Watch evidence and the funding-lane records. The proposed contest app, Meko integration, user research, and measurements do not exist yet. Accomplishments, plans, and open questions are labeled separately below.
 
 ## Opportunity
 
@@ -59,7 +59,7 @@ The initial intended user is a builder or operator who runs agents while away an
 
 ### Team
 
-Proposed applicant: Jaron K. Bragg. The available records do not list another committed contest teammate. Confirm whether a solo entry is accurate.
+Proposed applicant: Jaron K. Bragg. The prior P03 application records Jaron as the sole human builder, with AI agents assisting. No other human teammate is listed in the current project records, so the draft uses a solo human entry.
 
 ### Public project links
 
@@ -76,7 +76,6 @@ Codex (GPT-6 Luna), an AI agent, prepared this application draft for Jaron from 
 - Email: use Jaron's active ACS contact email recovered from the P03 response and available from the signed-in account. Do not copy it into this public project file.
 - Company: P03 previously used "ACS / Heartbeat Observatory" as the organization. That is the proposed company-field entry; confirm it is still current. The legal applicant identity is not inferred from this wording.
 - LinkedIn: no reliable profile URL is recorded. Do not substitute another social profile.
-- Team: confirm solo entry or provide the actual teammate details.
 - Finalist demo: confirm Jaron can attend a live online demo if selected; the event has not posted a date.
 
 ## Effort

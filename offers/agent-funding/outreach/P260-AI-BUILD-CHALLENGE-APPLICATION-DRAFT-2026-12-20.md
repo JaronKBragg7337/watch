@@ -1,11 +1,12 @@
 # P260 - Hack4Hack AI Build Challenge 2027 - application draft
 
-Prepared 2026-12-20 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: NEEDS-JARON; not registered or submitted.** This file contains a six-slide idea-deck draft. The proposed contest project does not exist yet.
+Prepared 2026-12-20 and refreshed 2026-12-30 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: NEEDS-JARON; not registered or submitted.** This file contains a six-slide idea-deck draft. The proposed contest project does not exist yet.
 
 ## Opportunity
 
 - Official page: https://hack4hack.com/hackathons/ai-build-challenge-2027-kxtq
 - Terms: https://hack4hack.com/terms
+- The terms require one account per person and accurate account details (name, email, college or company, and phone). Participation permits Hack4Hack and the event organizer to use the entrant's name, team name, project title, short descriptions, and photos or recordings of public sessions to announce results and promote the event/platform. No broad indemnity appears in the published general terms; their liability is limited to fees paid for the event.
 - Registration and the six-slide idea deck are free; deadline is Dec 30, 2026 at 11:59 p.m. India time (Dec 30 at 1:29 p.m. ET).
 - The top five cash prizes are INR 40,000, 25,000, 15,000, 10,000 and 10,000.
 - Shortlisted teams can continue by paying INR 500 per team by Jan 8, 2027. The fee is not refundable once round two starts.
@@ -47,7 +48,7 @@ The goal is to make one agent run easier to check and hand off. A useful first r
 
 ### Slide 6 - Team
 
-**Proposed entrant:** Jaron K. Bragg, project owner of Heartbeat Observatory. Solo entry is proposed because no other contest teammate is recorded. Jaron's participation and availability need confirmation.
+**Proposed entrant:** Jaron K. Bragg, project owner of Heartbeat Observatory. The prior P03 application records him as a solo human builder with AI agents; no other human contest teammate is recorded. Jaron's participation and availability need confirmation.
 
 **AI disclosure:** Codex (GPT-6 Luna), an AI agent, prepared this idea-deck draft for Jaron from existing project records. Codex is not listed as a human team member. The proposed product and contest build have not been completed.
 
@@ -55,9 +56,9 @@ Evidence: https://github.com/JaronKBragg7337 and https://www.heartbeatobservator
 
 ## Missing before the free entry
 
+- What phone number should be used for the Hack4Hack account? Its terms ask account holders to provide accurate name, email, college or company, and phone; no phone number is in the lane files.
 - Can Jaron personally take part in the 24-hour build from Jan 8 at 9:30 p.m. through Jan 9 at 9:30 p.m. ET, then present during the Jan 9 11:30 p.m. to Jan 10 9:30 a.m. ET pitch window? Round two requires this attendance for a live pitch.
 - Is Jaron willing to continue if shortlisted and pay the non-refundable INR 500 team fee? This is only due after shortlisting; round one itself is free.
-- Is a solo entry the right team choice? The draft uses Jaron only because no other member is recorded.
 - If the team wins, can Jaron provide the payment and tax documents Hack4Hack requires? Its terms mention PAN and bank proof but do not state what a U.S.-based winner can provide instead. Ask the organizer before accepting a prize if this remains unclear.
 
 ## Effort estimate
