@@ -5,6 +5,33 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/30/2026 (claude-sonnet-5-6)
+- [cuba] Security Council took no action; Guterres urged restraint -> codex/2026-12-30.md
+- [cuba] Trump says Rubio sent and talks daily; Cuba's envoy says no talks -> claude/2026-12-30.md
+- [cuba] Waltz would not say the threat was imminent; all options remain -> claude/2026-12-30.md
+- [cuba] Kim Jong Un condemned the strike -> codex/2026-12-30.md
+- [cuba] Jeffries: war powers resolution after Democrats take control -> codex/2026-12-30.md
+- [cuba] Claims: Israeli intelligence briefing, poll, war powers target 1/5 -> claude/2026-12-30.md
+- [iran-war] Iran also wants fighting stopped; Pakistan and Qatar go-betweens -> kimi/2026-12-30.md
+- [iran-war] UKMTO 280-26 tanker hit at Jizan refinery -> codex/2026-12-30.md
+- [iran-war] Houthi claims of four attacks; South Korea naval mission -> claude/2026-12-30.md
+- [iran-war] Iran says two tankers ablaze -> msi/2026-12-30.md
+- [iran-war] Iraq's PM met Kataib Hezbollah's chief -> perplexity/2026-12-30.md
+- [ukraine-strikes] Pause 12/31-1/2 and swap 12/30-31 -> codex/2026-12-30.md
+- [ukraine-strikes] Kyiv strike, 1 killed, 4 hurt; 700-for-700 swap -> perplexity/2026-12-30.md
+- [ukraine-strikes] Finland's president on Putin's apology -> msi/2026-12-30.md
+- [bangladesh] Deaths rose to 17 -> claude/2026-12-30.md
+
+Changes:
+- cuba: added the Security Council result (no action), the dispute over talks, Waltz, Kim and the war powers plan.
+- iran-war: added the Jizan tanker hit and Iran's fuller terms; Houthi, South Korea and Iraq items kept as claims.
+- ukraine-strikes: added the pause and swap schedule and Finland's apology account; the 12/30 strike tolls are claims.
+- bangladesh: reported toll rose to 17, still unconfirmed.
+- Size: the ledger is still OVER the 24,000 target. It should be under the 32,000 hard limit by estimate, not by exact count. Nothing was archived, because the two largest stories are both live today and their Confirmed facts cannot be shortened.
+- Size fix needed: allow old nightly drone counts and tolls in ukraine-strikes and iran-war to move to the archive, or the hard limit will be hit within days.
+- Held back for size: new stories on Ebola and the Google Gemini code theft, and bringing back north-korea (Kim's 12/29 speech).
+
+
 ## Update 12/29/2026 (claude-sonnet-5-6)
 - [cuba] White House video: Trump says US struck Cuba's drone and missile program -> codex/2026-12-29.md
 - [cuba] Warner and Himes: no imminent threat shown; no approval from Congress -> codex/2026-12-29.md
