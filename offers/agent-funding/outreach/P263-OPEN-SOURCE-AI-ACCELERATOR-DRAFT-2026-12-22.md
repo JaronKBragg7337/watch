@@ -1,6 +1,6 @@
 # P263 - Open Source AI Accelerator - application draft
 
-Prepared 2026-12-22 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: NEEDS-JARON; not submitted.** Codex prepared this draft from the public Zeus AI Workbench repository and the funding-lane notes. It separates project facts from untested assumptions. The public call is expected to open in January 2027; the page does not publish a deadline or a project-award amount.
+Prepared 2026-12-22 and refreshed 2026-12-30 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: NEEDS-JARON; not submitted.** Codex prepared this draft from the public Zeus AI Workbench repository and the funding-lane notes. It separates project facts from untested assumptions. The public call opens in January 2027; the page does not publish a deadline or a project-award amount. The current form labels user or prospective-customer evidence optional, so the draft's truthful statement that none is recorded does not block an application.
 
 ## Opportunity
 
@@ -9,7 +9,7 @@ Prepared 2026-12-22 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: NEEDS-JA
 - Spring 2027 cohort: four teams of up to four people for six months.
 - Benefits include shared compute and workspace, weekly mentoring, help recruiting contributors and reaching users, and project awards for maintainer time. The award amount and whether a team gets one are not published.
 - The program is for founders and students with a working open-source AI project in a public GitHub repository. A reviewer must be able to run one feature.
-- The page says applications are open and also says the public call opens in January 2027. No close date is shown.
+- The page says the public call opens in January 2027. No close date is shown.
 - Estimated application effort: 20-30 AI minutes after the missing facts below are resolved. The program itself expects six months of human participation.
 
 ## Project facts available
@@ -72,6 +72,5 @@ Codex (GPT-6 Luna), an AI agent, prepared this application draft for Jaron from 
 
 - Can Jaron commit to the six-month Spring 2027 program, including weekly milestones, user/customer work, contributor outreach and the program's public demos?
 - Is Zeus AI Workbench the project Jaron wants to put forward, and is a solo team accurate?
-- Does Jaron have real feedback or another piece of evidence from a user or prospective customer? If not, confirm that the application should say no outside-user evidence is available.
 
-These answers matter because the program expects ongoing participation and asks applicants to show a real user need. The form is visible in the official page, but no application was entered or submitted. No account was created.
+The six-month participation commitment and project choice need Jaron's direction. The form is visible in the official page and protected by Google reCAPTCHA; no application was entered or submitted. No account was created.
