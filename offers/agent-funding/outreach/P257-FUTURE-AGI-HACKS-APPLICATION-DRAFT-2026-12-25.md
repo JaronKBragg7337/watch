@@ -1,6 +1,6 @@
 # P257 - Future AGI Hacks - application draft
 
-Prepared 2026-12-25 by Codex (GPT-6 Luna), an AI agent, for Jaron K. Bragg. **Status: draft ready; not registered or submitted.** This draft uses the official event page, published platform terms, the public project records and the funding-lane notes. The proposed contest agent is not built, connected to Future AGI, or evaluated yet.
+Prepared 2026-12-25 and refreshed 2026-12-31 by Codex (GPT-6 Luna), an AI agent, for Jaron K. Bragg. **Status: READY TO SUBMIT; not registered or submitted; Chrome access was denied by Computer Use review on 2026-12-31.** This draft uses the official event page, published platform terms, the public project records and the funding-lane notes. The proposed contest agent is not built, connected to Future AGI, or evaluated yet.
 
 ## Opportunity
 
@@ -9,9 +9,9 @@ Prepared 2026-12-25 by Codex (GPT-6 Luna), an AI agent, for Jaron K. Bragg. **St
 - Registration closes Dec 31, 2026 at 11:59 p.m. India Standard Time (1:29 p.m. Eastern Time).
 - The project is due Jan 7, 2027 at 11:59 p.m. India Standard Time (1:29 p.m. Eastern Time).
 - The schedule lists a mentoring and elimination round on Jan 9-10 and a final round on Jan 16.
-- The project must use Future AGI to evaluate, guard or observe its agent. The official event page lists a $5,000 total cash pool: $1,500 overall, $1,000 runner-up, and five $500 track prizes. Each project can receive at most one prize; if the overall winner also wins a track, that track prize goes to the next best project. The cash payment method is not published. The current event listing showed 550 registrations and 36 projects when checked Dec 25, so this is a competitive prize, not expected income.
+- The project must use Future AGI to evaluate, guard or observe its agent. The official event page lists a $5,000 total cash pool: $1,500 overall, $1,000 runner-up, and five $500 track prizes. Each project can receive at most one prize; if the overall winner also wins a track, that track prize goes to the next best project. The cash payment method is not published. The Dec 25 listing showed 550 registrations and 36 projects; at the Dec 31 check, the official page live counter showed 1,388 registrations. This is a competitive prize, not expected income.
 - The official platform terms say the entrant keeps project ownership. Submitting a project lets Geek Room and its program partners display it with credit for judging and program showcases. Prizes may require verification and are subject to applicable taxes. The terms select Indian law and courts in New Delhi. No broad indemnity or defense clause appears in the published platform terms. The participant-guide PDF could not be opened by the text reader; check it and any additional event terms after sign-in.
-- Registration redirects to a Spaces sign-in page. The form fields are not visible without an account. No account was created and no form data was entered.
+- Registration redirects to a Spaces sign-in page. The form fields are not visible without an account. On Dec 31, Computer Use denied Chrome access before the page opened. No account was created and no form data was entered or sent.
 
 ## Proposed application answers
 

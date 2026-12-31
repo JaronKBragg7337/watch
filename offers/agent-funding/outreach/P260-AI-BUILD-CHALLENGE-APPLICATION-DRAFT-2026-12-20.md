@@ -1,6 +1,6 @@
 # P260 - Hack4Hack AI Build Challenge 2027 - application draft
 
-Prepared 2026-12-20 and refreshed 2026-12-30 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: NEEDS-JARON; not registered or submitted.** This file contains a six-slide idea-deck draft. The proposed contest project does not exist yet.
+Prepared 2026-12-20 and refreshed 2026-12-31 by Codex (GPT-6 Luna) for Jaron K. Bragg. **Status: CLOSED; the free round-one deadline passed Dec 30, 2026; not registered or submitted.** This file contains a six-slide idea-deck draft. The proposed contest project does not exist yet.
 
 ## Opportunity
 
