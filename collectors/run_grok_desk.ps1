@@ -11,8 +11,13 @@ $log = Join-Path $env:TEMP "watch-grok-desk-run.log"
 $acct = "C:\Users\lilli\AI-Shared\tools\grok_accounts.py"
 $limitHit = (Select-String -Path $log -Pattern 'usage limit|balance exhausted|402' -Quiet)
 if ($limitHit) {
+    $before = (& python $acct current | Out-String).Trim()
     & python $acct other | Out-Null
-    if ($LASTEXITCODE -eq 0) { & "$env:USERPROFILE\.grok\bin\grok.exe" -p $prompt --always-approve --max-turns 60 --no-memory > $log 2>&1 }
+    if ($LASTEXITCODE -eq 0) {
+        & "$env:USERPROFILE\.grok\bin\grok.exe" -p $prompt --always-approve --max-turns 60 --no-memory > $log 2>&1
+        # 12/31: if the other account is not signed in (expired copy) or also out, go back to the one that was live
+        if ((Select-String -Path $log -Pattern 'Not signed in|usage limit|balance exhausted|402' -Quiet) -and $before) { & python $acct use $before | Out-Null }
+    }
 }
 & python $acct save | Out-Null
 $ok = Test-Path "grok\$day.md"
