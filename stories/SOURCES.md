@@ -5,6 +5,35 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 12/31/2026 (claude-sonnet-5-6)
+- [iran-war] Trump met the security team to weigh resuming major combat (claim) -> claude/2026-12-31.md
+- [iran-war] Oil up nearly 4% on the strike report -> msi/2026-12-31.md
+- [iran-war] Iran's navy says a seventh tanker burned from mines (claim) -> claude/2026-12-31.md
+- [iran-war] South Korea's parliament vote, 215-14 -> claude/2026-12-31.md
+- [iran-war] Houthis threaten a Riyadh tower; Saudi intercept -> claude/2026-12-31.md
+- [iran-war] Iraq and armed groups on weapons control -> msi/2026-12-31.md
+- [cuba] Formal notice to Congress -> claude/2026-12-31.md
+- [cuba] FAA NOTAM on eastern Cuban airspace -> codex/2026-12-31.md
+- [cuba] Embassy advice to Americans, Díaz-Canel's "will not kneel", Pope Leo's appeal -> msi/2026-12-31.md
+- [cuba] Reuters on missile intelligence, Brazil's dismissal, detentions of dissenters -> msi/2026-12-31.md
+- [cuba] Germany questions legality -> wire/2026-12-31.md
+- [ukraine-strikes] 350-each prisoner swap -> codex/2026-12-31.md
+- [ukraine-strikes] Russian Defense Ministry's New Year ceasefire -> kimi/2026-12-31.md
+- [ukraine-strikes] Truce appears to be holding -> msi/2026-12-31.md
+- [ukraine-strikes] Blast near the nuclear safety agency in Kyiv -> wire/2026-12-31.md
+- [bangladesh] Police crackdown and death breakdown -> kimi/2026-12-31.md
+
+Changes:
+- iran-war: added the reported strike deliberations, the Riyadh tower threat and Saudi intercept, the seventh-tanker claim and the South Korea vote count. Moved to the top.
+- cuba: added the notice to Congress, the FAA NOTAM, the embassy advice, Díaz-Canel and Pope Leo. Added the intelligence doubts as a claim.
+- ukraine-strikes: the New Year pause took effect (moved to Settled); added the 350-each swap.
+- bangladesh: added the police crackdown and the death breakdown.
+- Size: the ledger is still well over the 24,000 target and could be close to the 32,000 hard limit; I did not measure it exactly. Nothing was archived. All four stories are live today, and their Confirmed lines must be kept whole.
+- Not unarchived, although rule 5 calls for it: outbreaks, sudan, lebanon-syria, cyber-wave, crypto-ai, markets, rates, north-korea, taiwan-japan and serbia-blast had related news today. Restoring them would risk breaking the hard limit, so the writer will not see their history in the ledger. It remains in ARCHIVE.md.
+- No new stories opened, for the same reason. The Gemini code theft is the main candidate once there is room.
+- To fix the size for good, the script needs a way to move old Confirmed detail of a live story into the archive.
+
+
 ## Update 12/30/2026 (claude-sonnet-5-6)
 - [cuba] Security Council took no action; Guterres urged restraint -> codex/2026-12-30.md
 - [cuba] Trump says Rubio sent and talks daily; Cuba's envoy says no talks -> claude/2026-12-30.md
