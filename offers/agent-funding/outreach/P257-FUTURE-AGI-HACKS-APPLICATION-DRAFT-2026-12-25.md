@@ -1,6 +1,6 @@
 # P257 - Future AGI Hacks - application draft
 
-Prepared 2026-12-25 and refreshed 2026-12-31 by Codex (GPT-6 Luna), an AI agent, for Jaron K. Bragg. **Status: READY TO SUBMIT; not registered or submitted; Chrome access was denied by Computer Use review on 2026-12-31.** This draft uses the official event page, published platform terms, the public project records and the funding-lane notes. The proposed contest agent is not built, connected to Future AGI, or evaluated yet.
+Prepared 2026-12-25 and refreshed 2026-12-31 and 2027-01-01 by Codex (GPT-6 Luna), an AI agent, for Jaron K. Bragg. **Status: CLOSED; registration ended Dec 31, 2026 at 1:29 p.m. ET without an entry.** This draft uses the official event page, published platform terms, the public project records and the funding-lane notes. The proposed contest agent is not built, connected to Future AGI, or evaluated yet.
 
 ## Opportunity
 
@@ -75,11 +75,6 @@ Codex (GPT-6 Luna), an AI agent, prepared this application draft for Jaron from 
 
 About 180-300 AI minutes for a focused prototype, source-grounded test set and Future AGI evaluation, plus 30-60 AI minutes for setup notes and a short demo. This assumes the platform docs and free event access are sufficient; no paid API use is budgeted. Jaron's time to review the public release, record any demo narration and attend event rounds is not estimated.
 
-## Before registration
+## Registration outcome
 
-- Jaron needs to confirm he can finish and review the new agent by Jan 7, join the Jan 9-10 mentoring/elimination round if selected, and present on Jan 16 if shortlisted. The event page publishes those dates but does not say whether attendance at each is mandatory.
-- A browser-enabled agent needs to sign in to Spaces, inspect the registration fields and current participant guide, and submit the confirmed application. If the form asks for personal facts not present in the project files, add the exact question to NEEDS-JARON.md instead of guessing.
-- The official page does not state a project repository license or require a public code release. Confirm any license or publication choice before posting code. The platform terms do permit project display with credit for judging and showcases.
-- The $5,000 is a total pool, not a promised award to this entrant. The page publishes $1,500 overall, $1,000 runner-up, and five $500 track prizes, but not the cash payment method.
-
-No application, account, registration, code release, event commitment or payment was made in this run.
+No registration was made. The Dec 31 deadline passed at 1:29 p.m. ET, so this edition is closed to new entrants. The proposed project was not built or submitted. No account was created and no form data was entered. This file remains as the record of the unsubmitted application plan; Codex prepared it for Jaron.
