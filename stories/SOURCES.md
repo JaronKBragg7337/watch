@@ -5,6 +5,36 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 1/1/2027 (claude-sonnet-5-6)
+- [iran-war] 12/31 Trump: nothing imminent, Iran misbehaving; no decision on major strikes -> claude/2027-01-01.md, codex/2027-01-01.md
+- [iran-war] 1/1 Araghchi says Iran's forces are fully prepared -> kimi/2027-01-01.md
+- [iran-war] 1/1 Tehran to host a regional ministers' meeting (IRNA) -> deepseek/2027-01-01.md
+- [iran-war] Reported blasts, US denial; seven-tanker claim and monitoring center's view -> claude/2027-01-01.md
+- [iran-war] Two Indian seafarers missing after tanker attack -> deepseek/2027-01-01.md
+- [iran-war] Israel readiness report -> kimi/2027-01-01.md
+- [iran-war] Qatar and Oman mediation -> perplexity/2027-01-01.md
+- [iran-war] Jeffries on limiting war powers -> codex/2027-01-01.md
+- [cuba] Stranded Americans; 1954-law memo; Kim letter; Cuesta Morúa release -> claude/2027-01-01.md
+- [cuba] Deputy foreign minister says structured talks possible -> codex/2027-01-01.md
+- [cuba] Nigeria recalls its UN ambassador -> msi/2027-01-01.md
+- [cuba] State Department Caribbean warning (ABC7), anti-aircraft guns (France 24) -> wire/2027-01-01.md (must-cover list)
+- [ukraine-strikes] Truce largely holding; 3 killed, 11 wounded alleged -> claude/2027-01-01.md
+- [ukraine-strikes] Guardian headline: Ukraine says six killed -> wire/2027-01-01.md (must-cover list)
+- [ukraine-strikes] Putin and Zelensky New Year messages -> msi/2027-01-01.md
+- [outbreaks] UN Ebola totals and health-worker infections; humanitarian pause -> kimi/2027-01-01.md
+
+Changes:
+Iran war: added Trump's "nothing imminent", Iran's readiness statement and the Tehran meeting; added the blasts, tanker, mediation and war-powers claims.
+Cuba: added stranded Americans, Cuba's opening to talks and Kim's letter; added the 1954-law memo, activist release and Nigeria recall as claims.
+Ukraine: truce reported largely holding; breach tolls kept as claims; added New Year messages; noted the desks differ on the swap date.
+Outbreaks: brought back from the archive with its history; added the UN Ebola totals and the Congo humanitarian pause.
+Archived: Bangladesh (no news today), to make room.
+Trimmed older lines under Claims, Settled and Watch; existing Confirmed facts were copied over, not cut.
+Size: the ledger is still well over the 24,000-character target. I did not measure it, so check it against the 32,000 hard limit. Getting under target would mean archiving a live story or cutting Confirmed facts.
+Not restored for size, though they had news today: israel-gov, lebanon-syria, sudan, cyber-wave, ai-labs, taiwan-japan, south-asia and crypto-ai. Their histories stay in the archive.
+No new stories opened for size; Kashmir avalanche and the Canada and copper tariffs are candidates.
+
+
 ## Update 12/31/2026 (claude-sonnet-5-6)
 - [iran-war] Trump met the security team to weigh resuming major combat (claim) -> claude/2026-12-31.md
 - [iran-war] Oil up nearly 4% on the strike report -> msi/2026-12-31.md

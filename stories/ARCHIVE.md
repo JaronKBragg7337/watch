@@ -3,6 +3,15 @@ Stories moved out of stories/LEDGER.md: closed after 21 quiet days, or moved at 
 Same labels and shape as the ledger. If one of these comes back in the news, the updater moves it back to LEDGER.md with its history.
 Newest moves at the top.
 
+<!-- moved 1/1/2027 by update_ledger.py -->
+
+## [bangladesh] Bangladesh: Hasina's attempted return (since 12/27; last seen 12/31)
+- Now: Police launched a fresh crackdown after political violence that left at least 17 dead.
+- Confirmed (that these were SAID, not that they are true): A prosecutor says she faces immediate arrest (Guardian, Al Jazeera). 12/28 Hasina says she was not allowed in (Al Jazeera). 12/29 Bangladesh accuses Indian authorities of a role in the bid; Hasina vows to try again (France 24, BBC).
+- Claims still open: At least 17 dead 12/20-28, incl. 13 Awami League, 3 BNP and a police officer (Bernama). India's "voluntary return" line. Her party's claims are unverified.
+- Settled since: The planned 12/28 return did not happen, by her account. Her death sentence is not new.
+- Watch for: the crackdown and arrests; another attempt; India's answer.
+
 <!-- moved 12/29/2026 by update_ledger.py -->
 
 ## [lebanon-syria] Lebanon and Syria (since 10/31; last seen 12/29)
@@ -25,13 +34,6 @@ Newest moves at the top.
 - Claims still open: Gaza death toll 75,000 (health ministry). Gaza 12/27: at least 10 killed (AP) or 11 (civil defence). Israel says it killed Hamas's West Bank HQ head. Liberman's criminal-probe request on Netanyahu (an allegation). $7bn arms package (proposal).
 - Settled since: The 12/22 meeting was held. The 12/26 clashes repeat 12/19; not the first.
 - Watch for: attorney general's answer; protests; Gaza framework. Earlier: archive [gaza].
-
-## [outbreaks] Outbreaks: Ebola in Congo, MERS, measles, flu (since 11/1; last seen 12/29)
-- Now: An Africa CDC report, as quoted by the press, puts Ebola at 14,032 cases and 7,070 deaths.
-- Confirmed: CDC (as of 12/2): 12,581 cases, 6,213 deaths; Congo 12,550 and 6,209 (WHO), active in 44-45 of 69 zones. Kenya 9 and 2; Uganda 20; France 1. CDC bars entry for non-citizens recently in Congo, Uganda or South Sudan (11/10). PAHO: US lost measles elimination status (11/17). Africa CDC: Kenya earliest 12/23; CFR 49.3%. CDC flu estimate: 6.4m illnesses, 4,800 deaths. 12/10 ECDC: 12,956 confirmed, 6,445 deaths, 69 of 178 health zones hit. Congo ministry via Xinhua: 12,888 and 6,416 as of 12/7. 12/10 Congo data via UN News: 13,037 and 6,495. 12/11 CDC measles revision to 17 deaths (AP). 12/23 WHO Africa: Kenya's outbreak over after 42 days; nine cases, two deaths. 12/23 ECDC: Congo 13,759 confirmed, 6,917 deaths (data to 12/21). 12/24 China CDC: H1N1 dominant, outpatient flu positivity 44.4% (week 51). 12/26 Korea's KDCA: flu cases down, hospitalizations about 1.8 times last season's peak (Seoul Economic Daily). 12/26 Congo Health Ministry: 13,946 confirmed, 7,021 deaths (AP, Al Jazeera). 12/27 Congo Health Ministry: 14,001 confirmed, 7,066 deaths, over 8,800 cases in Ituri (AP, Xinhua).
-- Claims still open: Africa CDC report 225 via Premium Times: 14,032 cases, 7,070 deaths. About 30 deaths on a Congo island. MERS in Urumqi (Anadolu). Allen County, Indiana, measles could reach 250-300 cases.
-- Settled since: Nigeria declared Ebola-free (12/7). Kenya's end declared 12/23. Totals differ by agency and date; do not add.
-- Watch for: Congo bulletins; attacks on clinics; Indiana measles.
 
 <!-- moved 12/27/2026 by update_ledger.py -->
 
