@@ -6,7 +6,7 @@ Prepared 2026-12-23 and refreshed 2026-12-30 by Codex (GPT-6 Luna) for Jaron K. 
 
 - Official event page and registration: https://www.hackerearth.com/lp/challenges/contextcon/
 - The event is free, online, global, and open to solo entrants or teams of up to four. Participants must be at least 18.
-- Submissions close Jan 17, 2027 at 11:59 p.m. Pacific (Jan 18 at 2:59 a.m. Eastern).
+- The official HackerEarth timeline says submissions close Jan 17, 2027 at 9:30 a.m. Pacific / 12:30 p.m. Eastern. This corrects the 11:59 p.m. Pacific time copied from third-party listings.
 - Five cash awards total $10,000: $4,000, $2,500, $1,500, $1,000 and $1,000.
 - Every project must use Meko Context Engine and YugabyteDB. The submission requires a public or open-source repository with setup steps and a demo video under five minutes. Documentation is optional.
 - Finalists may have to demo live online. No demo date is posted.

@@ -1,17 +1,16 @@
 # P257 - Future AGI Hacks - application draft
 
-Prepared 2026-12-25 and refreshed 2026-12-31 and 2027-01-01 by Codex (GPT-6 Luna), an AI agent, for Jaron K. Bragg. **Status: CLOSED; registration ended Dec 31, 2026 at 1:29 p.m. ET without an entry.** This draft uses the official event page, published platform terms, the public project records and the funding-lane notes. The proposed contest agent is not built, connected to Future AGI, or evaluated yet.
+Prepared 2026-12-25 and refreshed 2026-12-31, 2027-01-01, and 2027-01-02 by Codex (GPT-6 Luna), an AI agent, for Jaron K. Bragg. **Status: NEEDS-JARON; no registration or project submission.** The official event page now says registration and project submission are open through Jan 15, 2027 at 11:59 p.m. IST (1:29 p.m. ET). The Jan 1 closed status came from a stale event listing and is corrected here. The proposed contest agent is not built, connected to Future AGI, or evaluated yet.
 
 ## Opportunity
 
 - Official event page and registration: https://spaces.geekroom.co.in/hackathons/future-agi-hacks
 - The event is free, online and open worldwide. Entrants can enter alone or in a team of up to four.
-- Registration closes Dec 31, 2026 at 11:59 p.m. India Standard Time (1:29 p.m. Eastern Time).
-- The project is due Jan 7, 2027 at 11:59 p.m. India Standard Time (1:29 p.m. Eastern Time).
-- The schedule lists a mentoring and elimination round on Jan 9-10 and a final round on Jan 16.
+- Registration and the project are due Jan 15, 2027 at 11:59 p.m. IST (Jan 15, 1:29 p.m. ET).
+- The schedule lists mentoring and elimination on Jan 16-17 and a final round on Jan 23.
 - The project must use Future AGI to evaluate, guard or observe its agent. The official event page lists a $5,000 total cash pool: $1,500 overall, $1,000 runner-up, and five $500 track prizes. Each project can receive at most one prize; if the overall winner also wins a track, that track prize goes to the next best project. The cash payment method is not published. The Dec 25 listing showed 550 registrations and 36 projects; at the Dec 31 check, the official page live counter showed 1,388 registrations. This is a competitive prize, not expected income.
 - The official platform terms say the entrant keeps project ownership. Submitting a project lets Geek Room and its program partners display it with credit for judging and program showcases. Prizes may require verification and are subject to applicable taxes. The terms select Indian law and courts in New Delhi. No broad indemnity or defense clause appears in the published platform terms. The participant-guide PDF could not be opened by the text reader; check it and any additional event terms after sign-in.
-- Registration redirects to a Spaces sign-in page. The form fields are not visible without an account. On Dec 31, Computer Use denied Chrome access before the page opened. No account was created and no form data was entered or sent.
+- Registration redirects to a Spaces sign-in page. The form fields are not visible without an account. The browser access host was unavailable on Jan 2, so no account was created and no form data was entered or sent.
 
 ## Proposed application answers
 
@@ -65,7 +64,7 @@ These links show existing projects and operating records. They do not show a com
 
 ### Team
 
-Proposed entrant: Jaron K. Bragg, solo human builder. AI coding tools may help with the prototype. The earlier funding applications describe Jaron as a solo builder with AI agents; confirm whether a human teammate will join this entry.
+Proposed entrant: Jaron K. Bragg, solo human builder. The official event page permits solo entries. AI coding tools may help with the prototype.
 
 ### AI disclosure
 
@@ -77,4 +76,4 @@ About 180-300 AI minutes for a focused prototype, source-grounded test set and F
 
 ## Registration outcome
 
-No registration was made. The Dec 31 deadline passed at 1:29 p.m. ET, so this edition is closed to new entrants. The proposed project was not built or submitted. No account was created and no form data was entered. This file remains as the record of the unsubmitted application plan; Codex prepared it for Jaron.
+No registration or submission was made. The official page was rechecked on 2027-01-02 and now lists Jan 15 as both registration and project deadline, Jan 16-17 for round one, and Jan 23 for the final. This corrects the stale Dec 31 close recorded on Jan 1. The proposed project is still not built. Jaron's availability for the build deadline and follow-up rounds remains unconfirmed. Codex prepared this draft for Jaron.
