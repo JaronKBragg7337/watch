@@ -5,6 +5,29 @@ Codes like [G12/3] mean grok/2026-12-03.md; C=claude, X=codex, K=kimi, D=deepsee
 
 <!-- daily updates go below this line, newest first -->
 
+## Update 1/2/2027 (claude-sonnet-5-6)
+- [iran-war] New US-Israeli strikes; CENTCOM used a GBU-43; US expects 2-3 days of operations -> claude/2027-01-02.md
+- [iran-war] Trump: strikes "not finished by a long shot" -> deepseek/2027-01-02.md (wire/2027-01-02.md, Anadolu)
+- [iran-war] Khamenei targeted, fate unknown; Jalili killed; Fordo hit -> claude/2027-01-02.md
+- [iran-war] IRGC fourth wave; Saudi and Jordan interceptions; Dubai debris death -> claude/2027-01-02.md
+- [iran-war] IRGC ban on tanker docking -> codex/2027-01-02.md
+- [iran-war] Iran health ministry says 97 killed; IAEA says Isfahan hit (headlines only) -> wire/2027-01-02.md
+- [iran-war] Internet blackout (NetBlocks) -> kimi/2027-01-02.md
+- [cuba] Raúl Castro statement; Trump expects Castros to leave; possible new strikes -> claude/2027-01-02.md
+- [cuba] Drones "strictly for defense" -> msi/2027-01-02.md
+- [cuba] China to keep up energy aid (headline only) -> wire/2027-01-02.md
+- [ukraine-strikes] Pause expired; new attacks; Ukraine says 6 killed, 15 wounded -> claude/2027-01-02.md
+- [outbreaks] WHO checking second MERS infection -> kimi/2027-01-02.md
+
+Changes:
+Iran: added the 1/1-2 strikes and Iran's retaliation. The strikes change the 12/22 and 12/31 "no immediate strikes" picture.
+Cuba: added Raúl Castro's statement, Cuba's defence-only line on the drones, China's aid and the reported possible new strikes.
+Ukraine: the New Year pause has ended and attacks resumed. Ukraine's pause toll is now 6 killed, 15 wounded (a claim).
+Outbreaks: updated with the MERS check, then archived whole to make room, as the least live story. It was still in today's news, so the writer will not see it in the ledger unless it is brought back.
+Size: the ledger is still over the 24,000 target. Getting there would mean archiving a live war (Ukraine or Iran) or cutting Confirmed facts, and I did neither. The Ukraine and Iran Confirmed lines need a proper compression pass that the check allows.
+Gaza: no new story opened, because of the size limit. I did not check the full archive for an older Gaza entry.
+
+
 ## Update 1/1/2027 (claude-sonnet-5-6)
 - [iran-war] 12/31 Trump: nothing imminent, Iran misbehaving; no decision on major strikes -> claude/2027-01-01.md, codex/2027-01-01.md
 - [iran-war] 1/1 Araghchi says Iran's forces are fully prepared -> kimi/2027-01-01.md

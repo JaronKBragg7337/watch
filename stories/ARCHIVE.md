@@ -3,6 +3,15 @@ Stories moved out of stories/LEDGER.md: closed after 21 quiet days, or moved at 
 Same labels and shape as the ledger. If one of these comes back in the news, the updater moves it back to LEDGER.md with its history.
 Newest moves at the top.
 
+<!-- moved 1/2/2027 by update_ledger.py -->
+
+## [outbreaks] Outbreaks: Ebola in Congo, MERS, measles, flu (since 11/1; last seen 1/2)
+- Now: Ebola is above 14,000 confirmed cases and 7,184 deaths. A one-month fighting pause is under way in Congo. WHO is checking a possible second MERS infection in China.
+- Confirmed: CDC (as of 12/2): 12,581 cases, 6,213 deaths; Congo 12,550 and 6,209 (WHO), active in 44-45 of 69 zones. Kenya 9 and 2; Uganda 20; France 1. CDC bars entry for non-citizens recently in Congo, Uganda or South Sudan (11/10). PAHO: US lost measles elimination status (11/17). Africa CDC: Kenya earliest 12/23; CFR 49.3%. CDC flu estimate: 6.4m illnesses, 4,800 deaths. 12/10 ECDC: 12,956 confirmed, 6,445 deaths, 69 of 178 health zones hit. Congo ministry via Xinhua: 12,888 and 6,416 as of 12/7. 12/10 Congo data via UN News: 13,037 and 6,495. 12/11 CDC measles revision to 17 deaths (AP). 12/23 WHO Africa: Kenya's outbreak over after 42 days; nine cases, two deaths. 12/23 ECDC: Congo 13,759 confirmed, 6,917 deaths (data to 12/21). 12/24 China CDC: H1N1 dominant, outpatient flu positivity 44.4% (week 51). 12/26 Korea's KDCA: flu cases down, hospitalizations about 1.8 times last season's peak (Seoul Economic Daily). 12/26 Congo Health Ministry: 13,946 confirmed, 7,021 deaths (AP, Al Jazeera). 12/27 Congo Health Ministry: 14,001 confirmed, 7,066 deaths, over 8,800 cases in Ituri (AP, Xinhua). 12/31 UN (via QNA): more than 14,000 confirmed, 7,184 deaths in eight provinces; 297 frontline health workers infected; no approved vaccine or treatment for this strain. 12/31 joint statement (QNA): Congo's government and the Front for the Refoundation of the Nation agreed a renewable one-month humanitarian pause. 1/1/2027 WHO: a household contact of the Urumqi MERS case tested positive for antibodies, no symptoms; WHO is investigating (CNA).
+- Claims still open: Whether MERS passed between people. MSF: Ebola is spreading into poorly prepared areas. About 30 deaths on a Congo island. Allen County, Indiana, measles could reach 250-300 cases.
+- Settled since: Nigeria declared Ebola-free (12/7). Kenya's end declared 12/23. Totals differ by agency and date; do not add.
+- Watch for: Congo bulletins; whether the pause holds; WHO on MERS; attacks on clinics; Indiana measles.
+
 <!-- moved 1/1/2027 by update_ledger.py -->
 
 ## [bangladesh] Bangladesh: Hasina's attempted return (since 12/27; last seen 12/31)
